@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS mobile_branding (
+    id TINYINT UNSIGNED PRIMARY KEY,
+    logo MEDIUMBLOB NOT NULL,
+    mime_type VARCHAR(16) NOT NULL,
+    revision CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL
+) ENGINE=InnoDB;
