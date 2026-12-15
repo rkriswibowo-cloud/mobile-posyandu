@@ -97,6 +97,25 @@ function resourceValues(string $table, array $data): array {
 function handleResources(PDO $db, string $route, string $method, array $user): void {
     $staff = ['admin', 'kader', 'bidan'];
     $operators = ['admin', 'kader'];
+    if ($method === 'GET' && $route === 'laporan/bulanan') {
+        requireAccess($user, $operators);
+        $period = $_GET['periode'] ?? '';
+        if (!is_string($period) || !preg_match('/^[1-9][0-9]{3}-(0[1-9]|1[0-2])$/D', $period) || $period > date('Y-m')) {
+            fail(422, 'Pilih periode yang valid hingga bulan berjalan.');
+        }
+        $start = new DateTimeImmutable($period . '-01');
+        $range = [$start->format('Y-m-d'), $start->modify('+1 month')->format('Y-m-d')];
+        $summary = query($db, "SELECT p.pemeriksaan, p.balita_diperiksa, p.pemeriksaan_mobile,
+                i.imunisasi_diberikan, j.jadwal
+            FROM (SELECT COUNT(*) AS pemeriksaan, COUNT(DISTINCT balita_id) AS balita_diperiksa,
+                      COUNT(mobile_request_key) AS pemeriksaan_mobile
+                  FROM pemeriksaan_balita WHERE tanggal_periksa >= ? AND tanggal_periksa < ?) p
+            CROSS JOIN (SELECT COUNT(*) AS imunisasi_diberikan FROM riwayat_imunisasi
+                  WHERE tanggal_imunisasi >= ? AND tanggal_imunisasi < ? AND status = 'sudah') i
+            CROSS JOIN (SELECT COUNT(*) AS jadwal FROM jadwal_posyandu WHERE tanggal >= ? AND tanggal < ?) j",
+            [...$range, ...$range, ...$range])->fetch();
+        respond(200, ['periode' => $period, 'dibuat_pada' => date(DATE_ATOM), 'ringkasan' => array_map('intval', $summary)]);
+    }
     if ($method === 'GET' && $route === 'dashboard') {
         $upcoming = query($db, 'SELECT id, tanggal, jam, kegiatan, lokasi, keterangan FROM jadwal_posyandu
             WHERE tanggal >= ? ORDER BY tanggal, jam, id LIMIT 5', [date('Y-m-d')])->fetchAll();

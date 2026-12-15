@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useRef, useState, type ComponentRef } from 'react';
-import { ActivityIndicator, Alert, BackHandler, KeyboardAvoidingView, LayoutAnimation, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Alert, BackHandler, Image, KeyboardAvoidingView, LayoutAnimation, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import * as SecureStore from 'expo-secure-store';
+import { randomUUID } from 'expo-crypto';
 import { StatusBar } from 'expo-status-bar';
-import { ApiError, defaultBranding, logoUrl, profilePhotoUrl, request, type Branding, type Child, type Examination, type User } from './api';
-import { BrandImage, Button, Card, Choices, EmptyState, Field, FieldGrid, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, today, type IconName } from './ui';
+import { ApiError, ApiUnavailable, defaultBranding, logoUrl, profilePhotoUrl, request, type Branding, type Child, type Examination, type User } from './api';
+import { BrandImage, Button, Card, Choices, DatePickerField, EmptyState, Field, FieldGrid, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, today, type IconName } from './ui';
 import { Records, resourceIcons, resources, type Resource } from './Records';
 import { Dashboard, Profile, Reports, type Shortcut } from './Overview';
 import { Growth, Immunizations } from './ChildDetails';
 import { LoginScreen } from './LoginScreen';
+import { MonthlyReport } from './MonthlyReport';
+import { initFallbackConfig, isFallbackCloudEnabled, pendingExaminationCount, prepareFallback, savePendingExamination, syncPendingExaminations } from './fallbackStorage';
 
 const sessionKey = 'posyandu.session';
 const roles = { admin: 'Admin', kader: 'Kader', bidan: 'Bidan', user: 'Orang tua / wali' };
@@ -48,6 +51,7 @@ function AppContent() {
   const [page, setPage] = useState<Page>('home');
   const [tab, setTab] = useState<ChildTab>('pemeriksaan');
   const [history, setHistory] = useState<Examination[]>([]);
+  const [pendingExams, setPendingExams] = useState(0);
   const [editing, setEditing] = useState(false);
   const [requestId, setRequestId] = useState('');
   const [date, setDate] = useState(today);
@@ -120,11 +124,16 @@ function AppContent() {
     const data = await request<{ balita: Child[] }>('balita', token);
     setChildren(data.balita);
     setSession({ token, user });
+    if (user.role !== 'user') {
+      setPendingExams(pendingExaminationCount(user.id));
+      void prepareFallback(user.id, token).catch(() => {});
+    }
     void loadNotifications(token);
   }
 
   useEffect(() => {
     async function restore() {
+      await initFallbackConfig();
       try {
         const token = await SecureStore.getItemAsync(sessionKey);
         if (token) {
@@ -182,6 +191,7 @@ function AppContent() {
   async function clearSession(message = '') {
     await SecureStore.deleteItemAsync(sessionKey);
     setSession(null);
+    setPendingExams(0);
     setChildren([]);
     setChild(null);
     setNotifications([]);
@@ -206,14 +216,32 @@ function AppContent() {
 
   async function save() {
     if (!session || !child) return;
-    await request(`balita/${child.id}/pemeriksaan`, session.token, {
+    const payload = {
       request_id: requestId,
       tanggal_periksa: date.trim(),
       berat_badan: weight.trim().replace(',', '.'),
       tinggi_badan: height.trim().replace(',', '.'),
       lingkar_kepala: head.trim() ? head.trim().replace(',', '.') : null,
       catatan: notes,
-    });
+    };
+    try {
+      await request(`balita/${child.id}/pemeriksaan`, session.token, payload);
+    } catch (error) {
+      if (!(error instanceof ApiUnavailable)) throw error;
+      const value = payload.tanggal_periksa;
+      const parsed = new Date(value + 'T00:00:00Z');
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(parsed.getTime())
+        || parsed.toISOString().slice(0, 10) !== value || value < child.tanggal_lahir || value > today()) {
+        throw new Error('Tanggal pemeriksaan harus berada antara tanggal lahir dan hari ini.');
+      }
+      const backedUp = await savePendingExamination(session.user.id, session.token, { childId: child.id, payload });
+      setPendingExams(pendingExaminationCount(session.user.id));
+      setEditing(false);
+      setNotice(backedUp
+        ? 'Tersimpan sementara di HP dan cadangan Google. Menunggu sinkronisasi.'
+        : 'Tersimpan sementara di HP. Menunggu sinkronisasi.');
+      return;
+    }
     setEditing(false);
     setNotice('Pemeriksaan tersimpan.');
     try {
@@ -224,7 +252,17 @@ function AppContent() {
     }
   }
 
-  if (!ready) return <ActivityIndicator style={styles.loading} color="#0c654c" />;
+  async function syncExams() {
+    if (!session) return;
+    const { synced, remaining, firstError } = await syncPendingExaminations(session.user.id, session.token);
+    setPendingExams(remaining);
+    if (synced) setNotice(`${synced} pemeriksaan berhasil disinkronkan.`);
+    else if (!remaining && !firstError) setNotice('Tidak ada pemeriksaan yang menunggu sinkronisasi.');
+    if (firstError) setError(firstError.message);
+    if (child && synced && !firstError) await loadHistory(child, session.token);
+  }
+
+  if (!ready) return <ActivityIndicator style={styles.loading} color={palette.green} />;
 
   const shortcuts: Shortcut[] = [
     { label: session?.user.role === 'user' ? 'Anak terhubung' : 'Data balita', icon: 'folder-open-outline', tone: 'teal', onPress: () => navigate('balita') },
@@ -259,8 +297,8 @@ function AppContent() {
           {showBack && <Pressable accessibilityRole="button" accessibilityLabel="Kembali" disabled={busy} onPress={back} style={layout.headerIcon}>
             <Icon name="arrow-back-outline" />
           </Pressable>}
-          {!showBack && <View style={layout.mark}><BrandImage uri={logo} size={25}
-            fallback={<Icon name="home" size={23} color={palette.green} />} /></View>}
+          {!showBack && <View style={layout.mark}><BrandImage uri={logo} size={36}
+            fallback={<Image accessible={false} source={require('./assets/posyandu-logo.png')} resizeMode="contain" style={{ width: 36, height: 36, borderRadius: 8 }} />} /></View>}
           <Text accessibilityRole="header" style={layout.brand}>{branding.app_name}</Text>
           {busy && <ActivityIndicator accessibilityLabel="Memuat" color={palette.green} />}
           {!!session && <Pressable accessibilityRole="button"
@@ -279,13 +317,19 @@ function AppContent() {
           {!!session && page !== 'profil' && <Pressable accessibilityRole="button" accessibilityLabel="Buka akun"
             disabled={busy} onPress={() => navigate('profil')} style={layout.accountIcon}>
             <BrandImage uri={profilePhotoUrl(session.user.photo_version ?? null)} token={session.token} size={31} cover
-              fallback={<Icon name="person-circle" size={31} color="#007e73" />} />
+              fallback={<Icon name="person-circle" size={31} color={palette.green} />} />
           </Pressable>}
         </View>
       </View>}
       <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag"
         contentContainerStyle={session ? [styles.content, narrow && layout.narrow] : layout.loginContent}>
         {!!session && feedback}
+        {!!session && session.user.role !== 'user' && !editing && (pendingExams > 0 || (isFallbackCloudEnabled() && page === 'home' && !child)) && <Card>
+          <PanelTitle icon="time-outline" title="Pemeriksaan tertunda" description={pendingExams > 0
+            ? `${pendingExams} pemeriksaan tersimpan di HP dan menunggu server utama.`
+            : 'Ambil cadangan Google dan kirim ke server utama.'} />
+          <Button label="Sinkronkan pemeriksaan" icon="sync-outline" disabled={busy} onPress={() => void run(syncExams)} />
+        </Card>}
         {!session ? (
           <LoginScreen branding={branding} logo={logo} username={username} password={password} busy={busy} onUsername={setUsername}
             onPassword={setPassword} onSubmit={() => void run(login)} feedback={feedback} />
@@ -293,16 +337,23 @@ function AppContent() {
           <Dashboard token={session.token} busy={busy} run={run} user={session.user} roleLabel={roles[session.user.role]}
             shortcuts={shortcuts} onSchedule={() => navigate('jadwal')} />
         ) : !child && page === 'laporan' ? (
-          <Reports children={children} busy={busy} onOpen={(item) => void run(async () => {
-            await loadHistory(item, session.token);
-            setTab('pertumbuhan');
-          })} />
+          <>
+            {canManageExams && <MonthlyReport token={session.token} busy={busy} run={run} branding={branding} user={session.user} />}
+            <Reports children={children} busy={busy} onOpen={(item) => void run(async () => {
+              await loadHistory(item, session.token);
+              setTab('pertumbuhan');
+            })} />
+          </>
         ) : !child && page !== 'home' && page !== 'laporan' ? (
           <>
             <SectionHeader compact={page !== 'profil' && page !== 'jadwal'} icon={page === 'profil' ? 'person-circle-outline' : resourceIcons[page]}
               title={page === 'profil' ? 'Akun saya' : page === 'balita' && session.user.role === 'user' ? 'Anak terhubung' : resources[page].title} />
             {page === 'profil' ? <Profile token={session.token} busy={busy} run={run}
               manageBranding={session.user.role === 'admin'} branding={branding} onBrandingChange={setBranding}
+              userId={session.user.id}
+              canManageBackup={session.user.role !== 'user'}
+              pendingExams={pendingExams}
+              onSyncExams={syncExams}
               onPhotoChange={(photo_version) => setSession((current) => current && { ...current, user: { ...current.user, photo_version } })}
               signedOut={() => clearSession('Kata sandi diubah. Silakan masuk kembali.')}
               onLogout={() => void run(async () => {
@@ -312,7 +363,16 @@ function AppContent() {
               : <Records key={page} name={page} role={session.user.role} token={session.token} busy={busy} run={run}
                 children={children} onViewChange={scrollToTop} onChildrenChanged={setChildren} onChild={(item) => {
                   setTab('pemeriksaan');
-                  void run(() => loadHistory(item, session.token));
+                  void run(async () => {
+                    try {
+                      await loadHistory(item, session.token);
+                    } catch (error) {
+                      if (!(error instanceof ApiUnavailable) || session.user.role === 'user') throw error;
+                      setChild(item);
+                      setHistory([]);
+                      setNotice('Riwayat belum tersedia. Pemeriksaan baru dapat disimpan sementara.');
+                    }
+                  });
                 }} />}
           </>
         ) : child ? (
@@ -333,15 +393,17 @@ function AppContent() {
               <Card>
                 <PanelTitle icon="clipboard-outline" title="Pemeriksaan baru" />
                 <FieldGrid>{[
-                  { label: 'Tanggal (YYYY-MM-DD)', value: date, change: setDate },
-                  { label: 'Berat badan (kg)', value: weight, change: setWeight, decimal: true },
-                  { label: 'Tinggi badan (cm)', value: height, change: setHeight, decimal: true },
-                  { label: 'Lingkar kepala (cm, opsional)', value: head, change: setHead, decimal: true },
-                  { label: 'Catatan (opsional)', value: notes, change: setNotes },
-                ].map((field) => (
-                  <Field key={field.label} label={field.label} value={field.value}
-                    onChangeText={field.change} keyboardType={field.decimal ? 'decimal-pad' : 'default'} editable={!busy} />
-                ))}</FieldGrid>
+                  <DatePickerField key="tanggal" label="Tanggal pemeriksaan" value={date} onChange={setDate} disabled={busy} />,
+                  ...[
+                    { label: 'Berat badan (kg)', value: weight, change: setWeight, decimal: true },
+                    { label: 'Tinggi badan (cm)', value: height, change: setHeight, decimal: true },
+                    { label: 'Lingkar kepala (cm, opsional)', value: head, change: setHead, decimal: true },
+                    { label: 'Catatan (opsional)', value: notes, change: setNotes },
+                  ].map((field) => (
+                    <Field key={field.label} label={field.label} value={field.value}
+                      onChangeText={field.change} keyboardType={field.decimal ? 'decimal-pad' : 'default'} editable={!busy} />
+                  )),
+                ]}</FieldGrid>
                 <FormActions>
                   <Button label="Simpan pemeriksaan" icon="checkmark-outline" disabled={busy} onPress={() => void run(save)} />
                   <Button label="Batal" secondary disabled={busy} onPress={() => { setEditing(false); setError(''); }} />
@@ -354,7 +416,7 @@ function AppContent() {
                     description={`${history.length} pemeriksaan tercatat`} />
                   <View style={styles.row}>
                     {session.user.role !== 'user' && <Button label="Catat pemeriksaan" icon="add-outline" disabled={busy} onPress={() => {
-                      setRequestId(`${Date.now()}-${Math.random().toString(36).slice(2).padEnd(11, '0')}`);
+                      setRequestId(randomUUID());
                       setDate(today());
                       setWeight('');
                       setHeight('');
@@ -468,14 +530,14 @@ const layout = StyleSheet.create({
   header: { backgroundColor: palette.white, borderBottomWidth: 1, borderBottomColor: palette.border },
   headerInner: { flexDirection: 'row', alignItems: 'center', minHeight: 60,
     width: '100%', maxWidth: 660, alignSelf: 'center', paddingHorizontal: 18, paddingVertical: 7, gap: 11 },
-  mark: { backgroundColor: palette.mint, borderRadius: 12, padding: 8 },
+  mark: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   brand: { flex: 1, color: palette.ink, fontSize: 17, fontWeight: '800' },
   headerIcon: { backgroundColor: palette.mint, alignItems: 'center', justifyContent: 'center', width: 44, height: 44, borderRadius: 13 },
   notifyIcon: { backgroundColor: palette.mint, alignItems: 'center', justifyContent: 'center', width: 44, height: 44, borderRadius: 22 },
   badge: { position: 'absolute', top: 5, right: 5, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4,
     backgroundColor: palette.danger, alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderColor: palette.white },
   badgeText: { color: palette.white, fontSize: 10, fontWeight: '800' },
-  accountIcon: { backgroundColor: '#e4f7f4', borderRadius: 22, alignItems: 'center', justifyContent: 'center', width: 44, height: 44 },
+  accountIcon: { backgroundColor: palette.mint, borderRadius: 22, alignItems: 'center', justifyContent: 'center', width: 44, height: 44 },
   modalBackdrop: { flex: 1, backgroundColor: 'rgba(16, 63, 55, 0.38)', justifyContent: 'center', padding: 18 },
   modalCard: { backgroundColor: palette.white, borderRadius: 22, padding: 18, gap: 12, maxWidth: 460, width: '100%', alignSelf: 'center',
     borderWidth: 1, borderColor: palette.border, maxHeight: '80%' },
@@ -497,7 +559,7 @@ const layout = StyleSheet.create({
   footerInner: { flexDirection: 'row', width: '100%', maxWidth: 430, alignSelf: 'center', gap: 6, padding: 6,
     borderWidth: 1, borderColor: palette.border, borderRadius: 32, backgroundColor: palette.white, elevation: 3 },
   navItem: { flex: 1, minWidth: 44, minHeight: 46, borderRadius: 25, alignItems: 'center', justifyContent: 'center',
-    flexDirection: 'row', backgroundColor: '#f2f7f5' },
+    flexDirection: 'row', backgroundColor: palette.canvas },
   navIcon: { borderRadius: 19, width: 34, height: 34, alignItems: 'center', justifyContent: 'center' },
   activeNav: { flexGrow: 2.6, backgroundColor: palette.mint, gap: 6, paddingHorizontal: 6 },
   navPressed: { opacity: 0.7 },

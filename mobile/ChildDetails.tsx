@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Alert, LayoutAnimation, Pressable, StyleSheet, Text, View } from 'react-native';
-import { printToFileAsync } from 'expo-print';
-import { isAvailableAsync, shareAsync } from 'expo-sharing';
+import { escapeHtml, sharePdf } from './reportPdf';
 import { request, type Child, type Examination } from './api';
-import { Button, Card, Choices, EmptyState, Field, FormActions, Icon, palette, PanelTitle, styles, Tag, today, type ScreenActions } from './ui';
+import { Button, Card, Choices, DatePickerField, EmptyState, Field, FormActions, Icon, palette, PanelTitle, styles, Tag, today, type ScreenActions } from './ui';
 
 type Immunization = { id: number; jenis_imunisasi_id: number; nama_imunisasi: string; tanggal_imunisasi: string; status: string; catatan: string | null };
 type ImmunizationData = { imunisasi: Immunization[]; pilihan_jenis_imunisasi?: { id: number; nama: string }[] };
@@ -53,8 +52,8 @@ export function Immunizations({ child, token, run, busy, editable, onEdit }: Scr
     <PanelTitle icon="shield-checkmark-outline" title={draft.id ? 'Ubah imunisasi' : 'Catat imunisasi'} />
     <Choices label="Jenis imunisasi" options={(result?.pilihan_jenis_imunisasi ?? []).map((item) => ({ value: String(item.id), label: item.nama }))}
       value={draft.jenis_imunisasi_id} onChange={(value) => setDraft({ ...draft, jenis_imunisasi_id: value })} disabled={busy} />
-    <Field label="Tanggal imunisasi (YYYY-MM-DD)" value={draft.tanggal_imunisasi}
-      onChangeText={(value) => setDraft({ ...draft, tanggal_imunisasi: value })} editable={!busy} />
+    <DatePickerField label="Tanggal imunisasi" value={draft.tanggal_imunisasi}
+      onChange={(value) => setDraft({ ...draft, tanggal_imunisasi: value })} disabled={busy} />
     <Choices label="Status" options={[{ value: 'sudah', label: 'Sudah' }, { value: 'belum', label: 'Belum' }, { value: 'terlambat', label: 'Terlambat' }]}
       value={draft.status} onChange={(value) => setDraft({ ...draft, status: value })} disabled={busy} />
     <Field label="Catatan (opsional)" multiline value={draft.catatan} onChangeText={(value) => setDraft({ ...draft, catatan: value })} editable={!busy} />
@@ -161,7 +160,7 @@ function Trend({ title, rows, actual, median }: Omit<Chart, 'unit'> & { rows: Gr
       <View style={chartStyles.plot} onLayout={(event) => setWidth(event.nativeEvent.layout.width)}>
         <View style={[chartStyles.grid, { top: 6 }]} />
         <View style={[chartStyles.grid, { top: 116 }]} />
-        {width > 10 && [{ values: reference, color: '#94601d' }, { values: measurements, color: '#0c654c' }].map(({ values, color }) => (
+        {width > 10 && [{ values: reference, color: '#94601d' }, { values: measurements, color: palette.green }].map(({ values, color }) => (
           <View key={color} style={StyleSheet.absoluteFill} pointerEvents="none">
             {values.slice(1).map((value, offset) => {
               const left = x(offset);
@@ -201,22 +200,15 @@ const chartStyles = StyleSheet.create({
   chartBody: { gap: 7, padding: 12, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: palette.border },
 });
 
-function html(value: unknown) {
-  const entities: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
-  return String(value ?? '—').replace(/[&<>"']/g, (character) => entities[character]);
-}
-
 async function exportReport(child: Child, rows: GrowthRow[]) {
-  if (!await isAvailableAsync()) throw new Error('Berbagi file tidak tersedia di perangkat ini.');
-  const report = await printToFileAsync({ html: `<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+  await sharePdf(`<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
     <style>@page{margin:24px}body{font:12px sans-serif;color:#122c23}table{width:100%;border-collapse:collapse}
     th,td{border:1px solid #adc2b7;padding:6px;text-align:left;overflow-wrap:anywhere}th{background:#e1efe7}tr{break-inside:avoid}</style>
-    </head><body><h1>Laporan pertumbuhan balita</h1><p><strong>${html(child.nama)}</strong> · Lahir ${html(child.tanggal_lahir)}</p>
+    </head><body><h1>Laporan pertumbuhan balita</h1><p><strong>${escapeHtml(child.nama)}</strong> · Lahir ${escapeHtml(child.tanggal_lahir)}</p>
     <p>Hasil pengukuran dan estimasi median untuk skrining awal.</p>
     <table><thead><tr><th>Tanggal</th><th>Usia (bln)</th><th>Berat (kg)</th><th>Median berat</th><th>Tinggi (cm)</th><th>Median tinggi</th>
     <th>Lingkar kepala (cm)</th><th>Skrining</th><th>Catatan</th></tr></thead><tbody>
     ${rows.map((row) => `<tr>${[row.tanggal_periksa, row.usia_bulan, row.berat_badan, row.median_berat_badan, row.tinggi_badan,
-      row.median_tinggi_badan, row.lingkar_kepala, row.status_gizi, row.catatan].map((value) => `<td>${html(value)}</td>`).join('')}</tr>`).join('')}
-    </tbody></table></body></html>` });
-  await shareAsync(report.uri, { mimeType: 'application/pdf', dialogTitle: 'Ekspor laporan pertumbuhan' });
+      row.median_tinggi_badan, row.lingkar_kepala, row.status_gizi, row.catatan].map((value) => `<td>${escapeHtml(value)}</td>`).join('')}</tr>`).join('')}
+    </tbody></table></body></html>`, 'Ekspor laporan pertumbuhan');
 }

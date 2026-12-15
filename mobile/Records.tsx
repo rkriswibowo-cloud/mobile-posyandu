@@ -1,10 +1,29 @@
 import { useEffect, useState } from 'react';
-import { Alert, LayoutAnimation, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
-import { request, type Child, type User } from './api';
-import { Button, Card, Choices, EmptyState, Field, FieldGrid, FormActions, Icon, palette, PanelTitle, styles, Tag, today, type IconName, type ScreenActions } from './ui';
+import { LayoutAnimation, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { ApiUnavailable, request, type Child, type User } from './api';
+import {
+  Button,
+  Card,
+  Choices,
+  ConfirmModal,
+  DatePickerField,
+  EmptyState,
+  Field,
+  FieldGrid,
+  FormActions,
+  Icon,
+  palette,
+  PanelTitle,
+  styles,
+  SuccessModal,
+  Tag,
+  today,
+  type IconName,
+  type ScreenActions,
+} from './ui';
 
 type FieldSpec = {
-  key: string; label: string; kind?: 'number' | 'decimal' | 'password';
+  key: string; label: string; kind?: 'number' | 'decimal' | 'password' | 'date';
   options?: { value: string; label: string }[];
 };
 type Link = { balita_id: number; hubungan: string };
@@ -18,7 +37,7 @@ const accountRoles: Record<string, string> = {
 const identity: FieldSpec[] = [
   { key: 'nama', label: 'Nama' },
   { key: 'nik', label: 'NIK (opsional)' },
-  { key: 'tanggal_lahir', label: 'Tanggal lahir (YYYY-MM-DD)' },
+  { key: 'tanggal_lahir', label: 'Tanggal lahir', kind: 'date' },
   { key: 'alamat', label: 'Alamat (opsional)' },
   { key: 'no_hp', label: 'Nomor HP (opsional)' },
 ];
@@ -33,8 +52,8 @@ export const resources = {
   },
   'ibu-hamil': {
     title: 'Ibu hamil', primary: 'nama', detail: ['usia_kehamilan', 'tekanan_darah', 'berat_badan', 'catatan'],
-    fields: [...identity.map((field) => field.key === 'tanggal_lahir' ? { ...field, label: 'Tanggal lahir (opsional, YYYY-MM-DD)' } : field),
-      { key: 'hpht', label: 'HPHT (YYYY-MM-DD)' }, { key: 'hpl', label: 'HPL (YYYY-MM-DD)' },
+    fields: [...identity.map((field) => field.key === 'tanggal_lahir' ? { ...field, label: 'Tanggal lahir (opsional)' } : field),
+      { key: 'hpht', label: 'HPHT', kind: 'date' }, { key: 'hpl', label: 'HPL', kind: 'date' },
       { key: 'usia_kehamilan', label: 'Usia kehamilan (minggu)', kind: 'number' },
       { key: 'tekanan_darah', label: 'Tekanan darah (contoh 120/80)' },
       { key: 'berat_badan', label: 'Berat badan (kg, opsional)', kind: 'decimal' },
@@ -45,7 +64,7 @@ export const resources = {
   jadwal: {
     title: 'Jadwal posyandu', primary: 'kegiatan', detail: ['tanggal', 'jam', 'lokasi', 'keterangan'],
     fields: [
-      { key: 'kegiatan', label: 'Nama kegiatan' }, { key: 'tanggal', label: 'Tanggal (YYYY-MM-DD)' },
+      { key: 'kegiatan', label: 'Nama kegiatan' }, { key: 'tanggal', label: 'Tanggal', kind: 'date' },
       { key: 'jam', label: 'Jam (HH:MM)' }, { key: 'lokasi', label: 'Lokasi (opsional)' },
       { key: 'keterangan', label: 'Keterangan (opsional)' },
     ],
@@ -97,13 +116,20 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
   const [selectedDate, setSelectedDate] = useState('');
   const [filter, setFilter] = useState('');
   const [feedback, setFeedback] = useState('');
+  const [successMessage, setSuccessMessage] = useState('');
+  const [deleteTarget, setDeleteTarget] = useState<Row | null>(null);
   const [expandedId, setExpandedId] = useState<number | null>(null);
 
   async function load() {
     if (name === 'balita') {
-      const { balita } = await request<{ balita: Child[] }>(name, token);
-      onChildrenChanged(balita);
-      setRows(balita);
+      try {
+        const { balita } = await request<{ balita: Child[] }>(name, token);
+        onChildrenChanged(balita);
+        setRows(balita);
+      } catch (error) {
+        if (error instanceof ApiUnavailable && !rows) setRows(children);
+        throw error;
+      }
     } else {
       const response = await request<{ data: Row[] }>(name, token);
       setRows(response.data);
@@ -143,23 +169,33 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
       if (selected.id && !payload.password) delete payload.password;
       if (payload.role === 'user') Object.assign(payload, { relasi_balita: selected.links });
     }
-    await request(selected.id ? `${name}/${selected.id}` : name, token, payload, selected.id ? 'PUT' : 'POST');
+    const isUpdate = Boolean(selected.id);
+    await request(selected.id ? `${name}/${selected.id}` : name, token, payload, isUpdate ? 'PUT' : 'POST');
     setDraft(null);
-    setFeedback('Perubahan tersimpan.');
+    const label = name === 'pengguna' ? 'pengguna' : resourceNames[name];
+    const message = isUpdate ? `Data ${label} berhasil diperbarui.` : `Data ${label} berhasil ditambahkan.`;
+    setFeedback(message);
+    setSuccessMessage(message);
     await load();
   }
 
   function remove(row: Row) {
-    Alert.alert('Hapus data?', name === 'balita' ? 'Riwayat pemeriksaan, imunisasi, dan relasi wali pada balita ini ikut terhapus.'
-      : name === 'jenis-imunisasi' ? 'Riwayat yang memakai jenis imunisasi ini ikut terhapus.' : String(row[spec.primary]), [
-      { text: 'Batal', style: 'cancel' },
-      { text: 'Hapus', style: 'destructive', onPress: () => void run(async () => {
-        await request(`${name}/${row.id}`, token, undefined, 'DELETE');
-        setRows((current) => current?.filter(({ id }) => id !== row.id) ?? null);
-        setFeedback('Data dihapus.');
-        await load();
-      }) },
-    ]);
+    setDeleteTarget(row);
+  }
+
+  function confirmRemove() {
+    if (!deleteTarget) return;
+    const row = deleteTarget;
+    void run(async () => {
+      await request(`${name}/${row.id}`, token, undefined, 'DELETE');
+      setRows((current) => current?.filter(({ id }) => id !== row.id) ?? null);
+      setDeleteTarget(null);
+      const label = name === 'pengguna' ? 'pengguna' : resourceNames[name];
+      const message = `Data ${label} berhasil dihapus.`;
+      setFeedback(message);
+      setSuccessMessage(message);
+      await load();
+    });
   }
 
   if (draft) return <Card>
@@ -169,6 +205,10 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
       const value = draft.values[field.key] ?? '';
       const change = (next: string) => setDraft({ ...draft, values: { ...draft.values, [field.key]: next } });
       if (field.options) return <Choices key={field.key} label={field.label} options={field.options} value={value} onChange={change} disabled={busy} />;
+      if (field.kind === 'date') {
+        return <DatePickerField key={field.key} label={field.label} value={value} onChange={change} disabled={busy}
+          optional={field.label.toLowerCase().includes('opsional')} />;
+      }
       return <Field key={field.key} label={field.kind === 'password' && draft.id ? 'Kata sandi baru (opsional)' : field.label}
         value={value} onChangeText={change} editable={!busy} secureTextEntry={field.kind === 'password'}
         multiline={['alamat', 'catatan', 'keterangan'].includes(field.key)}
@@ -309,6 +349,28 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
         </View>;
       })}
     </View>}
+    <SuccessModal
+      visible={!!successMessage}
+      message={successMessage}
+      onClose={() => setSuccessMessage('')}
+    />
+    <ConfirmModal
+      visible={!!deleteTarget}
+      busy={busy}
+      message={
+        deleteTarget
+          ? `Apakah Anda yakin ingin menghapus data ${name === 'pengguna' ? 'pengguna' : resourceNames[name]} "${String(deleteTarget[spec.primary] ?? '')}"?${
+              name === 'balita'
+                ? '\nRiwayat pemeriksaan, imunisasi, dan relasi wali pada balita ini juga akan terhapus.'
+                : name === 'jenis-imunisasi'
+                  ? '\nRiwayat yang memakai jenis imunisasi ini juga akan terhapus.'
+                  : ''
+            }`
+          : ''
+      }
+      onCancel={() => setDeleteTarget(null)}
+      onConfirm={confirmRemove}
+    />
   </View>;
 }
 

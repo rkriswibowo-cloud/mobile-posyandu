@@ -5,6 +5,7 @@ import { File } from 'expo-file-system';
 import { launchImageLibraryAsync, type ImagePickerAsset } from 'expo-image-picker';
 import { logoUrl, profilePhotoUrl, request, type Branding, type Child, type User } from './api';
 import { BrandImage, Button, Card, EmptyState, Field, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, type IconName, type ScreenActions } from './ui';
+import { getFallbackUrl, isFallbackCloudEnabled, prepareFallback, saveFallbackUrl } from './fallbackStorage';
 
 export type Shortcut = { label: string; icon: IconName; tone: keyof typeof tones; onPress: () => void };
 const tones = {
@@ -63,7 +64,10 @@ export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSche
           <Text style={overview.metricLabel}>{label}</Text>
         </View>)}
       </View>}
-      {!dashboard && !busy && <Button label="Muat ringkasan" secondary onPress={() => void run(load)} />}
+      {!dashboard && !busy && <Pressable accessibilityRole="button" onPress={() => void run(load)}
+        style={({ pressed }) => [styles.button, overview.heroReload, pressed && styles.dimmed]}>
+        <Text style={[styles.link, overview.heroReloadLabel]}>Muat ringkasan</Text>
+      </Pressable>}
     </View>
     <Text accessibilityRole="header" style={styles.subheading}>Layanan utama</Text>
     <View style={overview.tiles}>{shortcuts.map((item) => (
@@ -115,12 +119,14 @@ const overview = StyleSheet.create({
   heroArtFrame: { position: 'absolute', right: 0, top: 0, width: '61%', aspectRatio: 1.5 },
   role: { color: '#e6fff5', fontSize: 13, fontWeight: '700' },
   name: { fontSize: 21, fontWeight: '800', color: palette.white, letterSpacing: -0.45 },
+  heroReload: { backgroundColor: '#e1f3ea' },
+  heroReloadLabel: { color: '#0b5c50' },
   metrics: { flexDirection: 'row', gap: 7 },
   compactMetrics: { flexWrap: 'wrap' },
   metric: { flexGrow: 1, flexBasis: 83, padding: 8, gap: 3, backgroundColor: '#f8fefd', borderRadius: 13 },
   metricIcon: { alignSelf: 'flex-start', padding: 5, borderRadius: 8 },
-  value: { color: palette.ink, fontWeight: '800', fontSize: 20, fontVariant: ['tabular-nums'] },
-  metricLabel: { color: palette.muted, fontSize: 11, fontWeight: '700' },
+  value: { color: '#142d29', fontWeight: '800', fontSize: 20, fontVariant: ['tabular-nums'] },
+  metricLabel: { color: '#4f6864', fontSize: 11, fontWeight: '700' },
   tiles: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   tile: { width: '48%', flexGrow: 1, flexDirection: 'row', gap: 8, alignItems: 'center',
     minHeight: 59, padding: 8, backgroundColor: palette.white, borderWidth: 1, borderColor: palette.border, borderRadius: 15 },
@@ -188,10 +194,14 @@ const report = StyleSheet.create({
   body: { backgroundColor: '#f5faf8', gap: 7, padding: 11 },
 });
 
-export function Profile({ token, busy, run, signedOut, onLogout, manageBranding, branding, onBrandingChange, onPhotoChange }: ScreenActions & {
+export function Profile({ token, busy, run, signedOut, onLogout, manageBranding, branding, onBrandingChange, onPhotoChange, userId, canManageBackup, pendingExams = 0, onSyncExams }: ScreenActions & {
   signedOut: () => Promise<void>; onLogout: () => void; manageBranding: boolean; branding: Branding;
   onBrandingChange: (value: Branding) => void;
   onPhotoChange?: (version: string | null) => void;
+  userId?: number;
+  canManageBackup?: boolean;
+  pendingExams?: number;
+  onSyncExams?: () => Promise<void>;
 }) {
   const [data, setData] = useState<{ profil: User & { username: string; photo_version: string | null }; balita: { id: number; nama: string; hubungan: string }[] } | null>(null);
   const [photoEditor, setPhotoEditor] = useState(false);
@@ -273,8 +283,19 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
     <Text accessibilityRole="header" style={styles.subheading}>Pengaturan</Text>
     <View style={account.settings}>
       {manageBranding && <BrandingSetting token={token} busy={busy} run={run} branding={branding} onSave={onBrandingChange} />}
+      {canManageBackup && (
+        <BackupSetting
+          token={token}
+          userId={userId}
+          canEditUrl={manageBranding}
+          busy={busy}
+          run={run}
+          pendingExams={pendingExams}
+          onSyncExams={onSyncExams}
+        />
+      )}
       <Pressable accessibilityRole="button" accessibilityState={{ expanded: passwordOpen }} disabled={busy}
-        onPress={togglePassword} style={({ pressed }) => [account.setting, manageBranding && account.divider, pressed && account.pressed]}>
+        onPress={togglePassword} style={({ pressed }) => [account.setting, (manageBranding || canManageBackup) && account.divider, pressed && account.pressed]}>
         <View style={account.settingIcon}><Icon name="lock-closed-outline" size={19} /></View>
         <Text style={account.settingTitle}>Ubah kata sandi</Text>
         <Icon name={passwordOpen ? 'chevron-up' : 'chevron-down'} size={18} />
@@ -336,6 +357,91 @@ async function readAppImage(uri: string) {
   const file = new File(uri);
   if (file.size > maxImageBytes) throw new Error('Ukuran gambar maksimal 2 MB.');
   return file.base64();
+}
+
+function BackupSetting({
+  token,
+  userId,
+  canEditUrl,
+  busy,
+  run,
+  pendingExams,
+  onSyncExams,
+}: {
+  token: string;
+  userId?: number;
+  canEditUrl: boolean;
+  busy: boolean;
+  run: (action: () => Promise<void>) => Promise<void>;
+  pendingExams: number;
+  onSyncExams?: () => Promise<void>;
+}) {
+  const [open, setOpen] = useState(false);
+  const [urlInput, setUrlInput] = useState(() => getFallbackUrl());
+  const [savedMsg, setSavedMsg] = useState('');
+  const active = isFallbackCloudEnabled();
+
+  function toggle() {
+    LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
+    if (!open) {
+      setUrlInput(getFallbackUrl());
+      setSavedMsg('');
+    }
+    setOpen(!open);
+  }
+
+  async function saveUrl() {
+    const saved = await saveFallbackUrl(urlInput);
+    if (saved && userId) {
+      await prepareFallback(userId, token);
+    }
+    setSavedMsg(saved ? 'URL Apps Script tersimpan & terhubung.' : 'URL Apps Script dihapus (mode lokal HP).');
+  }
+
+  return <>
+    <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} disabled={busy} onPress={toggle}
+      style={({ pressed }) => [account.setting, canEditUrl && account.divider, pressed && account.pressed]}>
+      <View style={account.settingIcon}><Icon name="cloud-upload-outline" size={19} /></View>
+      <Text style={account.settingTitle}>Penyimpanan cadangan (Apps Script)</Text>
+      <Icon name={open ? 'chevron-up' : 'chevron-down'} size={18} />
+    </Pressable>
+    {open && <View style={account.passwordForm}>
+      <View style={styles.row}>
+        <Tag text={active ? 'Cadangan Google aktif' : 'Mode lokal HP saja'} tone={active ? 'green' : 'neutral'} />
+        <Tag text={`${pendingExams} pemeriksaan tertunda`} tone={pendingExams > 0 ? 'gold' : 'neutral'} />
+      </View>
+      <Text style={styles.muted}>
+        Jika server utama sedang down, pemeriksaan balita disimpan terenkripsi di HP dan dicadangkan ke Google Apps Script.
+      </Text>
+      {canEditUrl && <>
+        <Field
+          label="URL Web App Apps Script (/exec)"
+          placeholder="https://script.google.com/macros/s/.../exec"
+          value={urlInput}
+          onChangeText={(text) => { setUrlInput(text); setSavedMsg(''); }}
+          autoCapitalize="none"
+          autoCorrect={false}
+          editable={!busy}
+        />
+        {!!savedMsg && <Text accessibilityLiveRegion="polite" style={styles.link}>{savedMsg}</Text>}
+        <FormActions>
+          <Button label="Simpan URL cadangan" icon="checkmark-outline" disabled={busy} onPress={() => void run(saveUrl)} />
+          {!!urlInput.trim() && (
+            <Button label="Kosongkan URL" secondary disabled={busy} onPress={() => { setUrlInput(''); void run(() => saveFallbackUrl('').then(() => setSavedMsg('URL Apps Script dihapus.'))); }} />
+          )}
+        </FormActions>
+      </>}
+      {onSyncExams && (
+        <Button
+          label={pendingExams > 0 ? `Sinkronkan (${pendingExams} tertunda)` : 'Sinkronkan pemeriksaan'}
+          icon="sync-outline"
+          secondary={!pendingExams}
+          disabled={busy}
+          onPress={() => void run(onSyncExams)}
+        />
+      )}
+    </View>}
+  </>;
 }
 
 function BrandingSetting({ token, busy, run, branding, onSave }: ScreenActions & {
@@ -402,7 +508,8 @@ function BrandingSetting({ token, busy, run, branding, onSave }: ScreenActions &
       <Field label="Dipakai oleh (opsional)" value={organization} onChangeText={setOrganization} maxLength={80} editable={!busy} />
       <Text style={styles.label}>Logo aplikasi</Text>
       <View style={account.logoPreview}>
-        <BrandImage uri={useDefaultLogo ? undefined : image?.uri ?? logo} size={72} fallback={<Icon name="home" size={48} />} />
+        <BrandImage uri={useDefaultLogo ? undefined : image?.uri ?? logo} size={72}
+          fallback={<Image accessible={false} source={require('./assets/posyandu-logo.png')} resizeMode="contain" style={{ width: 72, height: 72, borderRadius: 16 }} />} />
       </View>
       <Text style={styles.muted}>PNG atau JPG, maks. 2 MB dan 2.048 × 2.048 piksel.</Text>
       {!!saved && <Text accessibilityLiveRegion="polite" style={styles.link}>{saved}</Text>}

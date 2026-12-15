@@ -1,4 +1,4 @@
-const baseUrl = (process.env.EXPO_PUBLIC_API_URL ?? 'http://127.0.0.1:8080/posyandu_mobile/api/v1/index.php').replace(/\/$/, '');
+export const baseUrl = (process.env.EXPO_PUBLIC_API_URL ?? 'http://127.0.0.1:8080/posyandu_mobile/api/v1/index.php').replace(/\/$/, '');
 export type Branding = { app_name: string; logo_version: string | null; developed_by: string | null; used_by: string | null };
 export const defaultBranding: Branding = { app_name: 'Smart Posyandu', logo_version: null, developed_by: null, used_by: null };
 
@@ -31,6 +31,8 @@ export class ApiError extends Error {
   }
 }
 
+export class ApiUnavailable extends Error {}
+
 export async function request<T>(path: string, token?: string, body?: object, method = body ? 'POST' : 'GET'): Promise<T> {
   let response: Response;
   const controller = new AbortController();
@@ -46,14 +48,16 @@ export async function request<T>(path: string, token?: string, body?: object, me
       body: body ? JSON.stringify(body) : undefined,
       signal: controller.signal,
     });
-  } catch {
-    throw new Error('Tidak dapat terhubung ke server Posyandu.');
+    const data = await response.json().catch(() => null);
+    if (response.status >= 500 || (response.ok && !data)) {
+      throw new ApiUnavailable('Server Posyandu sedang tidak dapat memproses permintaan.');
+    }
+    if (!response.ok) throw new ApiError(response.status, data?.error ?? 'Respons server tidak dapat diproses.');
+    return data as T;
+  } catch (error) {
+    if (error instanceof ApiError || error instanceof ApiUnavailable) throw error;
+    throw new ApiUnavailable('Tidak dapat terhubung ke server Posyandu.');
   } finally {
     clearTimeout(timeout);
   }
-  const data = await response.json().catch(() => null);
-  if (!response.ok || !data) {
-    throw new ApiError(response.status, data?.error ?? 'Respons server tidak dapat diproses.');
-  }
-  return data as T;
 }

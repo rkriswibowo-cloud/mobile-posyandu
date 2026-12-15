@@ -51,12 +51,14 @@ function measurement(mixed $value, float $min, float $max, string $label): float
 }
 
 try {
-    // Allow loopback and private LAN devices during local Wi-Fi / XAMPP testing.
+    // Allow loopback, private LAN, and Tailscale CGNAT (100.64.0.0/10) during testing.
     $remoteIp = $_SERVER['REMOTE_ADDR'] ?? '';
     $isLoopback = in_array($remoteIp, ['127.0.0.1', '::1'], true);
-    $isPrivateLan = filter_var($remoteIp, FILTER_VALIDATE_IP, FILTER_FLAG_IPV4) !== false
+    $ipLong = ip2long($remoteIp);
+    $isPrivateLan = $ipLong !== false
         && filter_var($remoteIp, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) === false;
-    if (!$isLoopback && !$isPrivateLan) {
+    $isTailscale = $ipLong !== false && ($ipLong & 0xFFC00000) === 0x64400000;
+    if (!$isLoopback && !$isPrivateLan && !$isTailscale) {
         fail(403, 'API pengembangan hanya tersedia dari jaringan lokal.');
     }
     $route = trim($_SERVER['PATH_INFO'] ?? '', '/');
@@ -97,16 +99,38 @@ try {
         fail(401, 'Silakan masuk kembali.');
     }
     $hash = hash('sha256', $matches[1]);
-    $user = query($db, 'SELECT u.id, u.nama, u.role, p.revision AS photo_version FROM mobile_sessions s JOIN users u ON u.id = s.user_id
+    $user = query($db, 'SELECT u.id, u.nama, u.role, p.revision AS photo_version,
+        TIMESTAMPDIFF(SECOND, UTC_TIMESTAMP(), s.expires_at) AS session_seconds FROM mobile_sessions s JOIN users u ON u.id = s.user_id
         LEFT JOIN mobile_profile_photos p ON p.user_id = u.id
         WHERE s.token_hash = ? AND s.expires_at > UTC_TIMESTAMP()', [$hash])->fetch();
     if (!$user) {
         fail(401, 'Sesi berakhir. Silakan masuk kembali.');
     }
+    $sessionSeconds = (int)$user['session_seconds'];
+    unset($user['session_seconds']);
     if ($route === 'branding') {
         writeBranding($db, $method, $user);
     }
     $staff = in_array($user['role'], ['admin', 'kader', 'bidan'], true);
+
+    if ($method === 'POST' && $route === 'fallback/credential') {
+        if (!$staff) fail(403, 'Hanya petugas yang dapat menyimpan pemeriksaan sementara.');
+        $device = body()['device'] ?? null;
+        if (!is_string($device) || !preg_match('/^[a-f0-9]{32}$/D', $device)) {
+            fail(422, 'Identitas penyimpanan tidak valid.');
+        }
+        $secret = getenv('POSYANDU_FALLBACK_SIGNING_KEY');
+        if ((!is_string($secret) || $secret === '') && is_file(__DIR__ . '/.fallback.key')) {
+            $secret = trim((string)@file_get_contents(__DIR__ . '/.fallback.key'));
+        }
+        if (!is_string($secret) || !preg_match('/^[a-f0-9]{64}$/D', $secret)) {
+            fail(503, 'Penyimpanan cadangan Google belum dikonfigurasi.');
+        }
+        $expires = time() + min($sessionSeconds, 43200);
+        $scope = hash_hmac('sha256', 'scope:' . $user['id'] . ':' . $device, $secret);
+        $claims = $scope . '.' . $expires;
+        respond(200, ['credential' => $claims . '.' . hash_hmac('sha256', 'posyandu-fallback:' . $claims, $secret), 'expires' => $expires]);
+    }
 
     if ($method === 'GET' && $route === 'me') {
         respond(200, ['user' => $user]);

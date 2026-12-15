@@ -1,10 +1,9 @@
 import { useRef, useState, type ComponentRef, type ReactNode } from 'react';
 import { ActivityIndicator, Image, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
-import { BrandImage, Icon } from './ui';
+import { BrandImage, Icon, palette } from './ui';
 import { defaultBranding, type Branding } from './api';
 
-const teal = '#007e7e';
-const ink = '#10222b';
+const ink = palette.ink;
 const fieldColor = '#506475';
 
 export function LoginScreen({ username, password, busy, onUsername, onPassword, onSubmit, feedback, logo, branding }: {
@@ -21,10 +20,12 @@ export function LoginScreen({ username, password, busy, onUsername, onPassword, 
   return <>
     <View style={login.brand}>
       <View style={login.wordmark}>
-        <View style={login.logo}><BrandImage uri={logo} size={62} fallback={<>
-          <Icon name="home" size={53} color={teal} />
-          <View style={login.logoHeart}><Icon name="heart" size={22} color="#fff" /></View>
-        </>} />
+        <View style={login.logo}>
+          <BrandImage
+            uri={logo}
+            size={62}
+            fallback={<Image accessible={false} source={require('./assets/posyandu-logo.png')} resizeMode="contain" style={{ width: 62, height: 62, borderRadius: 14 }} />}
+          />
         </View>
         <View style={login.brandText} accessibilityRole="header" accessible accessibilityLabel={branding.app_name}>
           <Text style={login.brandName}>{branding.app_name === defaultBranding.app_name ? 'Smart\nPosyandu' : branding.app_name}</Text>
@@ -67,9 +68,13 @@ export function LoginScreen({ username, password, busy, onUsername, onPassword, 
           <Text style={login.submitText}>{busy ? 'Memproses…' : 'Masuk'}</Text>
         </Pressable>
         <Text style={login.help}>Belum punya akun atau lupa kata sandi? Hubungi petugas posyandu.</Text>
-        {!!branding.developed_by && <Text style={login.help}>Dikembangkan oleh {branding.developed_by}</Text>}
-        {!!branding.used_by && <Text style={login.help}>Dipakai oleh {branding.used_by}</Text>}
       </View>
+      {(!!branding.developed_by || !!branding.used_by) && (
+        <View style={login.footer}>
+          {!!branding.developed_by && <Text style={login.footerText}>Dikembangkan oleh {branding.developed_by}</Text>}
+          {!!branding.used_by && <Text style={login.footerText}>Dipakai oleh {branding.used_by}</Text>}
+        </View>
+      )}
     </View>
   </>;
 }
@@ -83,8 +88,8 @@ const login = StyleSheet.create({
   brandName: { color: ink, fontSize: 27, lineHeight: 28, fontWeight: '900', letterSpacing: -0.75, includeFontPadding: false },
   tagline: { color: ink, fontSize: 13, textAlign: 'center', fontWeight: '500' },
   illustration: { width: '100%', backgroundColor: '#d9f3ee' },
-  sheet: { flexGrow: 1, marginTop: -27, borderTopLeftRadius: 34, borderTopRightRadius: 34, backgroundColor: '#fbfdfd', overflow: 'hidden' },
-  form: { width: '100%', maxWidth: 420, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 23, paddingBottom: 69, gap: 12 },
+  sheet: { flexGrow: 1, justifyContent: 'space-between', marginTop: -27, borderTopLeftRadius: 34, borderTopRightRadius: 34, backgroundColor: '#fbfdfd', overflow: 'hidden' },
+  form: { width: '100%', maxWidth: 420, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 23, paddingBottom: 24, gap: 12 },
   heading: { alignItems: 'center', gap: 4, marginBottom: 6 },
   title: { color: ink, fontSize: 25, fontWeight: '900', letterSpacing: -0.45, textAlign: 'center' },
   subtitle: { color: '#344e57', fontSize: 14, textAlign: 'center' },
@@ -94,13 +99,15 @@ const login = StyleSheet.create({
   trailing: { width: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   input: { color: ink, flex: 1, minWidth: 0, minHeight: 48, fontSize: 15, paddingVertical: 9, paddingHorizontal: 0 },
   submit: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 9, borderRadius: 28,
-    backgroundColor: teal, minHeight: 50, paddingHorizontal: 16, paddingVertical: 11, marginTop: 5 },
+    backgroundColor: palette.green, minHeight: 50, paddingHorizontal: 16, paddingVertical: 11, marginTop: 5 },
   submitText: { color: '#fff', fontSize: 16, fontWeight: '800', textAlign: 'center', flexShrink: 1 },
-  inactive: { backgroundColor: '#3b8282' },
-  pressed: { backgroundColor: '#006a6a' },
+  inactive: { backgroundColor: '#527766' },
+  pressed: { backgroundColor: palette.forest },
   help: { color: '#344e57', fontSize: 13, lineHeight: 19, textAlign: 'center', paddingHorizontal: 8 },
+  footer: { width: '100%', maxWidth: 420, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 12, paddingBottom: 18, gap: 2, alignItems: 'center' },
+  footerText: { color: '#506475', fontSize: 12, lineHeight: 17, textAlign: 'center', fontWeight: '500' },
   waveLeft: { position: 'absolute', left: -118, bottom: -105, width: 360, height: 152, transform: [{ rotate: '15deg' }],
-    borderRadius: 100, backgroundColor: '#d3efe5' },
+    borderRadius: 100, backgroundColor: palette.mint },
   waveRight: { position: 'absolute', right: -137, bottom: -100, width: 385, height: 151, transform: [{ rotate: '-18deg' }],
     borderRadius: 100, backgroundColor: '#bde8e5' },
 });
