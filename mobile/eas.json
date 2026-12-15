@@ -13,7 +13,8 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://posyandu.sip-oke.my.id/api/v1/index.php"
+        "EXPO_PUBLIC_API_URL": "https://posyandu.sip-oke.my.id/api/v1/index.php",
+        "EXPO_PUBLIC_FALLBACK_URL": "https://script.google.com/macros/s/AKfycbyAmmOPU8LXta1c3cifwPYL5itFlx8eBmuVt668DzD4pBNnuWS0Zmsk1dp7m8QDUKeHIw/exec"
       }
     },
     "production": {
@@ -21,7 +22,8 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://posyandu.sip-oke.my.id/api/v1/index.php"
+        "EXPO_PUBLIC_API_URL": "https://posyandu.sip-oke.my.id/api/v1/index.php",
+        "EXPO_PUBLIC_FALLBACK_URL": "https://script.google.com/macros/s/AKfycbyAmmOPU8LXta1c3cifwPYL5itFlx8eBmuVt668DzD4pBNnuWS0Zmsk1dp7m8QDUKeHIw/exec"
       }
     }
   },
