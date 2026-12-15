@@ -11,7 +11,7 @@ import { Dashboard, Profile, Reports, type Shortcut } from './Overview';
 import { Growth, Immunizations } from './ChildDetails';
 import { LoginScreen } from './LoginScreen';
 import { MonthlyReport } from './MonthlyReport';
-import { initFallbackConfig, isFallbackCloudEnabled, pendingExaminationCount, prepareFallback, savePendingExamination, syncPendingExaminations } from './fallbackStorage';
+import { initFallbackConfig, pendingExaminationCount, prepareFallback, savePendingExamination, syncPendingExaminations } from './fallbackStorage';
 
 const sessionKey = 'posyandu.session';
 const roles = { admin: 'Admin', kader: 'Kader', bidan: 'Bidan', user: 'Orang tua / wali' };
@@ -324,12 +324,6 @@ function AppContent() {
       <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag"
         contentContainerStyle={session ? [styles.content, narrow && layout.narrow] : layout.loginContent}>
         {!!session && feedback}
-        {!!session && session.user.role !== 'user' && !editing && (pendingExams > 0 || (isFallbackCloudEnabled() && page === 'home' && !child)) && <Card>
-          <PanelTitle icon="time-outline" title="Pemeriksaan tertunda" description={pendingExams > 0
-            ? `${pendingExams} pemeriksaan tersimpan di HP dan menunggu server utama.`
-            : 'Ambil cadangan Google dan kirim ke server utama.'} />
-          <Button label="Sinkronkan pemeriksaan" icon="sync-outline" disabled={busy} onPress={() => void run(syncExams)} />
-        </Card>}
         {!session ? (
           <LoginScreen branding={branding} logo={logo} username={username} password={password} busy={busy} onUsername={setUsername}
             onPassword={setPassword} onSubmit={() => void run(login)} feedback={feedback} />
