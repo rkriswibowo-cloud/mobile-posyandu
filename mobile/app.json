@@ -2,7 +2,7 @@
   "expo": {
     "name": "Posyandu Mobile",
     "slug": "posyandu-mobile",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "plugins": [
       "expo-secure-store",
@@ -34,16 +34,12 @@
       ]
     ],
     "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#016764"
-    },
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "versionCode": 2,
       "package": "id.posyandu.mobile",
       "adaptiveIcon": {
         "backgroundColor": "#0389A3",
