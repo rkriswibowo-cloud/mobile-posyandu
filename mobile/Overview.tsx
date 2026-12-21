@@ -6,6 +6,7 @@ import { logoUrl, profilePhotoUrl, request, type Branding, type Child, type User
 import { BrandImage, Button, Card, EmptyState, Field, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, type IconName, type ScreenActions } from './ui';
 import { getFallbackUrl, isFallbackCloudEnabled, prepareFallback, saveFallbackUrl } from './fallbackStorage';
 import { TerritorySelector } from './TerritorySelector';
+import * as Updates from 'expo-updates';
 
 export type Shortcut = { label: string; icon: IconName; tone: keyof typeof tones; onPress: () => void };
 const tones = {
@@ -358,6 +359,7 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
     )}
     <Text accessibilityRole="header" style={styles.subheading}>Pengaturan</Text>
     <View style={account.settings}>
+      <UpdateSetting busy={busy} />
       {manageBranding && <BrandingSetting token={token} busy={busy} run={run} branding={branding} onSave={onBrandingChange} />}
       {canManageBackup && (
         <BackupSetting
@@ -599,7 +601,65 @@ function BrandingSetting({ token, busy, run, branding, onSave }: ScreenActions &
   </>;
 }
 
+function UpdateSetting({ busy }: { busy: boolean }) {
+  const [open, setOpen] = useState(false);
+  const [working, setWorking] = useState(false);
+  const [message, setMessage] = useState('');
+  const state = Updates.useUpdates();
+  const enabled = !__DEV__ && Updates.isEnabled;
+  const pending = state.isUpdatePending;
+  const available = state.isUpdateAvailable;
+  const loading = working || state.isChecking || state.isDownloading;
+  const failed = !!(state.checkError || state.downloadError);
+  const badge = pending ? 'Siap' : available ? 'Baru' : '';
+
+  async function check() {
+    if (!enabled || busy || loading || pending) return;
+    setWorking(true);
+    setMessage('');
+    try {
+      const result = await Updates.checkForUpdateAsync();
+      if (result.isAvailable || result.isRollBackToEmbedded) {
+        const next = await Updates.fetchUpdateAsync();
+        if (!next.isNew && !next.isRollBackToEmbedded) setMessage('Belum ada pembaruan yang bisa diunduh.');
+      } else {
+        setMessage('Aplikasi sudah menggunakan versi terbaru.');
+      }
+    } catch {
+      setMessage('Pembaruan belum berhasil. Periksa koneksi dan coba lagi nanti.');
+    } finally {
+      setWorking(false);
+    }
+  }
+
+  let status = 'Pembaruan diperiksa otomatis saat aplikasi dibuka.';
+  if (!enabled) status = __DEV__ ? 'Pembaruan tersedia di APK rilis. Expo Go memakai server pengembangan.' : 'Pembaruan tidak aktif pada versi ini.';
+  else if (pending) status = 'Pembaruan siap. Tutup sepenuhnya lalu buka kembali aplikasi setelah pekerjaan selesai.';
+  else if (state.isDownloading) status = 'Mengunduh pembaruan…';
+  else if (loading) status = 'Memeriksa pembaruan…';
+  else if (message) status = message;
+  else if (failed) status = 'Pembaruan belum berhasil. Versi saat ini tetap bisa digunakan.';
+  else if (available) status = 'Pembaruan tersedia untuk diunduh.';
+  else if (state.lastCheckForUpdateTimeSinceRestart) status = 'Aplikasi sudah menggunakan versi terbaru.';
+
+  return <View style={account.updateRow}>
+    <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }}
+      onPress={() => setOpen(!open)} style={({ pressed }) => [account.setting, pressed && account.pressed]}>
+      <View style={account.settingIcon}><Icon name="cloud-download-outline" size={19} /></View>
+      <Text style={account.settingTitle}>Pembaruan aplikasi</Text>
+      {enabled && !!badge && <Tag text={badge} />}
+      <Icon name={open ? 'chevron-up' : 'chevron-down'} size={18} />
+    </Pressable>
+    {open && <View style={account.passwordForm}>
+      <Text accessibilityLiveRegion="polite" style={styles.muted}>{status}</Text>
+      {enabled && !pending && <Button secondary label={available ? 'Unduh pembaruan' : 'Periksa pembaruan'}
+        disabled={busy || loading} onPress={() => void check()} />}
+    </View>}
+  </View>;
+}
+
 const account = StyleSheet.create({
+  updateRow: { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: palette.border },
   profile: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   avatar: { backgroundColor: palette.mint, width: 54, height: 54, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   identity: { flex: 1, minWidth: 0, gap: 4 },
