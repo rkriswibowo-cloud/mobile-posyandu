@@ -11,6 +11,7 @@ import { Dashboard, Profile, Reports, type Shortcut } from './Overview';
 import { Growth, Immunizations } from './ChildDetails';
 import { LoginScreen } from './LoginScreen';
 import { MonthlyReport } from './MonthlyReport';
+import { MasterData } from './MasterData';
 import { initFallbackConfig, pendingExaminationCount, prepareFallback, savePendingExamination, syncPendingExaminations } from './fallbackStorage';
 
 const sessionKey = 'posyandu.session';
@@ -22,7 +23,7 @@ const navigation: { page: Page; label: string; icon: IconName }[] = [
   { page: 'profil', label: 'Akun', icon: 'person-circle-outline' },
 ];
 
-type Page = 'home' | 'profil' | 'laporan' | Resource;
+type Page = 'home' | 'profil' | 'laporan' | 'master' | Resource;
 type ChildTab = 'pemeriksaan' | 'imunisasi' | 'pertumbuhan';
 type ScheduleNotification = {
   id: number;
@@ -275,12 +276,13 @@ function AppContent() {
   }
   shortcuts.push({ label: 'Tumbuh kembang', icon: 'bar-chart-outline', tone: 'blue', onPress: () => navigate('laporan') });
   if (session?.user.role === 'admin') {
+    shortcuts.push({ label: 'Master wilayah', icon: 'map-outline', tone: 'teal', onPress: () => navigate('master') });
     shortcuts.push({ label: 'Akun pengguna', icon: 'people-circle-outline', tone: 'violet', onPress: () => navigate('pengguna') });
   }
   shortcuts.push({ label: 'Jadwal kegiatan', icon: 'calendar-outline', tone: 'orange', onPress: () => navigate('jadwal') });
   const showBack = !!session && (!!child || page !== 'home');
   const logo = logoUrl(branding.logo_version);
-  const activeTab = page === 'jadwal' ? 'home' : page === 'ibu-hamil' || page === 'jenis-imunisasi' || page === 'pengguna'
+  const activeTab = page === 'jadwal' ? 'home' : page === 'ibu-hamil' || page === 'jenis-imunisasi' || page === 'pengguna' || page === 'master'
     ? 'balita' : page;
   const feedback = <>
     {!!notice && <View style={[layout.feedback, layout.success]}><Icon name="checkmark-circle-outline" size={19} />
@@ -330,6 +332,11 @@ function AppContent() {
         ) : !child && page === 'home' ? (
           <Dashboard token={session.token} busy={busy} run={run} user={session.user} roleLabel={roles[session.user.role]}
             shortcuts={shortcuts} onSchedule={() => navigate('jadwal')} />
+        ) : !child && page === 'master' ? (
+          <>
+            <SectionHeader compact icon="map-outline" title="Master Wilayah & Data" subtitle="Kelola wilayah, Puskesmas, desa binaan, Posyandu, dan penugasan petugas." />
+            <MasterData token={session.token} busy={busy} run={run} />
+          </>
         ) : !child && page === 'laporan' ? (
           <>
             {canManageExams && <MonthlyReport token={session.token} busy={busy} run={run} branding={branding} user={session.user} />}
@@ -338,7 +345,7 @@ function AppContent() {
               setTab('pertumbuhan');
             })} />
           </>
-        ) : !child && page !== 'home' && page !== 'laporan' ? (
+        ) : !child && page !== 'home' && page !== 'laporan' && page !== 'master' ? (
           <>
             <SectionHeader compact={page !== 'profil' && page !== 'jadwal'} icon={page === 'profil' ? 'person-circle-outline' : resourceIcons[page]}
               title={page === 'profil' ? 'Akun saya' : page === 'balita' && session.user.role === 'user' ? 'Anak terhubung' : resources[page].title} />

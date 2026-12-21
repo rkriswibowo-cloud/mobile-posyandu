@@ -61,11 +61,14 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
     requireAccess($user, ['admin']);
     $id = isset($matches[1]) ? (int)$matches[1] : null;
     if ($method === 'GET') {
-        $columns = 'SELECT id, nama, username, role, created_at FROM users';
+        $columns = 'SELECT u.id, u.nama, u.username, u.role, u.created_at,
+            pp.jenis_petugas, pp.nomor_str, pp.nomor_sip, pp.izin_tindakan_klinis
+            FROM users u
+            LEFT JOIN profil_petugas pp ON pp.user_id = u.id';
         if ($id === null) {
-            respond(200, ['data' => query($db, "$columns ORDER BY nama, id")->fetchAll()]);
+            respond(200, ['data' => query($db, "$columns ORDER BY u.nama, u.id")->fetchAll()]);
         }
-        $account = query($db, "$columns WHERE id = ?", [$id])->fetch();
+        $account = query($db, "$columns WHERE u.id = ?", [$id])->fetch();
         if (!$account) fail(404, 'Pengguna tidak ditemukan.');
         $account['relasi_balita'] = query($db, 'SELECT balita_id, hubungan FROM user_balita WHERE user_id = ? ORDER BY balita_id', [$id])->fetchAll();
         respond(200, ['data' => $account]);
@@ -77,6 +80,7 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
     }
     $values = [];
     $links = [];
+    $petugasProfile = null;
     if (!$deleting) {
         $data = body();
         $role = $data['role'] ?? null;
@@ -88,6 +92,19 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
         ];
         if ($id === null || array_key_exists('password', $data)) $values['password'] = newPassword($data['password'] ?? null);
         if ($role === 'user') $links = guardianLinks($data['relasi_balita'] ?? null);
+        if (in_array($role, ['kader', 'bidan'], true)) {
+            $defaultJenis = $role === 'bidan' ? 'bidan' : 'kader';
+            $jenis = isset($data['jenis_petugas']) && $data['jenis_petugas'] !== '' ? (string)$data['jenis_petugas'] : $defaultJenis;
+            if (!in_array($jenis, ['kader', 'bidan', 'nakes_desa'], true)) {
+                fail(422, 'Jenis petugas harus kader, bidan, atau nakes_desa.');
+            }
+            $petugasProfile = [
+                'jenis_petugas' => $jenis,
+                'nomor_str' => isset($data['nomor_str']) && trim((string)$data['nomor_str']) !== '' ? substr(trim((string)$data['nomor_str']), 0, 64) : null,
+                'nomor_sip' => isset($data['nomor_sip']) && trim((string)$data['nomor_sip']) !== '' ? substr(trim((string)$data['nomor_sip']), 0, 64) : null,
+                'izin_tindakan_klinis' => !empty($data['izin_tindakan_klinis']) ? 1 : ($jenis === 'bidan' ? 1 : 0),
+            ];
+        }
     }
     $db->beginTransaction();
     try {
@@ -116,6 +133,28 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
         foreach ($links as $childId => $relationship) {
             query($db, 'INSERT INTO user_balita (user_id, balita_id, hubungan) VALUES (?, ?, ?)', [$accountId, $childId, $relationship]);
         }
+        if ($petugasProfile !== null) {
+            query(
+                $db,
+                'INSERT INTO profil_petugas (user_id, jenis_petugas, nomor_str, nomor_sip, izin_tindakan_klinis, aktif)
+                 VALUES (?, ?, ?, ?, ?, 1)
+                 ON DUPLICATE KEY UPDATE
+                   jenis_petugas = VALUES(jenis_petugas),
+                   nomor_str = VALUES(nomor_str),
+                   nomor_sip = VALUES(nomor_sip),
+                   izin_tindakan_klinis = VALUES(izin_tindakan_klinis),
+                   aktif = 1',
+                [$accountId, $petugasProfile['jenis_petugas'], $petugasProfile['nomor_str'], $petugasProfile['nomor_sip'], $petugasProfile['izin_tindakan_klinis']]
+            );
+        }
+        writeAuditLog(
+            $db,
+            (int)$user['id'],
+            $id === null ? 'tambah' : 'ubah',
+            'users',
+            $accountId,
+            ($id === null ? 'Menambah' : 'Memperbarui') . " pengguna {$values['username']} ({$values['role']})"
+        );
         if ($id !== null && (isset($values['password']) || $existing !== $values['role'])) {
             query($db, 'DELETE FROM mobile_sessions WHERE user_id = ?', [$id]);
         }

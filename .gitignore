@@ -3,3 +3,5 @@ mobile/.expo/
 mobile/dist/
 mobile/.env.local
 api/v1/.fallback.key
+
+database/backups/

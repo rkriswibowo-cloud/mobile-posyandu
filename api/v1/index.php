@@ -5,6 +5,7 @@ require_once __DIR__ . '/growth.php';
 require_once __DIR__ . '/resources.php';
 require_once __DIR__ . '/accounts.php';
 require_once __DIR__ . '/branding.php';
+require_once __DIR__ . '/master.php';
 
 date_default_timezone_set('Asia/Jakarta');
 header('Content-Type: application/json; charset=utf-8');
@@ -139,6 +140,7 @@ try {
         query($db, 'DELETE FROM mobile_sessions WHERE token_hash = ?', [$hash]);
         respond(200, ['ok' => true]);
     }
+    handleMasterRoutes($db, $method, $route, $user);
     handleAccounts($db, $route, $method, $user);
     handleResources($db, $route, $method, $user);
     if ($method === 'GET' && $route === 'balita') {

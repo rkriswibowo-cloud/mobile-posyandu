@@ -32,11 +32,40 @@ export class ApiError extends Error {
 }
 
 export class ApiUnavailable extends Error {}
+class RequestTimeout extends Error {}
 
 export async function request<T>(path: string, token?: string, body?: object, method = body ? 'POST' : 'GET'): Promise<T> {
+  const stage = path === 'login' ? 'Masuk' : path === 'balita' ? 'Memuat data balita' : path === 'me' ? 'Memeriksa sesi' : 'Menghubungi server';
+  const canRetry = method === 'GET' && body === undefined;
+  const route = path.split(/[/?]/)[0];
+  for (let attempt = 1; ; attempt++) {
+    const started = Date.now();
+    try {
+      const result = await sendRequest<T>(path, token, body, method, canRetry && attempt === 1 ? 10000 : 30000);
+      if (__DEV__) console.log('[PosAPI]', route, 'OK', Date.now() - started);
+      return result;
+    } catch (error) {
+      const timedOut = error instanceof RequestTimeout || (error instanceof Error && error.name === 'AbortError');
+      const networkFailure = error instanceof Error && /^(fetch failed|network request failed|failed to fetch)/i.test(error.message);
+      if (__DEV__) console.log('[PosAPI]', route, attempt, timedOut ? 'timeout' : networkFailure ? 'network' : error instanceof ApiError ? error.status : 'error', Date.now() - started);
+      if (error instanceof ApiError || error instanceof ApiUnavailable) throw error;
+      if (canRetry && attempt === 1 && (timedOut || networkFailure)) {
+        await new Promise(resolve => setTimeout(resolve, 800));
+        continue;
+      }
+      if (timedOut) {
+        throw new ApiUnavailable(stage + ': server belum merespons dalam 30 detik. Coba lagi.');
+      }
+      if (!networkFailure) throw error;
+      throw new ApiUnavailable(stage + ': koneksi ke server gagal. Periksa internet lalu coba lagi.');
+    }
+  }
+}
+
+async function sendRequest<T>(path: string, token: string | undefined, body: object | undefined, method: string, timeoutMs: number): Promise<T> {
   let response: Response;
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 12000);
+  const timeout = setTimeout(() => controller.abort(), timeoutMs);
   try {
     response = await fetch(`${baseUrl}/${path}`, {
       method,
@@ -48,15 +77,18 @@ export async function request<T>(path: string, token?: string, body?: object, me
       body: body ? JSON.stringify(body) : undefined,
       signal: controller.signal,
     });
-    const data = await response.json().catch(() => null);
+    const data = await response.json().catch(error => {
+      if (error instanceof SyntaxError) return null;
+      throw error;
+    });
     if (response.status >= 500 || (response.ok && !data)) {
       throw new ApiUnavailable('Server Posyandu sedang tidak dapat memproses permintaan.');
     }
     if (!response.ok) throw new ApiError(response.status, data?.error ?? 'Respons server tidak dapat diproses.');
     return data as T;
   } catch (error) {
-    if (error instanceof ApiError || error instanceof ApiUnavailable) throw error;
-    throw new ApiUnavailable('Tidak dapat terhubung ke server Posyandu.');
+    if (controller.signal.aborted) throw new RequestTimeout();
+    throw error;
   } finally {
     clearTimeout(timeout);
   }

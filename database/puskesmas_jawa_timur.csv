@@ -1,0 +1,977 @@
+﻿kode_registrasi,nama,alamat,kecamatan,kabupaten_kota,provinsi,kode_provinsi,kode_kabupaten_kota,kode_kecamatan,jenis_pelayanan,karakteristik_wilayah_kerja,versi_sumber,halaman_pdf,no_sumber
+1000101311,DONOROJO,Jl. Donorojo-Kalak RT 02 RW 01 Dsn. Druju,Donorojo,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4900
+1000101426,KALAK,RT 04 RW 02 Dsn. Krajan Kulon,Donorojo,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4901
+1000101385,CANDI,Jl.Pacitan-Watukarung KM 14 RT 03 RW 02 Dsn. Krajan,Pringkuku,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4902
+1000101438,PRINGKUKU,Jl.Tumpak Rinjing KM 22 RT 01 RW 09 Dsn. Bulu,Pringkuku,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4903
+1000101256,PUNUNG,Jl. Solo-Pacitan KM 17 RT 02 RW 05 Dsn. Margorejo,Punung,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4904
+1000101323,GONDOSARI,Jl. Gondosari-Ploso RT 01 RW 01 Dsn. Krajan,Punung,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4905
+1000101359,PACITAN,Jl. Grindulu no. 33 RT 03 RW 02 Dsn. Duduhan,Pacitan,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4906
+1000101361,TANJUNGSARI,Jl. Basuki Rahmat No. 20 RT 03 RW 01 Dsn. Kebonredi,Pacitan,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4907
+1000101282,KEBONAGUNG,Jl. Raya Kebonagung KM 06 RT 03 RW 04 Dsn. Bolo,Kebonagung,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4908
+1000101402,KETROWONOJOYO,Jl. Pacitan- Lorok KM 17 Dsn. Wonojoyo,Kebonagung,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4909
+1000101294,ARJOSARI,Jl. Raya Nawangan KM 02 RT 01 RW 01 Dsn. Krajankulon,Arjosari,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4910
+1000101397,KEDUNGBENDO,Jl. Raya Pacitan-Ponorogo KM 19 RT 02 RW 01 Dsn. Krajan,Arjosari,Pacitan,Jawa Timur,35,35.01,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4911
+1000101244,PAKISBARU,Jl. Raya Bandar-Pacitan KM 50 RT 03 RW 06 Dsn. Bulu,Nawangan,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4912
+1000101335,NAWANGAN,Jl Raya Nawangan-Pakisbaru KM 1 RT 04 RW 01 Dsn. Krajan,Nawangan,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4913
+1000101268,BANDAR,Jl. Raya Bandar RT 01 RW 04 Dsn. Krajan,Bandar,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4914
+1000101373,JERUK,Jl. Raya Purwantoro-Jeruk RT 01 RW 04 Dsn. Krajan,Bandar,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4915
+1000101232,GEMAHARJO,Jl. Raya Pacitan-Ponorogo KM 46 RT 03 RW 06 Dsn. Dondong,Tegalombo,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4916
+1000101309,TEGALOMBO,Jl. Raya Pacitan-Ponorogo KM 35 RT 13 RW 03 Dsn. Krajan,Tegalombo,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4917
+1000101206,BUBAKAN,Jl Tulakan-Tegalombo KM. 4 RT. 003 RW. 006 Dsn. Saman,Tulakan,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4918
+1000101218,TULAKAN,Jl. Raya Tulakan KM 25 RT 04 RW 01 Dsn. Krajan,Tulakan,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4919
+1000101220,NGADIROJO,Jl. Raya Pacitan-Lorok RT 05 RW 04 Dsn. Barak,Ngadirojo,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4920
+1000101414,WONOKARTO,Jl. Lorok-Ponorogo km 9 Wonokarto RT 01 RW 02 Dsn. Krajan,Ngadirojo,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4921
+1000101270,SUKOREJO,Jl. Kaligoro No. 04 RT 01 RW 01 Dsn. Krajan,Sudimoro,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4922
+1000101347,SUDIMORO,Jl. Raya Sudimoro RT 02 RW 01 Dsn. Krajan,Sudimoro,Pacitan,Jawa Timur,35,35.01,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4923
+1000080464,NAILAN,Jl.Raya Ponorogo - Pacitan No.49,Slahung,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,212,4924
+1000080579,SLAHUNG,"Jl. Jawa No.2, Kec. Slahung",Slahung,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4925
+1000080517,NGRAYUN,"Jl. Raya Ngrayun No.40, Kec. Ngrayun",Ngrayun,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4926
+1005040433,SELUR,Jalan Drs.Soerjadi RT 002 RW 001 Dusun Krajan Desa Selur,Ngrayun,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4927
+1000080438,BUNGKAL,"Jl. Pemuda No.53, Kec. Bungkal",Bungkal,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4928
+1000080426,SAMBIT,"Jl. A.R.Hakim No.11, Tamansari, Kec. Sambit",Sambit,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4929
+1000080684,WRINGINANOM,"Jl. Gajah Mada No.29, Wringin Anom, Kec. Sambit",Sambit,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4930
+1000080567,SAWOO,"Jl. Sunan Kumbul No.84, Ds. Sawoo, Kec. Sawoo",Sawoo,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4931
+1000080581,BONDRANG,Jl. dr. Soetomo 45 Bondrang Sawoo,Sawoo,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4932
+1000080397,SOOKO,"Jl. Sooko - Pulung No.1, Ds. Sooko, Kec. Sooko",Sooko,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4933
+1000080402,PULUNG,"Jl. Dr. Sutomo No.33, Ds. Pulung, Kec. Pulung",Pulung,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4934
+1000080660,KESUGIHAN,"Jl. Raya Kesugihan - Jenangan No.3, Kec. Pulung",Pulung,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4935
+1000080634,MLARAK,Jl Raya Jabung Mlarak NO 181 Mlarak,Mlarak,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4936
+1000080531,JETIS,"Jl. Jend.Sudirman No.51, Kec. Jetis",Jetis,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4937
+1000080622,RONOWIJAYAN,"Jl. Budi Utomo No.06, Ronowijayan, Kec. Siman",Siman,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4938
+1000080696,SIMAN,"Jl. Raya Siman No.48, Kec. Siman",Siman,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4939
+1000080476,BALONG,"Jl. Pemuda No. 4a, Kec. Balong",Balong,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4940
+1000080488,NGRANDU,"Jl. Raya Ngrandu No 18, Ds. Ngrandu, Kec. Kauman",Kauman,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4941
+1001569704,KAUMAN BARU,"Jalan Kartini, Carat, Kauman, Ponorogo, Jawa Timur, 63451",Kauman,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4942
+1000080452,BADEGAN,"Jl. Raya Ponorogo - Solo No.123b, Kec. Badegan",Badegan,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4943
+1000080414,SAMPUNG,"Jl. Raya Sampung No.53, Ds. Sampung, Kec. Sampung",Sampung,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4944
+1000080593,KUNTI,Jl. raya Pasar Kunti No 22 kunti Sampung,Sampung,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4945
+1000080646,SUKOREJO,"Jl. Hayam Wuruk No.1, Kec. Sukorejo",Sukorejo,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4946
+1000080529,BABADAN,"Jl. Raya Ponorogo - Madiun No.06, Kec. Babadan",Babadan,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4947
+1000080672,SUKOSARI,"Jl. Gunung Wilis No.30, Sukasari, Kec. Babadan",Babadan,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4948
+1000080608,PONOROGO SELATAN,"Jl. Pacar No.28, Kec. Ponorogo",Ponorogo,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4949
+1000080610,PONOROGO UTARA,"Jl. Pahlawan No.30, Kec. Ponorogo",Ponorogo,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4950
+1000080505,JENANGAN,"Jl. Raya Jenangan, Kec. Jenangan",Jenangan,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4951
+1000080658,SETONO,"Jl. Niken Gandini No.103, Setono, Kec. Jenangan",Jenangan,Ponorogo,Jawa Timur,35,35.02,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4952
+1000080440,NGEBEL,"Jl. Telaga Ngebel No.7, Kec. Ngebel",Ngebel,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,213,4953
+1000080543,JAMBON,"Jl. Merdeka No.1, Ds. Blembem, Kec. Jambon",Jambon,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4954
+1000080555,PUDAK,"Jl. Pudak - Pulung No.1, Kec. Pudak",Pudak,Ponorogo,Jawa Timur,35,35.02,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4955
+1000057950,PANGGUL,"Jl. Panggul-Dongko, RT 05/RW 02",Panggul,Trenggalek,Jawa Timur,35,35.03,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4956
+1000058007,BODAG,"Jalan PB. Jendral Sudirman, RT 004 RW 001",Panggul,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4957
+1000057871,MUNJUNGAN,Dusun Krajan RT 08 RW 02,Munjungan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4958
+1000057998,PULE,"Jln. Raya Pule - Trenggalek, RT. 01 RW. 01",Pule,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4959
+1000057883,PANDEAN,"Jl.Raya Trenggalek - Panggul , RT 15 RW 03",Dongko,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4960
+1000057912,DONGKO,Jalan Raya Dongko Panggul RT 69 RW 04,Dongko,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4961
+1000057845,TUGU,"Ds. Gondang, Kec. Tugu",Tugu,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4962
+1000057900,PUCANGANAK,"Jalan Raya Trenggalek-Ponorogo KM 12, RT 14 RW 06",Tugu,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4963
+1000057833,KARANGAN,"Jl. Raya Karangan, RT.5/RW.2",Karangan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4964
+1000057948,KAMPAK,"Ds. Bendoagung, Kec. Kampak",Kampak,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4965
+1000057869,SLAWE,"Jl. Raya Prigi, Rt. 10, Rw.01",Watulimo,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4966
+1000057962,WATULIMO,"Jl. Raya Pantai Prigi, RT 024, RW 005",Watulimo,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4967
+1000057986,BENDUNGAN,"Jl. Raya Sumurup - Bendungan, RT. 32/ RW. 10",Bendungan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4968
+1000057895,KARANGANYAR,Jalan Gandusari-kampak,Gandusari,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4969
+1000057924,GANDUSARI,Jalan Gandusari-Kampak Rt 03 Rw 02,Gandusari,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4970
+1000058033,TRENGGALEK,"Jl. Soekarno Hatta Ds. Karangsuko, Kec. Trenggalek",Trenggalek,Trenggalek,Jawa Timur,35,35.03,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4971
+1000058045,REJOWINANGUN,"Jln. Kanjeng Jimat Nomor 196, RT. 002, RW. 001",Trenggalek,Trenggalek,Jawa Timur,35,35.03,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4972
+1000057857,POGALAN,"JALAN RAYA TRENGGALEK- TULUNGAGUNG KM.09, RT 01 RW 01",Pogalan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4973
+1000058021,NGULANKULON,JALAN SRIWULAN RT19 RW05,Pogalan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4974
+1000057936,BARUHARJO,"Ds. Baruharjo, Kec. Durenan",Durenan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4975
+1000058019,DURENAN,RT. 01 RW. 01,Durenan,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4976
+1000057974,SURUH,Jl. Route Jend. Sudirman RT. 15 RW. 06,Suruh,Trenggalek,Jawa Timur,35,35.03,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4977
+1000140135,SEMBUNG,Jl. Moch.Hatta No.36,Tulungagung,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4978
+1000140240,TULUNGAGUNG,Jln. Sentot Prawirodirjo RT 02 Rw 10,Tulungagung,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4979
+1000139978,BOYOLANGU,Jl. Raya Boyolangu,Boyolangu,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4980
+1000140056,BEJI,Jl. Mastrip,Boyolangu,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4981
+1000140147,SIMO,Jl. Iroendini No.15,Kedungwaru,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,214,4982
+1000140226,KEDUNGWARU,Jl. Pahlawan III/5,Kedungwaru,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4983
+1000140082,NGANTRU,Jl. Raya Ngantru,Ngantru,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4984
+1000140123,PUCUNG,Jl. Raya Pucung-Ngantru,Ngantru,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4985
+1000139992,KAUMAN,Jl. Sukarno Hatta No 02,Kauman,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4986
+1000140111,PAGERWOJO,Rt.01 Rw.02,Pagerwojo,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4987
+1000139966,SENDANG,Jl. Raya Sendang,Sendang,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4988
+1000140161,DONO,Jl. Raya Dono,Sendang,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4989
+1000139942,KARANGREJO,Jl. Dahlia No.13,Karangrejo,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4990
+1000140185,JELI,Jl. Raya Jeli,Karangrejo,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4991
+1000140044,GONDANG,Jl. Raya Gondang,Gondang,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4992
+1000140252,TIUDAN,Ds. Tiudan,Gondang,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4993
+1000140197,BENDILWUNGU,Jl. Raya Bendilwungu,Sumbergempol,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4994
+1000140214,SUMBERGEMPOL,Jl. Raya Sumbergempol Rt.02 Rw.04,Sumbergempol,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4995
+1000140109,NGUNUT,"Jl. Raya Ngunut No.1, Rt.04 Rw.02",Ngunut,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4996
+1000140238,BALESONO,Jl. Ds. Balesono,Ngunut,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4997
+1000140020,PUCANGLABAN,Jl. Sarangangin 11 Rt.01/03,Pucanglaban,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4998
+1000140070,REJOTANGAN,Jl. Dhoho No.1,Rejotangan,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,4999
+1000140094,BANJAREJO,Jl. Puskesmas No 1,Rejotangan,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5000
+1000139954,KALIDAWIR,Jl. Melati No.02,Kalidawir,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5001
+1000140159,TUNGGANGRI,Jl. Raden Fattah,Kalidawir,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5002
+1000139980,BESUKI,"Jl.Niyama Rt.01,Rw.04",Besuki,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5003
+1000140173,BESOLE,Jl. Raya Popoh,Besuki,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5004
+1000140032,CAMPURDARAT,Jl. Gorda Wijaya No 1,Campurdarat,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5005
+1000140006,BANDUNG,Jl. Panglima Sudirman No.18,Bandung,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5006
+1000140018,BANGUNJAYA,"Jl. Raya Bangunjaya No 1, Ds. Bangunjaya Kec. Pakel",Pakel,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5007
+1000140202,PAKEL,Jl. Empu Sendok No 54,Pakel,Tulungagung,Jawa Timur,35,35.04,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5008
+1000140068,TANGGUNGGUNUNG,Jl. Raya Tanggunggunung No 14,Tanggunggunung,Tulungagung,Jawa Timur,35,35.04,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5009
+1000117308,WONODADI,Jl. Raya Wonodadi No. 4 Ds. Wonodadi. Kec. Wonodadi,Wonodadi,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5010
+1000117310,UDANAWU,"Jl. Raya Blitar-Kediri, Ds. Karanggondang, Kec.Udanawu",Udanawu,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,215,5011
+1000117255,SRENGAT,"Jl. Mastrip 16 Kel.Srengat, Kec. Srengat, Kabupaten Blitar, Provinsi Jawa Timur, Kode Pos 66152",Srengat,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5012
+1000117176,KADEMANGAN,"Jl. Trisula No. 78 Kel. Kademangan Kec.Kademangan, Kab.Blitar, Provinsi Jawa Timur Kode Pos 66161",Kademangan,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5013
+1009984510,Suruhwadang,"Jln. Raya Trisula No. 2, Ds. Suruhwadang, Kec. Kademangan, Kab. Blitar Prov Jawa Timur",Kademangan,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5014
+1000117322,BAKUNG,"Jl. Trisula No 03, Kec. Bakung",Bakung,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5015
+1000117267,PONGGOK,"Jl. Jend. Soedirman No 24, Desa/Kelurahan Ponggok, Kec. Ponggok, Kab. Blitar, Provinsi Jawa Timur Kode Pos 66153",Ponggok,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5016
+1000117346,BACEM,JL. Raya Gembongan No.1 Desa/ Kelurahan Gembongan kec. Ponggok Kab.Blitar Prov. Jawa Timur Kode Pos 66153,Ponggok,Blitar,Jawa Timur,35,35.05,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5017
+1000117384,SANANKULON,"Jl. Kediri Kalipucung, Kec. Sanankulon",Sanankulon,Blitar,Jawa Timur,35,35.05,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5018
+1000117231,WONOTIRTO,"Jl. Raya Trisula, Ds.Pasiraman, Kec. Wonotirto",Wonotirto,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5019
+1000117334,NGLEGOK,Jl. Raya Penataran No. 3 Desa Penataran Kec. Nglegok,Nglegok,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5020
+1000117372,KANIGORO,"Dsn Jajar, Desa/ Kelurahan Kanigoro, Kec.Kanigoro, Kab Blitar, Provinsi Jawa Timur Kode Pos 66171",Kanigoro,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5021
+1000117360,GARUM,Jl. Raya Sumberdiren No 41 Garum,Garum,Blitar,Jawa Timur,35,35.05,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5022
+1000117164,SUTOJAYAN,Jl. Raya Utara No. 113 Desa/Kel. Kembangarum Kec. Sutojayan,Sutojayan,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5023
+1000117188,PANGGUNGREJO,Jl. Protokol Panggungrejo Kec. Panggungrejo,Panggungrejo,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5024
+1000117281,TALUN,Jl. Kelud No.19 RT.001 RW.008 Kel/ Desa Talun Kec. Talun Kabupaten Blitar Jawa Timur,Talun,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5025
+1000117243,GANDUSARI,"Jl. Raya Kawi 56, Kec. Gandusari",Gandusari,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5026
+1000117358,SLUMBUNG,JL. Ahmad Yani No. 7 Desa Slumbung Kec. Gandusari,Gandusari,Blitar,Jawa Timur,35,35.05,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5027
+1000117279,BINANGUN,Jl. S.Supriadi No. 19 Kec. Binangun,Binangun,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5028
+1000117396,WLINGI,"Jl. P.Sudirman 106, Kec. Wlingi",Wlingi,Blitar,Jawa Timur,35,35.05,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5029
+1000117217,DOKO,Jl. Sersan Toyib No. 002 Desa Suru Kec. Doko,Doko,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5030
+1000117190,KESAMBEN,Jl.A Yani No 62 Kec. Kesamben,Kesamben,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5031
+1000117293,WATES,Jl. Merdeka No.12 Kec. Wates,Wates,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5032
+1000117205,BORO,Jl. Raya Jarangan RT 1 RW 1 Desa Boro Kec. Selorejo,Selorejo,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5033
+1000117229,SELOPURO,"Jl. Raya Kasim Selopuro Desa/ Kelurahan Selopuro, Kec Selopuro, Kab Blitar, Provinsi Jawa Timur Kode Pos 66185",Selopuro,Blitar,Jawa Timur,35,35.05,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5034
+1000095146,SEMEN,"Jl. Argo Wilis No.127, RT. 003 RW. 008 Ds. Semen Kec. Semen",Semen,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5035
+1000095134,MOJO,"Jl. Raya Mojo No 201, Ds. Mojo, Kec. Mojo",Mojo,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5036
+1000095213,NGADI,Jl. Raya Ngadi No.88 Ds Ngadi Kec. Mojo,Mojo,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5037
+1000095251,PELAS,"Jl. Raya Pelas RT 004/RW 001 Dsn. Pesantren, Ds. Pelas, Kec. Kras",Kras,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5038
+1000095275,KRAS,"Jl. Raya Satya Bakti 222, Ds. Kras, Kec. Kras",Kras,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5039
+1000095081,NGADILUWIH,"Jl. Prof . dr. Moestopo No.86, Ds. Ngadiluwih Kec. Ngadiluwih",Ngadiluwih,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,216,5040
+1000095407,WONOREJO,"Dsn Tegalrejo Ds. Wonorejo, Kec. Ngadiluwih",Ngadiluwih,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5041
+1000095316,BLABAK,"Jl. Raya Kediri - Blitar No 304 RT 003/RW 003, Ds. Blabak, Kec. Kandat",Kandat,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5042
+1000095158,WATES,"Jl. Raya Pare - Wates No. 74 RT 002 RW 001 Ds. Wates, Kec. Wates",Wates,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5043
+1000095237,SILIR,Jl. Wates Kediri Dusun Silir Desa Silir Kec. Wates,Wates,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5044
+1000095380,NGANCAR,"Jl. Kelud No 128 Ds. Ngancar, Kec. Ngancar",Ngancar,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5045
+1000095433,PUNCU,"Jl. Puncak No. 7 RT 002 RW 005 Ds.Puncu, Kec. Puncu",Puncu,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5046
+1000095225,PLOSOKLATEN,Jl. Raya Brenggolo No 204 Ds. Brenggolo Kec. Plosoklaten,Plosoklaten,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5047
+1000095330,PRANGGANG,"Jl. Raya Pare-Wates, Ds Pranggang Kec. Plosoklaten",Plosoklaten,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5048
+1000095263,ADAN-ADAN,Jl. Raya Kediri - Pare No. 242,Gurah,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5049
+1000095354,GURAH,"Jl. Seruji No.10. RT 003 RW 003 Ds.Gurah, Kec. Gurah",Gurah,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5050
+1000095184,PAGU,"Jl. Supriyadi 98 Ds.Pagu, Kec. Pagu",Pagu,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5051
+1000095304,GAMPENG,"Jl. Raya Gampeng 124 , Ds. Gampeng Kec. Gampengrejo",Gampengrejo,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5052
+1000095108,GROGOL,"Jl. Raya Sonorejo, Ds. Sonorejo Kec. Grogol",Grogol,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5053
+1000095110,TANON,"Jl. Raya Kediri Kertosono RT 002/RW 003, Ds. Tanon, Kec. Papar",Papar,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5054
+1000095196,PURWOASRI,Jl. Raya Kediri - Kertosono No.15 RT. 04 RW. 02 Ds Purwoasri Kec. Purwoasri,Purwoasri,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5055
+1000095392,SUMBERJO,Jl. Raya Kunjang - Kertosono KM 3 Desa Klampitan Kec. Purwoasri,Purwoasri,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5056
+1000095201,PUHJARAK,Jl. Raya Papar-Pare KM. 06,Plemahan,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5057
+1000095287,PARE,"Jl. Welirang 4 RT 56 RW 16, Kel. Pare, Kec. Pare",Pare,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5058
+1000095421,SIDOREJO,"Jl. MT Haryono 23 RT 1 RW 1 Ds.Sidorejo, Kec. Pare",Pare,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5059
+1000095445,BENDO,"Jl. Sukarno-Hatta 27 Bendo, Kec. Pare.",Pare,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5060
+1000095160,KEPUNG,Jl. Harinjing No. 23,Kepung,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5061
+1000095366,KELING,"Jl. Raya Kandangan 384 Keling, Kec. Kepung",Kepung,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5062
+1000095122,KANDANGAN,"Jl. Raya Malang No.109, Ds. Kandangan Kec. Kandangan",Kandangan,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5063
+1000095249,TAROKAN,Jl. Sekolahan No. 1,Tarokan,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5064
+1000095342,KUNJANG,Jl. Soekarno - Hatta No. 135 RT 008 RW 002,Kunjang,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5065
+1000095328,TIRON,"Jl. Raya Bulawen Ds. Tiron , Kec. Banyakan",Banyakan,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5066
+1000095419,SAMBI,Jl. Surya No. 84 & 88,Ringinrejo,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5067
+1000095093,KAYENKIDUL,Jl. Soekarno Hatta no.12 Ds.KayenKidul Kec. Kayen Kidul,Kayen Kidul,Kediri,Jawa Timur,35,35.06,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5068
+1000095172,BANGSONGAN,Jl. Raya Bangsongan No 02 RT 02 RW 02 Ds. Bangsongan Kec. Kayen Kidul,Kayen Kidul,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,217,5069
+1000095378,NGASEM,"Jl. Pamenang 516 Ds. Ngasem, Kec. Ngasem",Ngasem,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5070
+1000095299,BADAS,"Jl Puskesmas Ds. Badas, Kec. Badas",Badas,Kediri,Jawa Timur,35,35.06,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5071
+1000073629,DONOMULYO,Jl. Raya Donomulyo No.343 Rt. 07 Rw.02,Donomulyo,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5072
+1000073734,SUMBERMANJING KULON,"Jl. A. Yani No. 27 Rt. 03 Rw. 01 Desa Sumbermanjing Kulon, Kec. Pagak",Pagak,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5073
+1000073772,PAGAK,Jl. Hamid Rusdi No. 84 RT. 05 RW. 01,Pagak,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5074
+1000073758,WONOKERTO,Jl.Raya Wonokerto dusun Gumukmojo RT.53 RW.11.Wonokerto Kec. Bantur,Bantur,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5075
+1000073954,BANTUR,jl Raya Bantur RT 38 RW 08 No 2203 Bantur,Bantur,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5076
+1000073667,SUMBERMANJING WETAN,Jl. Raya Argotirto RT.10 RW.05 Argotirto Kec. Sumbermanjing Wetan,Sumbermanjing Wetan,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5077
+1000073930,SITIARJO,Jl. Raya Sitiarjo Nomor 13 RT.17 RW.04 Kec. Sumbermanjing Wetan,Sumbermanjing Wetan,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5078
+1000073708,DAMPIT,Jl. Semeru Selatan No. 4 Rt.005 Rw. 006 Dampit,Dampit,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5079
+1000073942,PAMOTAN,"Jl. Ahmad Yani No 68, Ds. Pamotan, Kec. Dampit",Dampit,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5080
+1000073837,AMPELGADING,"Jl Raya Tirtomarto No 75, RT 23 RW 09",Ampelgading,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5081
+1000073887,PONCOKUSUMO,Jl. Kuznan Marzuki No 101,Poncokusumo,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5082
+1000073760,WAJAK,JL. Panglima Sudirman No.161 RT.004 RW.011,Wajak,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5083
+1000073631,TUREN,Jl. Panglima Sudirman No.210 Turen,Turen,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5084
+1000073722,GONDANGLEGI,Jl. Diponegoro Nomor 62 RT 16 RW 02,Gondanglegi,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5085
+1000073904,KETAWANG,Jl. Raya Ketawang No 13 RT 29 RW 04,Gondanglegi,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5086
+1000073796,KALIPARE,JL.Raya Kalipare 210 Rt 09 Rw 04 Kec.Kalipare,Kalipare,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5087
+1000073643,SUMBERPUCUNG,"Jl. TGP No.2, Kec. Sumber Pucung",Sumberpucung,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5088
+1000073693,KEPANJEN,Jl. Raya Jatirejoyoso No. 4 Desa Jatirejoyoso RT. 01 RW. 01 Kec. Kepanjen,Kepanjen,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5089
+1000073825,BULULAWANG,Jl.Stasiun no 11-13 Bululawang Kec Bululawang,Bululawang,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5090
+1000073978,TAJINAN,Jl. Sriwangi No. 01 Tajinan,Tajinan,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5091
+1000073784,TUMPANG,Jl. Setiawan No. 227 RT 12 RW 05,Tumpang,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5092
+1000073875,JABUNG,Jl. Raya Kemantren No.40 Desa Kemantren Rt. 06 Rw. 02 Kec. Jabung,Jabung,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5093
+1000073710,PAKIS,Jl Raya Pakis Kembar No 70 RT 2 RW 3 Desa Pakiskembar,Pakis,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5094
+1000073679,PAKISAJI,Jl. Raya Karangduren No. 1 RT 6 RW 1,Pakisaji,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5095
+1000073899,NGAJUM,"Jl. A Yani No 22, Rt.01 Rw.01",Ngajum,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5096
+1000073966,WAGIR,Jl. Raya Pandanrejo No. 61 RT 02 RW 01 Desa Pandanrejo Kec. Wagir,Wagir,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5097
+1000073992,DAU,Jl. Raya Mulyoagung No. 212 RT 002 RW 007 Ds. Mulyoagung Kec. Dau,Dau,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,218,5098
+1000073849,KARANGPLOSO,"Jl. Panglima Sudirman No.65, RT.03 RW.01, Girimoyo, Karangploso",Karang Ploso,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5099
+1000073801,SINGOSARI,Jl.Tohjoyo III No.1 Kel.Pagentan Kec.Singosari,Singosari,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5100
+1000073863,ARDIMULYO,"Jl. Raya Ardimulyo NO. 2 RT. 1 RW. 2 Desa Ardimulyo, Kec. Singosari",Singosari,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5101
+1000073980,LAWANG,"Jl. Sumberwaras Kalirejo, Kec. Lawang",Lawang,Malang,Jawa Timur,35,35.07,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5102
+1000074001,PUJON,JL.BRIGJEND ABDUL MANAN WIJAYA NO.259,Pujon,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5103
+1000073813,NGANTANG,Dusun Sumbergondo RT 019 RW 006 Desa Waturejo Kec. Ngantang,Ngantang,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5104
+1000073928,KASEMBON,"Jl. Raya Kasembon, Kec. Kasembon",Kasembon,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5105
+1000073681,GEDANGAN,Jl. Hasanudin no. 60 RT 07 RW 18,Gedangan,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5106
+1000073851,TIRTOYUDO,Jl. Samudera No. 66 RT 01 RW 01,Tirtoyudo,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5107
+1000073916,KROMENGAN,Jl. Nailun Utara No. 104,Kromengan,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5108
+1000073746,WONOSARI,Jl. Raya Bumirejo No. 85 Rt. 003 Rw. 012 Kebobang - Wonosari,Wonosari,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5109
+1000073655,PAGELARAN,Jl. Raya Sidorejo No.39 RT 021 RW 008 Desa Sidorejo Kec. Pagelaran Kode Pos 65177,Pagelaran,Malang,Jawa Timur,35,35.07,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5110
+1000052675,TEMPURSARI,JL. DAHLIA NO. 152,Tempursari,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5111
+1000052754,PRONOJIWO,JL. RAYA PRONOJIWO,Pronojiwo,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5112
+1000052742,CANDIPURO,JL. JENDRAL SUDIRMAN NO. 94,Candipuro,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5113
+1000052821,PENANGGAL,JL. MAHONI NO.16 REKESAN TIMUR,Candipuro,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5114
+1000052625,PASIRIAN,JALAN RAYA PASIRIAN,Pasirian,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5115
+1000052845,BADES,JALAN RAYA GONDORUSO,Pasirian,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5116
+1000052728,GESANG,JALAN RAHMAD JAYA NO. 09,Tempeh,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5117
+1000052766,TEMPEH,JL. SOEKARNO HATTA NO. 12,Tempeh,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5118
+1000052730,KUNIR,JL. PB. SUDIRMAN NO. 68,Kunir,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5119
+1000052778,YOSOWILANGUN,JALAN STADION NO. 334,Yosowilangun,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5120
+1000052601,SUMBERSARI,"JL. RAYA SUMBERSARI, RT. 006 RW. 002",Rowokangkung,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5121
+1000052704,TEKUNG,JL. RAYA TEKUNG,Tekung,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5122
+1000052663,ROGOTRUNAN,JL. BRANTAS NO. 5,Lumajang,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5123
+1000052613,PASRUJAMBE,"JL RANGGA NO. 23, RT. 002 RW. 002",Pasrujambe,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5124
+1000052716,SENDURO,"JL. RAYA SENDURO, RT. 001 RW. 017",Senduro,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5125
+1000052780,GUCIALIT,"JL PB. SUDIRMAN NO. 215 DUSUN SIDOMAKMUR, RT. 003 RW. 003",Gucialit,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5126
+1000052833,PADANG,JL. RAYA PADANG NO. 48,Padang,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,219,5127
+1000052807,SUKODONO,JL. SOEKARNO HATTA NO. 24,Sukodono,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5128
+1000052699,KEDUNGJAJANG,"JL. RAYA KEDUNGJAJANG NO. 118 DUSUN KRAJAN, RT. 002 RW. 001,",Kedungjajang,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5129
+1000052651,JATIROTO,JL. DR. SOETOMO NO. 01,Jatiroto,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5130
+1000052637,RANDUAGUNG,JL. RAYA RANDUAGUNG NO. 192,Randuagung,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5131
+1000052792,TUNJUNG,JL. KALIPENGGUNG,Randuagung,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5132
+1000052687,KLAKAH,JL. GUNUNG RINGGIT NO. 58,Klakah,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5133
+1000052649,RANUYOSO,"JL. RAYA RANUYOSO NO. 256, RT. 003 RW. 001",Ranuyoso,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5134
+1000052819,LABRUK KIDUL,JL. RAYA LABRUK KIDUL,Sumbersuko,Lumajang,Jawa Timur,35,35.08,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5135
+1000134459,JOMBANG,"Jl. Kamboja No. 07, Kec. Jombang",Jombang,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5136
+1000134655,KENCONG,"Jl. Kartini No. 216, Kec. Kencong",Kencong,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5137
+1000134722,CAKRU,"Jl. Diponegoro No. 3, Kec. Kencong",Kencong,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5138
+1000134411,SUMBERBARU,"Jl. PB.Sudirman No.6, Kec. Sumberbaru",Sumberbaru,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5139
+1000134849,ROWOTENGAH,Jl. Gajah Mada No. 77 Desa Semberagung Kec. Sumberabaru,Sumberbaru,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5140
+1000134461,TEMBOKREJO,"Jl. PB. Sudirman No. 44, Kec. Gumuk Mas",Gumukmas,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5141
+1000134631,GUMUKMAS,Jl. Puger No. 23 Kec. Gumukmas,Gumukmas,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5142
+1000134538,PALERAN,"Jl. Semboro No. 03 Ds. Paleran, Kec. Umbulsari",Umbulsari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5143
+1000134734,UMBULSARI,"Jl. Agus Salim 52, Kec. Umbulsari",Umbulsari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5144
+1000134552,KLATAKAN,"Jl. Raya Klatakan No. 06, Kec. Tanggul",Tanggul,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5145
+1000134576,TANGGUL,"Jl. PB. Sudirman No. 291, Kec. Tanggul",Tanggul,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5146
+1000134540,SEMBORO,"Jl. Pelita No.02, Kec. Semboro",Semboro,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5147
+1000134758,PUGER,"Jl. Ahmad Yani 32, Kec. Puger",Puger,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5148
+1000134796,KASIYAN,Jl. Raya Kencong - Desa Mlokorejo Kec. Puger,Puger,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5149
+1000134617,SUKOREJO,"Jl. Balung No. 91, Kec. Bangsalsari",Bangsalsari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5150
+1000134693,BANGSALSARI,"Jl. Ahmad Yani No. 3, Kec. Bangsalsari",Bangsalsari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5151
+1000134564,KARANGDUREN,"Jl. Semboro No. 03, Kec. Balung",Balung,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5152
+1000134863,BALUNG,"Jl. Rambipuji No. 132, Kec. Balung",Balung,Jember,Jawa Timur,35,35.09,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5153
+1000134497,WULUHAN,"Jl. Kartini No. 04, Kec. Wuluhan",Wuluhan,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5154
+1000134851,LOJEJER,"Jl. Teuku Umar No. 2, Kec. Wuluhan",Wuluhan,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5155
+1000134605,ANDONGSARI,"Jl. Kotta Blater No. 12, Kec. Ambulu",Ambulu,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,220,5156
+1000134629,AMBULU,"Jl. Ahmad Yani No. 58 - 60, Kec. Ambulu",Ambulu,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5157
+1000134710,SABRANG,"Jl. Watu Ulo No. 09, Kec. Ambulu",Ambulu,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5158
+1000134681,NOGOSARI,"Jl. KH. Achmad Hafid, Kec. Rambipuji",Rambipuji,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5159
+1000134746,RAMBIPUJI,"Jl. Gajahmada 191, Kec. Rambipuji",Rambipuji,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5160
+1000134784,PANTI,"Jl. PB. Sudirman No. 85, Kec. Panti",Panti,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5161
+1000134590,SUKORAMBI,"Jl. Mujair 02, Kec. Sukorambi",Sukorambi,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5162
+1000134435,JENGGAWAH,"Jl. Kawi 139, Kec. Jenggawah",Jenggawah,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5163
+1000134904,KEMUNINGSARI KIDUL,Jl. Jember - Ambulu No. 42 Kec. Jenggawah,Jenggawah,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5164
+1000134667,AJUNG,"Jl. Curah Kates No. 100, Kec. Ajung",Ajung,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5165
+1000134473,CURAHNONGKO,"Jl. Bande Alit No. 19, Kec. Tempurejo",Tempurejo,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5166
+1000134502,TEMPUREJO,Jl. Kh. Abdul Aziz No. 119 Dusun Kauman Kec. Tempurejo,Tempurejo,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5167
+1000134588,KALIWATES,"Jl. Basuki Rahmat No. 199, Kec. Kaliwates",Kaliwates,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5168
+1000134813,JEMBER KIDUL,"Jl. KH.Sidik No 78, Kel. Jember Kidul Kec. Kaliwates",Kaliwates,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5169
+1000134837,MANGLI,Jl. Otto Iskandardinata No. 82 Kel. Mangli Kec. Kaliwates,Kaliwates,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5170
+1000134760,PATRANG,"Jl. Kaca Piring No. 5, Kec. Patrang",Patrang,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5171
+1000134887,BANJARSENGON,Jl. Kasuari Kel. Banjarsengon,Patrang,Jember,Jawa Timur,35,35.09,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5172
+1000134423,SUMBERSARI,Jl. Letjen Panjaitan No. 42 Kec. Sumbersari,Sumbersari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5173
+1000134875,GLADAKPAKEM,Jl. Wolter Monginsidi No. 25 Kec. Sumbersari,Sumbersari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5174
+1000134526,ARJASA,"Jl. Bondowoso Candi Jati, Kec. Arjasa",Arjasa,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5175
+1000134643,MUMBULSARI,"Jl. Dr. Soebandi No. 183, Kec. Mumbulsari",Mumbulsari,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5176
+1000134825,PAKUSARI,Jl. PB Sudirman No. 87 Kec. Pakusari,Pakusari,Jember,Jawa Timur,35,35.09,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5177
+1000134772,JELBUK,Jl. Diponegoro no. 21 Kec. Jelbuk,Jelbuk,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5178
+1000134485,MAYANG,"Jl. Pahlawan No.32, Kec. Mayang",Mayang,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5179
+1000134899,KALISAT,Jl. M. Arifin No 3 Kalisat,Kalisat,Jember,Jawa Timur,35,35.09,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5180
+1000134679,LEDOKOMBO,"Jl. Cumedak No. 124, Kec. Ledokombo",Ledokombo,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5181
+1000134708,SUKOWONO,Jl. Ahmad Yani 102 Kec. Sukowono,Sukowono,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5182
+1000134447,SILO I,"Jl. A. Yani No. 154, Kec. Silo",Silo,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5183
+1000134801,SILO II,Jl. Silo Sanen No. 72 Kec. Silo,Silo,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5184
+1000134514,SUMBERJAMBE,"Jl. Cendrawasih No. 2 Cumedak, Kec. Sumberjambe",Sumberjambe,Jember,Jawa Timur,35,35.09,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,221,5185
+1000111158,PESANGGARAN,"Jl. Ahmad Kusnan No.15, Dusun Krajan RT.06 RW.02",Pesanggaran,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5186
+1000111225,SUMBERAGUNG,Jl. Sukamade No.45 Dusun Silirbaru RT. 01 RW.01,Pesanggaran,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5187
+1000110984,SAMBIREJO,Jl. Seneporejo No.30,Bangorejo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5188
+1000111067,KEBONDALEM,Jl. Bayangkara 69 Dusun Kebonrejo RT.002 RW.001,Bangorejo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5189
+1000111029,PURWOHARJO,Jl. Bakti Husada No. 5,Purwoharjo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5190
+1000111184,GRAJAGAN,"Jl. Glagahagung No.05, Dusun Curahjati RT.06 RW.01",Purwoharjo,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5191
+1000111134,TEGALDLIMO,Jl. Koptu Ruswadi No.12 Dusun Sumberluhur RT. 14 RW. 02,Tegaldlimo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5192
+1000111316,KEDUNGWUNGU,Jl. Kalipait No.37,Tegaldlimo,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5193
+1000111093,SUMBERBERAS,Jl. Raya Sidomulyo No.381 RT.004 RW.009,Muncar,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5194
+1000111108,KEDUNGREJO,Jl. Raya Muncar No. 10 Dusun Muncar RT.004 RW.001,Muncar,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5195
+1000111172,TEMBOKREJO,"Jl. PB.Sudirman No.47, Dusun Palurejo RT.03 RW.19",Muncar,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5196
+1000111251,TAPANREJO,Jl. Senopati No.7 Dusun Krajan RT.05 RW.05,Muncar,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5197
+1000111005,BENCULUK,Jl. Raya Benculuk No. 71 Dusun Purwosari RT.01 RW.08,Cluring,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5198
+1000111043,TAMPO,Jl. Purwoharjo No. 130 Dusun Simbar 1 RT. 01 RW. 04,Cluring,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5199
+1000111249,JAJAG,Jl. PB.Sudirman 124,Gambiran,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5200
+1000111392,GAMBIRAN,JALAN DIPONEGORO KRAJAN II RT. 002 RW. 002,Gambiran,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5201
+1000111354,KEBAMAN,Jl. Pekulo No. 29,Srono,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5202
+1000111366,PARIJATAH KULON,Jalan Genteng No.71 Dusun Rayud RT.002 RW.001,Srono,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5203
+1000111378,WONOSOBO,Jl. Raya Srono No.78,Srono,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5204
+1000111201,GENTENG KULON,Jl. Diponegoro No.30,Genteng,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5205
+1000111263,KEMBIRITAN,Jl. KH. Hasyim Asyari' I No. 3 Dusun Krajan I RT.02 RW.06,Genteng,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5206
+1000111110,SEPANJANG,Jl. Raya Pasar No.5,Glenmore,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5207
+1000111213,TULUNGREJO,"Jl. Selat No.45, Dusun Wadungpal RT.11 RW.05",Glenmore,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5208
+1000111160,KALIBARU KULON,Jl. Jember No.39,Kalibaru,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5209
+1000111122,SINGOJURUH,Jl. Gendoh No. 91 Dusun Klatakan,Singojuruh,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5210
+1000111055,GITIK,Jl. Diponegoro Dusun Timurjo RT.001 RW.001,Rogojampi,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5211
+1000111330,GLADAG,Jl. Tawangalun Dusun Krajan RT. 001 RW. 007,Rogojampi,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5212
+1000111287,KABAT,"Jl. Raya Jember No.8, Dusun Krajan RT.01 RW.01",Kabat,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5213
+1000111275,PASPAN,Jalan Raya Licin No. 17 Dusun Krajan RT.04 RW.11,Glagah,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,222,5214
+1000111299,SINGOTRUNAN,Jl. Sumbing No.41,Banyuwangi,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5215
+1000111380,KERTOSARI,Jl. Ikan Hiu No.41,Banyuwangi,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5216
+1000111419,SOBO,Jl. Adi Sucipto No. 137,Banyuwangi,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5217
+1000111304,MOJOPANGGUNG,Jl. KH. Agus Salim No. 106 Lingkungan Cungking RT.02 RW.01,Giri,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5218
+1000111017,WONGSOREJO,Jalan Raya Situbondo No.04 Dusun Kebunrejo RT.001 RW.001,Wongsorejo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5219
+1000111031,BAJULMATI,Jl. Raya Situbondo No.94 Dusun Galekan RT.01 RW.02,Wongsorejo,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5220
+1000111081,SONGGON,Jl. Ahmad Yani No.65,Songgon,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5221
+1000111079,SEMPU,Jl. Kalisetail No. 170 Dusun Krajan RT.01 RW.03,Sempu,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5222
+1000111196,KARANGSARI,Jalan Parijatah No.43 Dusun Dadapan RT.006 RW.001,Sempu,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5223
+1000111237,GENDOH,Jl. Genteng No.69,Sempu,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5224
+1000111328,KLATAK,Jl. Yos Sudarso No.179 Lingkungan Klatakan RT.002 RW.001,Kalipuro,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5225
+1000111421,KELIR,Jl. Pesucen No.379 Dusun Krajan RT.01 RW.01,Kalipuro,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5226
+1000111342,SILIRAGUNG,Jl. Slamet Riyadi No.3,Siliragung,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5227
+1000111146,TEGALSARI,Jl. Kyai Syafaat,Tegalsari,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5228
+1000110996,LICIN,Jl. Lidjen Dusun Gumuk Batu RT.01 RW.01,Licin,Banyuwangi,Jawa Timur,35,35.10,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5229
+1000111407,BADEAN,Jl. Raya Badean No.74,Blimbingsari,Banyuwangi,Jawa Timur,35,35.10,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5230
+1000089680,MAESAN,"Jl. Raya Jember No.43 Ds. Gambangan, Kec. Maesan",Maesan,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5231
+1000089812,TAMANAN,"Jl. Maesan Ds. Tamanan, Kec. Tamanan",Tamanan,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5232
+1000089678,TLOGOSARI,"Jl. Raya Pakisan Ds. Pakisan, Kec. Tlogosari",Tlogosari,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5233
+1000089874,SUKOSARI,"Jl. Raya Kawah Ijen No.53 Ds. Sukosari Lor, Kec. Sukosari",Sukosari,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5234
+1000089666,PUJER,"Jl. Raya Pujer Ds. Pujer, Kec. Pujer",Pujer,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5235
+1000089692,GRUJUGAN,"Jl. Raya Jember No. 29 Ds. Dadapan, Kec. Grujugan",Grujugan,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5236
+1000089654,CURAHDAMI,"Jl. Raya Curahdami, Kec. Curahdami",Curahdami,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5237
+1000089642,TENGGARANG,"Jl. Situbondo 158 Kel. Tenggarang, Kec. Tenggarang",Tenggarang,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5238
+1000089771,WONOSARI,"Jl. Raya Situbondo Ds. Cindogo, Kec. Wonosari",Wonosari,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5239
+1000089795,TAPEN,"Jl. Olah Raga No.1 Ds. Tapen, Kec. Tapen",Tapen,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5240
+1000089721,KOTAKULON,"Jl. Diponegoro 176 Kel. Kotakulon, Kec.Bondowoso",Bondowoso,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5241
+1000089745,NANGKAAN,"Jl. Bgripol 5 Kel. Nangkaan, Kec. Bondowoso",Bondowoso,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5242
+1000089757,KADEMANGAN,"Jl. Supriadi Kel. Kademanagn, Kec. Bondowoso",Bondowoso,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,223,5243
+1000089783,WRINGIN,"Jl. Raya Wringin Arak-arak Ds. Jatisari, Kec. Wringin",Wringin,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5244
+1000089824,TEGALAMPEL,"Jl. RBA Ki Ronggo RT 02 Sekarputih, Kec. Tegalampel",Tegalampel,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5245
+1000089848,KLABANG,"Jl. Raya Klabang, Kec. Klabang",Klabang,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5246
+1000089719,CERMEE,"Jl. Raya Cermee Ds. Suling Kulon, Kec. Cermee",Cermee,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5247
+1000089836,PRAJEKAN,"Jl. Raya Situbondo, Ds. Prajekan, Kec. Prajekan",Prajekan,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5248
+1000089769,PAKEM,"Jl. Raya Patemon Ds. Patemon, Kec. Pakem",Pakem,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5249
+1000089733,SUMBER WRINGIN,Jl. Raya Raung No. 01,Sumberwringin,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5250
+1000089800,SEMPOL,"Jl. Raya Kawah Ijen No.1 Ds Sempol, Kec. Sempol",Sempol,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5251
+1000089886,BINAKAL,"Jl. Sumber Waru Binakal, Kec. Binakal",Binakal,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5252
+1000089707,TAMAN KROCOK,Jl. Raya Taman Krocok No. 2 Ds. Taman. Kec. Taman Krocok,Taman Krocok,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5253
+1000089850,BOTOLINGGO,"Jl. Raya Botolinggo, Kec. Botolinggo",Botolinggo,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5254
+1000089862,JAMBESARI,"Jl. Raya Jambesari Ds. Jambesari, Kec. Jambesari Darus Sholah",Jambesari Darus Sholah,Bondowoso,Jawa Timur,35,35.11,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5255
+1000068765,JATIBANTENG,"Jl. Raya Jatibanteng, RT 002/RW 004, Ds. Jatibanteng, Kec. Jatibanteng",Jatibanteng,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5256
+1000068686,BESUKI,Jl. Garuda No. 199 RT 001 RW 001 Desa Langkap Kec. Besuki,Besuki,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5257
+1000068789,WIDOROPAYUNG,"Jl. Sumbermalang no. 84 RT 002 RW 001, Dusun Krajan, Ds. Widoropayung",Besuki,Situbondo,Jawa Timur,35,35.12,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5258
+1000068698,SUBOH,"Jl. Raya Bondowoso No. 4 RT 03/ RW VI, Kec. Suboh",Suboh,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5259
+1000068636,MLANDINGAN,"Jl. Raya Mlandingan No. 437 Gudang Mlandingan Kulon, Kec. Mlandingan",Mlandingan,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5260
+1000068662,KENDIT,"Jl. Raya Kendit No. 36, Ds. Kendit, Kec. Kendit",Kendit,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5261
+1000068715,PANARUKAN,"Jl. Raya Wringin Anom No.29, Kec. Panarukan",Panarukan,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5262
+1000068791,SITUBONDO,"Ds. Talkandang No.36 RT 02/RW II, Kec. Situbondo",Situbondo,Situbondo,Jawa Timur,35,35.12,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5263
+1000068624,KLAMPOKAN,"Jl. Raya Battal No 06 RT006 RW 001 Dusun Krajan, Ds. Klampokan",Panji,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5264
+1000068650,PANJI,"Jl. Raya Mangaran No 02, Tokelan Barat RT 03/RW IV, Kec. Panji",Panji,Situbondo,Jawa Timur,35,35.12,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5265
+1000068741,MANGARAN,"Jl. Raya Tribungan Mangaran, Kec. Mangaran",Mangaran,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5266
+1000068777,KAPONGAN,Jl. Raya Banyuwangi KM.5 Gudang 01/V Kapongan Situbondo,Kapongan,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5267
+1000068600,ARJASA,"Jl. Raya Arjasa No.222, Kec. Arjasa",Arjasa,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5268
+1000068727,JANGKAR,"Jl. Pelabuhan Jangkar No. 1 Ds. Palangan, Kec. Jangkar",Jangkar,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5269
+1000068612,ASEMBAGUS,"Jl. Raya Banyuwangi No.01, Desa/Kel. Mojosari, Kec. Asembagus",Asembagus,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5270
+1000068648,BANYUPUTIH,"Jl. KH Syamsuri No.3, Sumberwaru, Kec. Banyuputih",Banyuputih,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5271
+1000068674,WONOREJO,"Jl. Raya Banyuputih, Ds. Wonorejo, Kec. Banyuputih",Banyuputih,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,224,5272
+1000068753,SUMBERMALANG,"Jl. Rengganis No. 03, Ds. Tlogosari, Kec. Sumbermalang",Sumbermalang,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5273
+1000068703,BANYUGLUGUR,"Jl. Raya Banyuglugur No. 352 RT 005 RW 003, Dusun Pesisir, Ds. Banyuglugur, Kec. Banyuglugur",Banyuglugur,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5274
+1000068739,BUNGATAN,"Jl. Raya Selowogo No.06, Ds. Bungatan, Kec. Bungatan",Bungatan,Situbondo,Jawa Timur,35,35.12,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5275
+1000149870,SUKAPURA,"Jl. Raya Sukapura, Kec. Sukapura",Sukapura,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5276
+1000149935,SUMBER,Jl. Raya Tempuran N0. 10 Kec. Sumber,Sumber,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5277
+1000149923,KURIPAN,"Jl. Raya Kuripan 76, Kec. Kuripan",Kuripan,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5278
+1000149765,BANTARAN,"Jl. Raya Bantaran, Kec. Bantaran",Bantaran,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5279
+1000149832,LECES,"Jl. Raya Lumajang 211A, Kec. Leces",Leces,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5280
+1000149997,JORONGAN,"Jl. Raya Lumajang, Kec. Leces",Leces,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5281
+1000149911,KLENANG KIDUL,"Jl. Raya Klenang Kidul, Kec. Banyuanyar",Banyuanyar,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5282
+1000150001,BANYUANYAR,"Jl. Raya Banyuanyar, Kec. Banyuanyar",Banyuanyar,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5283
+1000149703,RANUGEDANG,"Jl. Raya Ranugedang, Kec. Tiris",Tiris,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5284
+1000149947,TIRIS,Jl. Raya Condong-Tiris KM 16,Tiris,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5285
+1000149844,KRUCIL,"Jl. Dewi Rengganis, Kec. Krucil",Krucil,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5286
+1000149727,WANGKAL,"Jl. Mayjen. Widoro Wangkal, Kec. Gading",Gading,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5287
+1000149741,CONDONG,"Jl. Raya Condong, Kec. Gading",Gading,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5288
+1000149715,GLAGAH,"Jl. Raya Glagah - Sindet, Kec. Pakuniran",Pakuniran,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5289
+1000149820,PAKUNIRAN,Jl. Raya Sumberkembar No. 24 Kec. Pakuniran,Pakuniran,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5290
+1000149789,KOTAANYAR,"Jl. Raya Kota Anyar, Kec. Kotaanyar",Kotaanyar,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5291
+1000149739,JABUNGSISIR,"Jl. Raya Besuk, Kec. Paiton",Paiton,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5292
+1000149818,PAITON,"Jl. Raya Sidodadi, Kec. Paiton",Paiton,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5293
+1000149882,BAGO,"Jl. Raya Bago 176, Kec. Besuk",Besuk,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5294
+1000149961,BESUK,Jl. Raya Besuk No. 08 Desa Alaskandang Kec. Besuk,Besuk,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5295
+1000149909,KRAKSAAN,Jl. Mayjen Sutoyo No. 10 Patokan - Kraksaan,Kraksaan,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5296
+1000149698,KREJENGAN,"Jl. Raya krejengan 62, Kec. Krejengan",Krejengan,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5297
+1000149856,PAJARAKAN,Jl. Raya Panglima Sudirman No. 26 Desa Sukokerto Kecamatan Pajarakan,Pajarakan,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5298
+1000149777,MARON,"Jl. Asmali 604, Kec. Maron",Maron,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5299
+1000149959,SUKO,"Jl. Raya Suko 182, Kec. Maron",Maron,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5300
+1000149806,GENDING,"Jl. Raya Gending, Kec. Gending",Gending,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,225,5301
+1000149894,DRINGU,"Jl. Raya Dringu No.5 , Kedungdalem, Kec Dringu, Kab Probolinggo",Dringu,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5302
+1000149985,TEGALSIWALAN,"Jl. Raya Tegalsiwalan, Kec. Tegalsiwalan",Tegalsiwalan,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5303
+1000149868,SUMBERASIH,"Jl. Raya Sukapura I, Kec. Sumberasih",Sumberasih,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5304
+1000149753,WONOMERTO,"Jl. Raya Wonomerto, Kec. Wonomerto",Wonomerto,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5305
+1000149973,TONGAS,"Jl. Raya Tongas, Kec. Tongas",Tongas,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5306
+1000150013,CURAHTULIS,"Jl. Raya Curah Tulis, Kec. Tongas",Tongas,Probolinggo,Jawa Timur,35,35.13,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5307
+1000149791,LUMBANG,"Jl. Raya Lumbang, Kec. Lumbang",Lumbang,Probolinggo,Jawa Timur,35,35.13,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5308
+1000127602,PURWODADI,"Jl. Lingkar AMD-Purwodadi, Kec. Purwodadi",Purwodadi,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5309
+1000127585,NONGKOJAJAR,"Jl. A. Yani No.167 Nongkojajar, Kec. Tutur",Tutur,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5310
+1000127808,SUMBERPITU,"Jl. Raya Sumberpitu No.25 Ds. Sumberpitu, Kec.Tutur",Tutur,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5311
+1000127717,PUSPO,"Jl. Raya Puspo 118, Kec. Puspo",Puspo,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5312
+1000127705,LUMBANG,"Jl. Raya Cukurguling Desa Cukurguling, Kec. Lumbang",Lumbang,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5313
+1000127597,PASREPAN,"Jl. Raya Bromo 4, Kec. Pasrepan",Pasrepan,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5314
+1000127676,AMBAL AMBIL,"Jl. Kabupaten No.38, Wrati, Kec. Kejayan",Kejayan,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5315
+1000127690,KEJAYAN,"Jl. Lembu Suro 1, Kec. Kejayan",Kejayan,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5316
+1000127731,WONOREJO,"Dsn. Sudan RT.001 RW.002 Ds. Wonosari, Kec. Wonorejo",Wonorejo,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5317
+1000127523,PURWOSARI,"Jl. Raya Purwosari 68a, Kec. Purwosari",Purwosari,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5318
+1000127729,KARANGREJO,"Jl. Paku Kerto Ds.Karangrejo, Kec. Purwosari",Purwosari,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5319
+1000127559,SUKOREJO,"Jl. Raya Sukorejo No.03 A, Kec. Sukorejo",Sukorejo,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5320
+1000127547,PRIGEN,"Jl. Raya 131, Kel. Prigen, Kec. Prigen",Prigen,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5321
+1000127688,BULUKANDANG,"Jl. Raya Bulukandang No.39, Kec. Prigen",Prigen,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5322
+1000127482,PANDAAN,"Jl. Ahmad Yani No.11, Kec. Pandaan",Pandaan,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5323
+1000127767,SEBANI,"Jl. Ds. Sebani, Kec. Pandaan",Pandaan,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5324
+1000127626,GEMPOL,"Jl. Raya Bandulan Kejapanan No.67, Kec. Gempol",Gempol,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5325
+1000127743,KEPULUNGAN,"Jl. Raya Kepulungan No.18 Ds. Kepulungan, Kec. Gempol",Gempol,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5326
+1000127614,BEJI,"Jl. Luwung No.3, Kec. Beji",Beji,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5327
+1000127494,BANGIL,"Jl. Mangga 548, Kec. Bangil",Bangil,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5328
+1000127652,RACI,"Jl. Raya Raci No 4, Kec. Bangil",Bangil,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5329
+1000127781,REMBANG,"Jl. Raya Sumber Glagah, Kec. Rembang",Rembang,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,226,5330
+1000127638,NGEMPIT,"Jl. Raya Ngempit 19 , Ds. Ngempit, Kec. Kraton",Kraton,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5331
+1000127755,KRATON,"Jl. Raya Tambakrejo, Kec. Kraton",Kraton,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5332
+1000127779,POHJENTREK,"Jl. Raya Warungdowo Barat, Kec. Pohjentrek",Pohjentrek,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5333
+1000127640,GONDANGWETAN,"Jl. Raya Kedung Wetan 18, Kec. Gondangwetan",Gondangwetan,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5334
+1000127509,WINONGAN,"Jl. Raya Umbulan 4, Kec. Winongan",Winongan,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5335
+1000127664,GRATI,"Jl. Raya Kabupaten No.05 Dusun Bambon Desa Trewung, Kec. Grati",Grati,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5336
+1000127793,KEDAWUNGWETAN,"Jl. Raya kedawungwetan Ds. Kedawungwetan, Kec. Grati",Grati,Pasuruan,Jawa Timur,35,35.14,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5337
+1000127511,NGULING,"Jl. Kabupaten 9, Kec. Nguling",Nguling,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5338
+1000127535,LEKOK,"Jl. Raya Lekok 1, Kec. Lekok",Lekok,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5339
+1000127561,REJOSO,"Jl. Raya Rejoso No.25A, Kec. Rejoso",Rejoso,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5340
+1000127573,TOSARI,"Jl. Raya Tlogosari 43, Kec. Tosari",Tosari,Pasuruan,Jawa Timur,35,35.14,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5341
+1000104923,TARIK,"Jl. Raya Kemuning, Kec. Tarik",Tarik,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5342
+1000673871,TARIK 2,"Jl. Raya Pasar Tarik, Desa tarik, Kec. Tarik, Sidoarjo",Tarik,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5343
+1000104973,PRAMBON,"Jl. Raya Prambon No. 125, Kec. Prambon",Prambon,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5344
+1000104959,KREMBUNG,"Jl. Sungai Kapuas No.2, Kec. Krembung",Krembung,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5345
+1000105006,PORONG,"Jl. Juwet Utara 265, Kec. Porong",Porong,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5346
+1000105094,KEDUNGSOLO,"Jl. Kedungsolo No.01, Kec. Porong",Porong,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5347
+1000105032,JABON,"Jl. Dukuh Sari, Kec. Jabon",Jabon,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5348
+1000105082,TANGGULANGIN,"Jl. Raya Putat No. 36, Kec. Tanggulangin",Tanggulangin,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5349
+1000105068,CANDI,"Jl. M.Ridwan No.5 Gelam, Kec. Candi",Candi,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5350
+1000105123,SIDODADI,Jl. Raya Sidodadi RT.006 RW.003 Dusun Sudo Kec. Candi,Candi,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5351
+1000105109,SIDOARJO,"Jl. Dr.Soetomo No.14, Kec. Sidoarjo",Sidoarjo,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5352
+1000105135,SEKARDANGAN,"Jl. Wijaya Kusuma No. 4 Sekardangan, Kec. Sidoarjo",Sidoarjo,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5353
+1000105147,URANGAGUNG,"Jl. Raya Cemeng Kalang, Kec. Sidoarjo",Sidoarjo,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5354
+1004654926,URANGAGUNG 2,"Jl. Balai Kelurahan Urangagung, Urangagung Jedong, Kecamatan Sidoarjo, Kabupaten Sidoarjo",Sidoarjo,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5355
+1000104935,TULANGAN,"Jl. Raya Kemantren, Kec. Tulangan",Tulangan,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5356
+1000105111,KEPADANGAN,"Jl. Raya Kepadangan No.100 Tulangan, Kec. Tulangan",Tulangan,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5357
+1000105018,WONOAYU,"Jl. Wonoayu, No.01, Kec. Wonoayu",Wonoayu,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5358
+1000673883,WONOKASIAN,"Jl. Wonokasian, Kec. Wonokasian, Sidoarjo",Wonoayu,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,227,5359
+1000104947,KRIAN,"Jl. Setia Budi No 7-9, Kec. Krian",Krian,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5360
+1000105020,BARENGKRAJAN,"Jl. Sidorono, Ds. Barengkrajan, Kec. Krian",Krian,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5361
+1000104911,BALONGBENDO,"Jl. Mayjen Bambang Suwono No. 11 Seduri, Kec. Balong Bendo",Balongbendo,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5362
+1000104997,TAMAN,"Jl. Raya Ngelom 50, Kec. Taman",Taman,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5363
+1000105161,TROSOBO,"Jl. Raya Trosobo, Kec. Taman",Taman,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5364
+1000104985,SUKODONO,"Jl. Raya Anggaswangi Rt 01 Rw 01, Kec. Sukodono",Sukodono,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5365
+1000105159,BUDURAN,"Jl. Jawa No. 2 Wadungasih, Kec. Buduran",Buduran,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5366
+1000105044,GEDANGAN,Jl. Jenggala No. 74 Gedangan Kec. Gedangan,Gedangan,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5367
+1000105070,GANTING,"Jl. Singo Menggolo No.1 Ds. Ganting, Kec. Gedangan",Gedangan,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5368
+1000104961,SEDATI,Jl. Senopati No. 3 - 7 Betro,Sedati,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5369
+1000104909,WARU,"Jl. Barito Pojok No.1 Wistrop, Kec. Waru",Waru,Sidoarjo,Jawa Timur,35,35.15,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5370
+1000105056,MEDAENG,"Jl. Joyoboyo 40 Medaeng, Kec. Waru",Waru,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5371
+1000673895,TAMBAKREJO,"Jl. Tambak Sari No. 8, Tambakrejo, Kec. Waru, Sidoarjo",Waru,Sidoarjo,Jawa Timur,35,35.15,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5372
+1000084616,JATIREJO,"Jl. Basuki Rahmad 26 A , Kec. Jatirejo",Jatirejo,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5373
+1000084549,GONDANG,"Jl. Raya Benteng Gumeng No 137, Kec. Gondang",Gondang,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5374
+1000084587,PACET,"Komando Hayam Wuruk No. 9, Ds. Pacet, Kec. Pacet",Pacet,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5375
+1000084680,PANDAN,"Jl. Bungtomo 65, Ds. Pandan, Kec. Pacet",Pacet,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5376
+1000084525,TRAWAS,"Jl. Pahlawan 30, Ds. Trawas, Kec. Trawas",Trawas,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5377
+1000084501,MANDURO,"Jl. Raya Manduro, Ds. Manduro, Kec. Ngoro",Ngoro,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5378
+1000084745,NGORO,"Jl. Raya Jolotundo No. 2,Ds. Ngoro, Kec. Ngoro",Ngoro,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5379
+1000084604,PUNGGING,"Jl. Raya Pungging 62, Kec. Pungging",Pungging,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5380
+1000084654,WATUKENONGO,"Jl. Kalisadar No. 25, Ds. Watukenongo, Kec. Pungging",Pungging,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5381
+1000084721,PESANGGRAHAN,"Jl. Raya Mojosari, Ds. Pesanggrahan, Kec. Kutorejo",Kutorejo,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5382
+1000084719,MODOPURO,"Jl.WR. Supratman 9, Ds. Modopuro, Kec. Mojosari",Mojosari,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5383
+1000084733,MOJOSARI,"Jl. Hasanudin, Kel. Mojosari, Kec. Mojosari",Mojosari,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5384
+1000084484,DLANGGU,"Jl. Yon Joko Tole 47,Ds. Dlanggu, Kec. Dlanggu",Dlanggu,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5385
+1000084496,KUTOREJO,"Jl. H. Sumadi No. 112, Kec. Dlanggu",Dlanggu,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5386
+1000084628,BANGSAL,"Jl. Raya Puloniti No. 01, Ds. Bangsal, Kec. Bangsal",Bangsal,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5387
+1000084537,PURI,"Ds. Tangunan, Kec. Puri",Puri,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,228,5388
+1000084630,TAWANGSARI,"Jl. R. Wijaya Trowulan, Ds. Tawangsari, Kec. Trowulan",Trowulan,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5389
+1000084666,TROWULAN,"Jl. Raya Trowulan 179, Ds. Trowulan Kec. Trowulan",Trowulan,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5390
+1000084642,SOOKO,"Jl. Raya Brangkal Sooko-Mojokerto, Kec. Sooko",Sooko,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5391
+1000084678,GEDEG,"Jl. Raya Gempolkerep No. 15, Kec. Gedeg",Gedeg,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5392
+1000084707,LESPADANGAN,"Jl. Raya Bagusan No. 17 Terusan-Gedeg, Kec. Gedeg",Gedeg,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5393
+1000084551,KEMLAGI,"Jl. Darmo Sugondo No. 1, Kec. Kemlagi",Kemlagi,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5394
+1000084692,KEDUNGSARI,"Jl. Raya Kedungsari, Ds. Kedungsari, Kec. Kemlagi",Kemlagi,Mojokerto,Jawa Timur,35,35.16,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5395
+1000084513,JETIS,"Jl. Raya Jetis No. 28, Ds. Jetis, Kec. Jetis",Jetis,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5396
+1000084599,KUPANG,"Jl. PB. Soedirman No.78, Ds. Kupang, Kec. Jetis",Jetis,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5397
+1000084575,DAWARBLANDONG,"Jl. Mayjen. Sungkono No. 17, RT 01/RW 03, Ds. Pulorejo, Kec. Dawarblandong",Dawarblandong,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5398
+1000084563,GAYAMAN,"Jl. Raya Gayaman No. 7, Ds. Gayaman, Kec. Mojoanyar",Mojoanyar,Mojokerto,Jawa Timur,35,35.16,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5399
+1000062981,PERAK,JL. RAYA PERAK NO. 109,Perak,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5400
+1000062905,BLIMBING GUDO,Jln. Raya Gudo No. 46,Gudo,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5401
+1000063090,PLUMBON GAMBANG GUDO,Jl. Raya Plumbon Gambang No. 49,Gudo,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5402
+1000062840,PULOREJO NGORO,Jl. Klotok No. 35,Ngoro,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5403
+1000063076,NGORO,Jl. Kertorejo Ngoro,Ngoro,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5404
+1000062876,BARENG,Jl. Dr. Soetomo No 47,Bareng,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5405
+1000062993,WONOSALAM,Jl. Anjasmoro No. 360,Wonosalam,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5406
+1000063026,MOJOAGUNG,Jl. Raya Veteran No.327,Mojoagung,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5407
+1000063131,GAMBIRAN MOJOAGUNG,Jalan Yos Sudarso No 8 a,Mojoagung,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5408
+1000063002,MOJOWARNO,JL. RAYA SELOREJO NO. 12,Mojowarno,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5409
+1000063064,JAPANAN MOJOWARNO,Jl. Raya Sumberboto No 61,Mojowarno,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5410
+1000062864,CUKIR DIWEK,Jl. Raya Mojowarno No 09,Diwek,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5411
+1000063038,BRAMBANG DIWEK,Jl. Raya Brambang No. 114,Diwek,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5412
+1000063088,PULOLOR JOMBANG,Jl. Brigjen Katamso No. 06,Jombang,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5413
+1000063129,JABON JOMBANG,Jl. Kapten Pierre Tendean No.60,Jombang,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5414
+1000063155,JELAKOMBO JOMBANG,Jalan. Sultan Agung No. 12,Jombang,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5415
+1000063179,TAMBAKREJO JOMBANG,JL. GARUDA NO. 03,Jombang,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5416
+1000062967,PETERONGAN,Jl. Brawijaya 153,Peterongan,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,229,5417
+1000063117,DUKUH KLOPO PETERONGAN,Jl.Kenanga No.1,Peterongan,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5418
+1000063014,SUMOBITO,Jl Raya Sumobito No 568,Sumobito,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5419
+1000063105,JOGOLOYO SUMOBITO,Jl. Raya Jogoloyo,Sumobito,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5420
+1000062943,KESAMBEN,Jl. Raya Kesamben No.3A,Kesamben,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5421
+1000063052,BLIMBING KESAMBEN,Jl. Kimia Farma No.12,Kesamben,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5422
+1000062929,TEMBELANG,Jalan Raya Pesantren No 302,Tembelang,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5423
+1000063143,JATIWATES TEMBELANG,Jl Seruni Nomor 2,Tembelang,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5424
+1000063167,BAWANGAN PLOSO,Jalan raya ploso-babat no 236,Ploso,Jombang,Jawa Timur,35,35.17,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5425
+1000062955,PLANDAAN,Jl. Bangsri Gebang No. 09,Plandaan,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5426
+1000062917,KABUH,Jalan Raya Kabuh Babat No.84,Kabuh,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5427
+1000062979,TAPEN KUDU,JL Raya Brantas No. 111,Kudu,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5428
+1000062931,BANDARKEDUNGMULYO,Jl. Raya Bandarkedungmulyo No. 14 Km 17,Bandarkedungmulyo,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5429
+1000062852,MAYANGAN JOGOROTO,JL RAYA MAYANGAN NO 243,Jogoroto,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5430
+1000063040,JARAKKULON JOGOROTO,Jalan Raya Jarakkulon,Jogoroto,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5431
+1000062888,MEGALUH,Jalan. Raya Megaluh No. 24,Megaluh,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5432
+1000062890,KEBOAN NGUSIKAN,Jl. Pendidikan No. 20,Ngusikan,Jombang,Jawa Timur,35,35.17,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5433
+1000144715,SAWAHAN,"Jl. Sedudo No.1, Ds. Sidorejo RT 001 RW 002, Kec. Sawahan",Sawahan,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5434
+1000144686,NGETOS,"Jl. Panglima Sudirman No.5, Desa Ngetos RT 002 RW 006, Kec. Ngetos",Ngetos,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5435
+1000144636,BERBEK,"Jl. Menteri Supeno No.135, Kec. Berbek",Berbek,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5436
+1000144789,LOCERET,Jl. Piere Tendean No. 14,Loceret,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5437
+1000144753,PACE,Jl.Nglirang - Berbek No.02,Pace,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5438
+1000144703,PRAMBON,"Jl. Raya Sanggrahan No.02 Ds. Sanggrahan, Kec. Prambon",Prambon,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5439
+1000144698,NGRONGGOT,"Jl. Dr.S utomo No. 1, Desa Ngronggot RT 006 RW 003, Kec. Ngronggot",Ngronggot,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5440
+1000144765,KERTOSONO,"Jl. Dr. Soetomo No.36 Kel.Banaran, Kec.Kertosono",Kertosono,Nganjuk,Jawa Timur,35,35.18,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5441
+1000144727,PATIANROWO,"Jl. Raya Ngepung, Ds.Ngepung, Kec.Patianrowo",Patianrowo,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5442
+1000144739,BARON,"Jl. Lengkong No.17, Desa Baron RT 002 RW 007, Kec. Baron",Baron,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5443
+1000144624,TANJUNGANOM,"Jl. A Yani No. 25, Kel. Warujayeng, Kec. Tanjunganom",Tanjunganom,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5444
+1000144650,SUKOMORO,"Jl. Raya Nganjuk Surabaya Km.5, Kec. Sukomoro",Sukomoro,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5445
+1000144791,NGANJUK,"Jl. Barito No 149, Kel. Begadung, Kec. Nganjuk",Nganjuk,Nganjuk,Jawa Timur,35,35.18,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,230,5446
+1000144806,BAGOR,"Jl.Raya Madiun No.100 Ds.Petak, Kec.Bagor",Bagor,Nganjuk,Jawa Timur,35,35.18,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5447
+1000144662,WILANGAN,"Jl. Raya Nganjuk - Madiun, Desa Mancon RT 003 RW 003 Kec. Wilangan",Wilangan,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5448
+1000144741,REJOSO,"Jl. PUD No.1 Desa Banjarejo RT 001 RW 001 , Kec. Rejoso",Rejoso,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5449
+1000144612,GONDANG,"Jl. Pahlawan No. 90, Desa Gondangkulon RT 002 RW 002, Kec. Gondang",Gondang,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5450
+1000144674,NGLUYU,"Jl. Mayjen Sungkono No.27 , Desa Ngluyu RT 016 RW 003, Kec.Ngluyu",Ngluyu,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5451
+1000144648,LENGKONG,"Jl. Rimba Mulya No.13, Kec. Lengkong",Lengkong,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5452
+1000144777,JATIKALEN,Jl. Raya Jatikalen No.21,Jatikalen,Nganjuk,Jawa Timur,35,35.18,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5453
+1000122638,GANTRUNG,"Jl. P Diponegoro No 311,Ds. Mojorejo, Kec Kebonsari",Kebon Sari,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5454
+1000122860,KEBONSARI,"Jl. Husni Thamrin RT 008/RW 001, Ds. Balerejo Kec. Kebonsari",Kebon Sari,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5455
+1000122755,BANGUNSARI,Jl. Panjang Punjung Kel. Bangunsari Kec. Dolopo,Dolopo,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5456
+1000122779,MLILIR,Jl. Raya Madiun Ponorogo Km 19 Kel. Mlilir Kec. Dolopo,Dolopo,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5457
+1000122717,GEGER,"Jl. Raya Ponorogo No. 48, Ds. Purworejo, Kec Geger",Geger,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5458
+1000122822,KAIBON,"Jl. Pancotaruno No. 407, Ds. Kaibon, Kec. Geger",Geger,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5459
+1000122743,JETIS,"Jl. Jetis, Ds. Jetis, Kec. Dagangan",Dagangan,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5460
+1000122767,DAGANGAN,"Jl. Raya Dagangan Pagotan No. 57 Ds. Dagangan, Kec. Dagangan",Dagangan,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5461
+1000122676,KARE,"Jl. Raya Randualas Kare, RT 02 RW 01 Ds.Kare, Kec.Kare",Kare,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5462
+1000122664,GEMARANG,"Jl. Tentara Genie Pelajar No 17, Ds. Gemarang, Kec. Gemarang",Gemarang,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5463
+1000122808,WUNGU,"Jl. Raya Kare No. 113, Ds. Wungu, Kec. Wungu",Wungu,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5464
+1000122810,MOJOPURNO,"Jl. Raya Dungus, Ds. Mojopurno, Kec. Wungu",Wungu,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5465
+1000122781,MADIUN,"Jl. Raya Puskesmas No.9, Ds. Tiron, Kec. Madiun",Madiun,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5466
+1000122834,DIMONG,"Jl. Raya Dimong, Ds. Dimong, Kec. Madiun",Madiun,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5467
+1000122846,JIWAN,"Jl. Raya Solo No.85, Ds. Jiwan, Kec. Jiwan",Jiwan,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5468
+1000122872,KLAGENSERUT,Jl. Raya Klagenserut Rt 08 Rw 03 Kec. Jiwan,Jiwan,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5469
+1000122688,BALEREJO,"Jl. Raya Madiun Surabaya No. 82, Ds. Balerejo, Kec. Balerejo",Balerejo,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5470
+1000122858,SIMO,"Jl. Raya Balerejo-Muneng No.96, Ds. Simo, Kec. Balerejo",Balerejo,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5471
+1000122705,KLECOREJO,"Jl. Raya Wates, Ds. Klecorejo, Kec. Mejayan",Mejayan,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5472
+1000122731,MEJAYAN,"Jl. Panglima Sudirman No. 52, Ds. Mejayan, Kec. Mejayan",Mejayan,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5473
+1000122640,SUMBERSARI,"Jl. Raya Tulung No. 05, Ds. Sumbersari, Kec. Saradan",Saradan,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5474
+1000122652,SARADAN,Jl. Raya Saradan - Madiun Ds. Sugihwaras Kec. Saradan,Saradan,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,231,5475
+1000122626,KREBET,Jl. Gawang Utara No. 55 Ds. Krebet Kec. Pilangkenceng,Pilangkenceng,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5476
+1000122690,PILANGKENCENG,Jl. Raya Kenongorejo No. 774 Ds. Kenongorejo Kec. Pilangkenceng,Pilangkenceng,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5477
+1000122729,SAWAHAN,Jl. Raya Barat Desa Pucangrejo RT 10 RW 05,Sawahan,Madiun,Jawa Timur,35,35.19,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5478
+1000122793,WONOASRI,"Jl. Raya Wonoasri, Ds. Wonoasri, Kec. Wonoasri",Wonoasri,Madiun,Jawa Timur,35,35.19,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5479
+1000100305,PONCOL,"Jl. Raya Parang - Poncol Kel. Alastuwo, Kec. Poncol",Poncol,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5480
+1000100367,PARANG,"Jl. Blego Raya Kel.Parang, Kec. Parang",Parang,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5481
+1000100317,LEMBEYAN,"Jl. Parang - Lambeyan Kel. Lambeyan, Kec. Lambeyan",Lembeyan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5482
+1000100379,TAKERAN,"Jl. Srikandi Nop. 1 Kel.Takeran, Kec. Takeran",Takeran,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5483
+1000100238,KAWEDANAN,"Jl. A Yani No. 273 Kel.Kawedanan, Kec. Kawedanan",Kawedanan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5484
+1000100276,TLADAN,Jl. Jend. Sudirman,Kawedanan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5485
+1000100408,CANDIREJO,Jl. Raya Sarangan,Magetan,Magetan,Jawa Timur,35,35.20,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5486
+1000100252,SUMBERAGUNG,"Jl. Raya Sumber Agung- Plaosan Ds. Sumber Agung, Kec. Plaosan",Plaosan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5487
+1000100355,PLAOSAN,"Jl. Raya Sarangan No. 138 Kel. Plaosan, Kec. Plaosan",Plaosan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5488
+1000100331,PANEKAN,Jl. Raya Panekan No. 08,Panekan,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5489
+1000100410,SUKOMORO,"Jl. Raya Maospati - Magetan Ds. Bulu, Kec. Sukomoro",Sukomoro,Magetan,Jawa Timur,35,35.20,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5490
+1000100288,BENDO,"Jl. Raya Bendo No. 116 Kel.Bendo, Kec. Bendo",Bendo,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5491
+1000100329,MAOSPATI,"Jl. Raya Maospati No. 148 Kel. Maospati, Kec. Maospati",Maospati,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5492
+1000100422,NGUJUNG,Jl. Raya Kanal Ngujung No.01 Kec. Maospati,Maospati,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5493
+1000100264,TEBON,"Jl. Slamet No. 5 Kel. Tebon, Kec. Barat",Barat,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5494
+1000100290,REJOMULYO,"Ds. Rejomulyo, Kec. Barat",Barat,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5495
+1000100240,KARANGREJO,"Jl. Raya Maospati - Ngawi No. 42 Kel. Karangrejo, Kec. Karangrejo",Karangrejo,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5496
+1000100381,TAJI,"Jl. Raya Glodok - Kendal No. 9 Ds. Taji, Kec. Karas",Karas,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5497
+1000100343,KARTOHARJO,Jl. Raya Kartoharjo No. 02,Kartoharjo,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5498
+1000100446,NGARIBOYO,Jl. Raya Magetan - Parang No. 49 Daleman,Ngariboyo,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5499
+1000100393,GORANG GARENG TAJI,"Jl. Ds. Goranggareng RT 5/RW 1, Kec. Nguntoronadi",Nguntoronadi,Magetan,Jawa Timur,35,35.20,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5500
+1000100434,SIDOREJO,Jl. Raya Sarangan,Sidorejo,Magetan,Jawa Timur,35,35.20,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5501
+1000079960,SINE,Jl. Pagerwojo Km.02 Kec. Sine 63264,Sine,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5502
+1000079829,NGRAMBE,Jl. Diponegoro No. 18 C Kec. Ngrambe,Ngrambe,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5503
+1000080012,JOGOROGO,Jl. Raya Ngawi - Jogorogo Kec. Jogorogo,Jogorogo,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,232,5504
+1000079867,KENDAL,Jl. Raya Kendal - Jogorogo RT.03/01 Kec. Kendal,Kendal,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5505
+1000079805,GENENG,"Jl. PG. Soedhono No. 13, Tambakromo 2, RT. 004 RW. 002 Ds. Tambakromo, Kec. Geneng, Kab. Ngawi",Geneng,Ngawi,Jawa Timur,35,35.21,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5506
+1000079934,KWADUNGAN,Jl. Soko Kwadungan Kec. Kwadungan,Kwadungan,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5507
+1000079790,KARANGJATI,Jl. Raya Ngawi - Caruban Karangjati No. 3 Kec. Karangjati,Karangjati,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5508
+1000079788,PADAS,Jl. Raya Ngawi - Caruban Padas No. 38 Kec. Padas,Padas,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5509
+1000079972,NGAWI,Jl. S. Parman 25 Kec. Ngawi,Ngawi,Ngawi,Jawa Timur,35,35.21,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5510
+1000079984,NGAWI PURBA,Jl. Raya Ngawi - Cepu Km. 3 Kec. Ngawi,Ngawi,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5511
+1000079910,TEGUHAN,Jl. Raya Paron - Jogorogo Teguhan Kec. Paron,Paron,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5512
+1000079946,PARON,Jl. Raya Paron - Jogorogo Kec. Paron,Paron,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5513
+1000079843,GEMARANG,Jl. Raya Ngawi-Solo Km.9 Ds.Gemarang Kec.Kedunggalar 63254,Kedunggalar,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5514
+1000079958,KEDUNGGALAR,Jl. Raya Kedunggalar No. 39 Kec. Kedunggalar,Kedunggalar,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5515
+1000079831,WALIKUKUN,Jl. Raya Walikukun Kec. Widodaren,Widodaren,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5516
+1000079922,KAUMAN,Jl. Raya Ngawi-Solo Ds.Kauman Kec.Widodaren 63256,Widodaren,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5517
+1000079817,MANTINGAN,"Jl. Raya Mantingan -Ngawi KM 2, Desa/Kelurahan Mantingan Kec. Mantingan",Mantingan,Ngawi,Jawa Timur,35,35.21,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5518
+1000079893,TAMBAKBOYO,Jl. Mantingan-Sine Km.8 Ds.Tambakboyo Kec.Mantingan 63257,Mantingan,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5519
+1000079908,PANGKUR,Jl. Raya Pangkur - Ngawi No. 9 Kec. Pangkur 63282,Pangkur,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5520
+1000079855,BRINGIN,Jl. Raya Bringin Kec. Bringin,Bringin,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5521
+1000080000,PITU,"Jl. Raya Ngancar No.33 Ds. Ngancar Kec. Pitu, 63252",Pitu,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5522
+1000079996,KARANGANYAR,"Jl. Raya Karanganyar Ds Karanganyar, Kec.Karanganyar",Karanganyar,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5523
+1000079881,WIDODAREN,Jl. Raya Gerih-Kendal Ds.Widodaren Kec.Gerih 63272,Gerih,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5524
+1000079879,KASREMAN,"Jl. Karangmalang - Gunungsari Km.01 Ds. Kasreman, Kec. Kasreman 63281",Kasreman,Ngawi,Jawa Timur,35,35.21,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5525
+1000056982,NGRAHO,"Jl. Kinanggul Yudo no. 386, Kec.Ngraho",Ngraho,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5526
+1000057027,TAMBAKREJO,"Jl. Diponegoro No. 497, Kec. Tambakrejo",Tambakrejo,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5527
+1000057041,NGAMBON,"Jl. Diponegoro No. 103 , Kec. Ngambon",Ngambon,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5528
+1000056918,NGASEM,"Jl. Kadarusman No. 306 Ds. Ngasem, Kec. Ngasem",Ngasem,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5529
+1000057106,BUBULAN,"Jl. Raya Bulbulan,No.133 Kec. Bubulan",Bubulan,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5530
+1000057015,NGUMPAKDALEM,"Jl. KH M. Rosyid Km. 5 Ds. Ngumpak Dalem, Kec. Dander",Dander,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5531
+1000057209,DANDER,Jl. Temayang - Dander No. 8 Kec. Dander,Dander,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5532
+1000056920,SUGIHWARAS,"Jl. Raya Sugihwaras No. 845 Sugihwaras, Kec. Sugihwaras",Sugihwaras,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,233,5533
+1000056956,KEDUNGADEM,"Jl. Gajah Mada No. 1328, Kec. Kedungadem",Kedungadem,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5534
+1000057118,KESONGO,Jl. Raya Kesongo No. 322 Kec. Kedungadem,Kedungadem,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5535
+1000057144,KEPOHBARU,"Jl. Raya Kepohbaru No. 85, Ds. Nglumber, Kec. Kepohbaru",Kepohbaru,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5536
+1000057003,BAURENO,Jl. Raya Baureno No. 289 Kec. Baureno,Baureno,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5537
+1000057211,GUNUNGSARI,"Jl. Raya Babat - Bojonegoro ,Ds. Gunungsari, Kec. Baureno",Baureno,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5538
+1000057077,KANOR,"Jl. Raya No. 10 , Kec. Kanor",Kanor,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5539
+1000056865,MEJUWET,"Jl. dr. Soetomo No. 206 Ds. Mejuwet, Kec. Sumberejo",Sumberejo,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5540
+1000057170,SUMBERREJO,"Jl. PUK No. 127 Ds. Sumuragung ,Kec. Sumberejo",Sumberejo,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5541
+1000057089,BALEN,"Jl. Raya Balen No. 50, Kec. Balen",Balen,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5542
+1000057120,TANJUNGHARJO,"Jl. Rajekwesi No. 10 Ds. Tanjungharjo, Kec. Kapas",Kapas,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5543
+1000057182,KAPAS,"Jl. Raya No. 132 Kapas, Kec. Kapas",Kapas,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5544
+1000056891,BOJONEGORO,"Jl. Lettu Suyitno No. 18 Ds. Banjarejo, Kec. Bojonegoro",Bojonegoro,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5545
+1000057156,WISMA INDAH,Jl. Patimura No. 11 Kec. Bojonegoro,Bojonegoro,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5546
+1000056889,KALITIDU,"Jl. Raya Bojonegoro - Cepu No. 56 Ds. Brenggolo, Kec. Kalitidu",Kalitidu,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5547
+1000057053,PUNGPUNGAN,"Jl. Mayor Inf Anumerta Endro, Ds. Pungpungan, Kec. Kalitidu",Kalitidu,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5548
+1000057132,MALO,"Jl. Trembes No 366, Malo, Ds. Malo, Kec. Malo",Malo,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5549
+1000056944,PURWOSARI,"Jl. Raya Ngambon No. 523 Ds. Purwosari, Kec. Purwosari",Purwosari,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5550
+1000057194,PADANGAN,"Jl. Pasar Sapi No. 05 Ds. Banjarjo, Kec. Padangan",Padangan,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5551
+1000056932,KASIMAN,"Jl. Ronggolawe No. 03 Ds. Batokan, Kec. Kasiman",Kasiman,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5552
+1000057039,TEMAYANG,Jl. Basuki Rahmad No. 308 Kec. Temayang,Temayang,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5553
+1000056906,MARGOMULYO,"Jl. Raya Ngawi-Padangan No. 576, Kec.Margomulyo",Margomulyo,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5554
+1000057168,TRUCUK,"Jl. Raya Sumberrejo - Malo No. 68, Kec. Trucuk",Trucuk,Bojonegoro,Jawa Timur,35,35.22,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5555
+1000056994,SUKOSEWU,"Jl. Raya Klepek Ds. Sukosewu, Kec. Sukosewu",Sukosewu,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5556
+1000057091,KEDEWAN,Jl. Raya Beji No. 177 Kec. Kedewan,Kedewan,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5557
+1000057065,GONDANG,"Jl. Raya Gondang- Bojonegoro Km. 1, Kec. Gondang",Gondang,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5558
+1000056877,SEKAR,"Jl. Raya Desa Sekar, Kec. Sekar",Sekar,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5559
+1000056968,GAYAM,Jl. Raya Gayam No. 160 Ds. Gayam Kec. Gayam,Gayam,Bojonegoro,Jawa Timur,35,35.22,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5560
+1000138974,KENDURUAN,Jl. Raya Blora No. 08,Kenduruan,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5561
+1000138998,JATIROGO,Jalan Raya Timur Dsn. Krajan RT. 001 RW. 006,Jatirogo,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,234,5562
+1000139174,KEBONHARJO,Jalan Raya Lasem Nomor 4,Jatirogo,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5563
+1000138895,BANGILAN,Jl. Raya Bangilan 180,Bangilan,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5564
+1000138912,BULU,Jalan raya bulu-jatirogo no.4,Bancar,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5565
+1000139150,BANCAR,Jl.RAYA BANCAR NO.130,Bancar,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5566
+1000139033,SENORI,Jl. Kyai Djonet No. 61,Senori,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5567
+1000138900,TAMBAKBOYO,JLN RAYA TAMBAKBOYO NO 258,Tambakboyo,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5568
+1000139069,SINGGAHAN,Jl. Panglima Sudirman No. 9,Singgahan,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5569
+1000138950,GAJI,JALAN RAYA NOMOR 01,Kerek,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5570
+1000139007,KEREK,Jl. Raya Kerek - Montong No.147,Kerek,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5571
+1000139021,PARENGAN,Jl.Raya Bojonegoro -Jatirogo,Parengan,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5572
+1000139083,PONCO,Jl. Raya Bojonegoro-Jatirogo,Parengan,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5573
+1000138883,MONTONG,Jl. Raya Montong No 351,Montong,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5574
+1000139136,JETAK,Jl. KH. Chusnan Ali No. 163,Montong,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5575
+1000138871,SOKO,Jl. Raya Sokosari No 455,Soko,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5576
+1000139071,PRAMBONTERGAYANG,Jln Raya Prambonbongtergayang No. 637,Soko,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5577
+1000139124,JENU,Jl. Raya Jenu No. 90,Jenu,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5578
+1000139019,MERAKURAK,Jalan Surotani No. 1 RT. 001 RW. 007 Dsn. Kebondalem,Merakurak,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5579
+1000139112,TEMANDANG,Jl. Raya Merakurak,Merakurak,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5580
+1000138869,RENGEL,Jl. Raya Timur No 447,Rengel,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5581
+1000139057,PRAMBONWETAN,Jl. Veteran,Rengel,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5582
+1000138936,SEMANDING,Jl. Hayam Wuruk,Semanding,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5583
+1000139148,WIRE,JL. PAHLAWAN NO.09,Semanding,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5584
+1000138924,KEBONSARI,Jl. Brawijaya No. 1,Tuban,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5585
+1000138962,TUBAN,Jl. Dr. Wahidin Sudiro Husodo No. 45,Tuban,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5586
+1000138857,PLUMPANG,Jl. Raya Plumpang No 17,Plumpang,Tuban,Jawa Timur,35,35.23,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5587
+1000138948,KLOTOK,Jalan Raya Klotok Nomor 542,Plumpang,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5588
+1000138986,SUMURGUNG,Jln. Kampung Batu Pandan Siwil RT 09 Rw 01,Palang,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5589
+1000139045,PALANG,Jl. Raya Gresik No. 109,Palang,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5590
+1000139095,COMPRENG,Jl. Raya Compreng No. 43,Widang,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,235,5591
+1000139162,WIDANG,Jl. Raya Widang No. 10,Widang,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5592
+1000139100,GRABAGAN,Jl. Raya Grabagan-Tuban,Grabagan,Tuban,Jawa Timur,35,35.23,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5593
+1000116146,SUKORAME,"Ds. Sukarame, Kec. Sukorame",Sukorame,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5594
+1000116419,BLULUK,Jl. Raya Bluluk - Sukorame No. 27 Desa Bluluk Kec. Blubuk 62274,Bluluk,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5595
+1000116196,MODO,"Ds. Mojorejo, Kec. Modo",Modo,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5596
+1000116445,KARANGPILANG,"Ds. Karangpilang, Kec. Modo",Modo,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5597
+1000116380,NGIMBANG,"Ds. Ngimbang, Kec. Ngimbang",Ngimbang,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5598
+1000116225,MOROPELANG,"Jl. Raya No. 1 Moropelang, Kec. Babat",Babat,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5599
+1000116304,BABAT,"Jl. Rumah Sakit No. 26, Kec. Babat",Babat,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5600
+1000116158,DRADAH,"Sumengko - Dradah Blumbang, Kec. Kedungpring",Kedungpring,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5601
+1000116213,KEDUNGPRING,"Ds. Tlanak, Kec. Kedungpring",Kedungpring,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5602
+1000116328,BRONDONG,"Jl. Raya Pambon 18, Kec. Brondong",Brondong,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5603
+1000116407,LAREN,"Jl. Raya Gampangsejati, Kec. Laren",Laren,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5604
+1000116299,SEKARAN,"Jl. Raya Kembangan, Kec. Sekaran",Sekaran,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5605
+1000116316,MADURAN,"Jl. Raya Maduran No. 3, Kec. Maduran",Maduran,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5606
+1000116251,SAMBENG,"Ds. Ardirejo, Kec. Sambeng",Sambeng,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5607
+1000116433,SUGIO,"Ds. Sugio, Kec. Sugio",Sugio,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5608
+1000116237,PUCUK,"Jl. Raya Pucuk, Kec. Pucuk",Pucuk,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5609
+1000116366,TLOGOSADANG,"Jl. Raya Tlogosadang, Kec. Paciran",Paciran,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5610
+1000116378,PACIRAN,"Jl. Raya 78, Kec. Paciran",Paciran,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5611
+1000116184,PAYAMAN,"Jl. Tlaga Ploso, Kec. Solokuro",Solokuro,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5612
+1000116392,MANTUP,"Ds. Mantup, Kec. Mantup",Mantup,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5613
+1000116160,SUKODADI,"Jl. P. Sudirman 39 Sukodadi, Kec. Sukodadi",Sukodadi,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5614
+1000116342,SUMBERAJI,"Ds. Sumberaji, Kec. Sukodadi",Sukodadi,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5615
+1000116354,KARANGGENENG,"Jl. Raya Karanggeneng 110, Kec. Karanggeneng",Karanggeneng,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5616
+1000116421,KEMBANGBAHU,"Ds. Kembangbahu, Kec. Kembangbahu",Kembangbahu,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5617
+1000116263,KALITENGAH,"Jl. Raya Dibee, Kec. Kalitengah",Kalitengah,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5618
+1000116287,TURI,"Jl. Raya Sukoanyar, Kec. Turi",Turi,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5619
+1000116457,LAMONGAN,"Jl. Veteran, Kec. Lamongan",Lamongan,Lamongan,Jawa Timur,35,35.24,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,236,5620
+1000116172,TIKUNG,"Ds. Bakalanpole, Kec. Tikung",Tikung,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5621
+1000116275,KARANGBINANGUN,"Jl. Raya Sambopinggir, Kec. Karangbinangun",Karangbinangun,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5622
+1000116330,DEKET,"Jl. Raya Deket Wetan No. 2, Kec. Deket",Deket,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5623
+1000116249,GLAGAH,"Jl. Raya Pud No. 61, Kec. Glagah",Glagah,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5624
+1000116201,DERMOLEMAHBANG,"Ds. Dermolemahbang, Kec. Sarirejo",Sarirejo,Lamongan,Jawa Timur,35,35.24,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5625
+1000093801,MENTARAS,Jl. Raya Mentaras,Dukun,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5626
+1000093899,DUKUN,Jl. Raya Sembungankidul No. 37,Dukun,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5627
+1000093928,BALONGPANGGANG,Jl. Raya Kedungpring No. 8,Balongpanggang,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5628
+1000093980,DAPET,Jl. Raya Tanah Landean No. 49,Balongpanggang,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5629
+1000093825,PANCENG,Jl. Raya Panceng No.58,Panceng,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5630
+1000093916,BENJENG,Jl. Raya Nyayat No. 34,Benjeng,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5631
+1000093978,METATU,Jl. Raya Metatu No. 36,Benjeng,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5632
+1000093954,DUDUKSAMPEYAN,Jl. Raya Duduksampeyan No .45,Duduksampeyan,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5633
+1000093863,WRINGINANOM,Jl. Raya Wringinanom No. 111,Wringinanom,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5634
+1000093930,KESAMBEN KULON,Jl. Kesambenkulon,Wringinanom,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5635
+1000093849,UJUNG PANGKAH,Jl. Sitarda No. 14,Ujungpangkah,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5636
+1000094013,SEKAPUK,Jln Raya Sekapuk,Ujungpangkah,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5637
+1000094025,KEDAMEAN,Jl. Raya Kedamean No.1,Kedamean,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5638
+1000094116,SLEMPIT,Jl. Raya Slempit No. 147,Kedamean,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5639
+1000093813,SIDAYU,Jl. Raya Sidayu No. 1,Sidayu,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5640
+1000094037,SUKOMULYO,Jl. Kalimantan No. 104 GKB,Manyar,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5641
+1000094049,SEMBAYAT,Jl. Raya Pendopo No. 1,Manyar,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5642
+1000094087,MANYAR,Jl. Raya Manyar Timur No. 1,Manyar,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5643
+1000093875,CERME,Jl. Raya Cerme Kidul No. 52,Cerme,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5644
+1000093966,DADAP KUNING,Jl. Raya Dadapkuning No. 32,Cerme,Gresik,Jawa Timur,35,35.25,,non_rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5645
+1000093851,BUNGAH,Jl. Raya Bungah No. 15,Bungah,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5646
+1000094001,MENGANTI,Jl. Raya Hulaan No. 03,Menganti,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5647
+1000094104,KEPATIHAN,Jl. Raya Kepatihan No. 151,Menganti,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5648
+1000093837,KEBOMAS,Jl. Sunan Giri No. 31,Kebomas,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,237,5649
+1000094051,GENDING,Jl. Veteran No. 175A,Kebomas,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5650
+1000093904,DRIYOREJO,Jl. Raya Driyorejo No. 3,Driyorejo,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5651
+1000093992,KARANGANDONG,Jl. Raya Karangandong No. 06,Driyorejo,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5652
+1000093887,ALUN-ALUN,Jl. Pahlawan No. 1,Gresik,Gresik,Jawa Timur,35,35.25,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5653
+1000094063,INDUSTRI,Jl. Arif Rahman Hakim No. 100,Gresik,Gresik,Jawa Timur,35,35.25,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5654
+1000094075,NELAYAN,Jl. Gubernur Suryo No. 33,Gresik,Gresik,Jawa Timur,35,35.25,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5655
+1000094099,SANGKAPURA,Jl. Raya Rujing No. 17,Sangkapura,Gresik,Jawa Timur,35,35.25,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5656
+1000093942,TAMBAK,Jl. Bhakti No. 44,Tambak,Gresik,Jawa Timur,35,35.25,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5657
+1000073124,BANGKALAN,"Jl. Pertahanan, Kelurahan Bancaran",Bangkalan,Bangkalan,Jawa Timur,35,35.26,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5658
+1000073083,SOCAH,"Ds. Socah, Kec. Socah",Socah,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5659
+1000073162,JADDIH,"Ds. Jaddih, Kec. Socah",Socah,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5660
+1000073215,BURNEH,"Ds. Burneh, Kec. Burneh",Burneh,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5661
+1000073265,KAMAL,"Ds. Banyuajuh, Kec. Kamal",Kamal,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5662
+1000073227,TONGGUH,"Ds. Buduran, Kec. Arosbaya",Arosbaya,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5663
+1000073241,AROSBAYA,"Ds. Tengket, Kec. Arosbaya",Arosbaya,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5664
+1000073095,GEGER,Jl. Raya Pasar Lama,Geger,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5665
+1000073239,KLAMPIS,Kec. Klampis,Klampis,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5666
+1000073253,SEPULU,"Ds. Sepulu, Kec. Sepulu",Sepulu,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5667
+1000073203,TANJUNG BUMI,"Ds. Tanjung Bumi, Kec. Tanjung Bumi",Tanjung Bumi,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5668
+1000073136,KOKOP,"Ds. Dupok, Kec. Kokop",Kokop,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5669
+1000073277,KWANYAR,Jl. Raya Dlemer No. 10,Kwanyar,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5670
+1000073069,SUKOLILO,Jl. Raya Sukolilo Barat No.140,Labang,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5671
+1000073150,TANAH MERAH,"Ds. Petrah, Kec.Tanah Merah",Tanah Merah,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5672
+1000073071,TRAGAH,"Ds. Karang Leman, Kec. Tragah",Tragah,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5673
+1000073198,BLEGA,Jl. Raya Blega No. 06,Blega,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5674
+1000073100,KEDUNGDUNG,"Ds. Pateremen, Kec. Modung",Modung,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5675
+1000073112,MODUNG,"Ds. Modung, Kec. Modung",Modung,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5676
+1000073174,KONANG,"Ds. Bandung, Kec. Konang",Konang,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5677
+1000073148,BANJAR,"Ds. Banjar, Kec. Galis",Galis,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,238,5678
+1000073186,GALIS,"Ds. Longkek, Kec. Galis",Galis,Bangkalan,Jawa Timur,35,35.26,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5679
+1000051619,SRESEH,"Jl. Raya Noreh, Kec. Sreseh",Sreseh,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5680
+1000051475,TORJUN,Jl. Raya Torjun,Torjun,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5681
+1000051487,KAMONING,Jl. Jaksa Agung Suprapto No.7A,Sampang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5682
+1000051499,BANYUANYAR,Jl. Samsul Arifin 70,Sampang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5683
+1000051530,PULAU MANDANGIN,"Pulau Mandangin, Kec. Sampang",Sampang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5684
+1000051580,TANJUNG,Jl. Raya Dharma Tanjung,Camplong,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5685
+1000051607,CAMPLONG,"Jl. Raya Camplong,",Camplong,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5686
+1000051592,OMBEN,Jl. Trunojoyo No.32,Omben,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5687
+1000051657,JRANGOAN,Jl.Raya Jrangoan Ds.Jrangoan Kec.Omben,Omben,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5688
+1000051504,KEDUNGDUNG,"Jl. Raya Kedungdung, Kec. Kedungdung",Kedungdung,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5689
+1000051633,BANJAR,Jl.Banjar,Kedungdung,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5690
+1000051542,JRENGIK,"Jl. Raya Jrengik, Kec. Jrengik",Jrengik,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5691
+1000051554,TAMBELANGAN,"Ds. Tambelangan, Kec. Tambelangan",Tambelangan,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5692
+1000051566,BRINGKONING,"Jl. R.Praseno Ds. Tlagah, Kec. Banyuates",Banyuates,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5693
+1000051621,BANYUATES,"Jl. Raya Banyuates, Kec. Banyuates",Banyuates,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5694
+1000051528,ROBATAL,"Jl. Raya Robatal, Kec. Robatal",Robatal,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5695
+1000051463,TAMBERU BARAT,Ds. Tamberu Barat Kec. Sakobanah,Sokobanah,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5696
+1000051578,BATULENGER,"Jl. Raya Batulenger, Kec. Sokobanah",Sokobanah,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5697
+1000051451,BUNTEN BARAT,"Jl. Kesehatan Bunten Barat No,9, Kec. Ketapang",Ketapang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5698
+1000051516,KETAPANG,"Jl. Raya Ketapang No.52, Kec. Ketapang",Ketapang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5699
+1000051645,PANGARENGAN,"Jl. Pangarengan, Kec. Pangarengan",Pangarengan,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5700
+1000051449,KARANGPENANG,"Jl.Raya Karang Penang, Kec. Karang Penang",Karangpenang,Sampang,Jawa Timur,35,35.27,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5701
+1000132724,BANDARAN,Jl. Raya Bandaran No 16,Tlanakan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5702
+1000132762,TLANAKAN,Jl. Raya Tlanakan,Tlanakan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5703
+1000132786,PADEMAWU,Jl. Raya Murtajih,Pademawu,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5704
+1000132841,SOPAAH,Jl. Raya Sopaah,Pademawu,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5705
+1000132750,GALIS,Jl. Raya Galis No. 17,Galis,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5706
+1000132683,KOWEL,Jl. Kowel Jaya No 63,Pamekasan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,239,5707
+1000132712,TEJA,Jl. Raya Teja No. 101,Pamekasan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5708
+1000132700,PANAGUAN,Jl. Raya Panaguan,Proppo,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5709
+1000132839,PROPPO,Jl. Raya Proppo,Proppo,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5710
+1000132774,PALENGAAN,Jl. Raya Palengaan Laok,Palenggaan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5711
+1000132877,LARANGAN BADUNG,Jalan Raya Larangan Badung,Palenggaan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5712
+1000132695,PEGANTENAN,Jl. Raya Pengantenan,Pegantenan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5713
+1000132736,BULANGAN HAJI,Jl. Sultan Muhammad Bulangan Haji,Pegantenan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5714
+1000132671,TALANG,Jl. Raya Sumenep - Pamekasan,Larangan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5715
+1000132827,LARANGAN,Jl. Raya Larangan Km 8,Larangan,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5716
+1000132748,PAKONG,Jl. Raya Pakong,Pakong,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5717
+1000132815,WARU,Jl. Raya Waru-Sotabar,Waru,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5718
+1000132853,TAMPOJUNG PREGI,Jl. Raya Tampojung Pregi,Waru,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5719
+1000132865,BATUMARMAR,Jl. Raya Tamberu,Batumarmar,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5720
+1000132803,KADUR,Jl. Raya Kadur No. 17,Kadur,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5721
+1000132798,PASEAN,Jl. Raya Pasean Waru Dusun Oro Timur,Pasean,Pamekasan,Jawa Timur,35,35.28,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5722
+1000110362,PAMOLOKAN,"Jl. Agus Salim 25, Kec. Kota Sumenep",Kota Sumenep,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5723
+1000110520,PANDIAN,"Jl. Teuku Umar 46, Kec. Kota Sumenep",Kota Sumenep,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5724
+1000110532,KALIANGET,"Jl. Yos Sudarso No 201, Desa/Kelurahan Kertasada, Kec. Kalianget",Kalianget,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5725
+1000110374,MANDING,"Jl. Raya manding 03, Kec. Manding",Manding,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5726
+1000110398,TALANGO,"Jl. WR. Supratman, Kec. Talango",Talango,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5727
+1000110427,BLUTO,"Jl. Raya Bluto No.13, Kec. Bluto",Bluto,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5728
+1000110477,SARONGGI,"Jl. Raya Saronggi, Kec. Saronggi",Saronggi,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5729
+1000110300,MONCEK,"Jl. Raya Moncek, Kec. Lenteng",Lenteng,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5730
+1000110439,LENTENG,"Jl. Raya Lenteng, Kec. Lenteng",Lenteng,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5731
+1000110582,GILI GENTING,"Jl. Semeru No.118, Kec. Giliginting",Giliginting,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5732
+1000110312,GULUK-GULUK,"Jl. Raya Guluk-Guluk, Kec. Guluk-Guluk",Guluk-Guluk,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5733
+1000110453,GANDING,"Jl. Raya Guluk-Guluk No.3, Kec. Ganding",Ganding,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5734
+1000110350,PRAGAAN,"Jl. Raya Pragaan No.88a, Kec. Pragaan",Pragaan,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5735
+1000110489,AMBUNTEN,"Jl. Raya Ambunten No.45, Kec. Ambunten",Ambunten,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,240,5736
+1000110518,PASONGSONGAN,"Jl. Abu Bakar Sidik, Kec. Pasongsongan",Pasongsongan,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5737
+1000110544,DASUK,"Jl. Raya Dasuk, Kec. Dasuk",Dasuk,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5738
+1000110415,RUBARU,"Jl. Raya Rubaru, Kec. Rubaru",Rubaru,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5739
+1000110348,LEGUNG,"Jl. Raya Pantai Lombang No. 15, Kec. Batang-Batang",Batang Batang,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5740
+1000110491,BATANG BATANG,"Jl. Raya Cemara Udang, Kec. Batang-Batang",Batang Batang,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5741
+1000110570,BATU PUTIH,"Jl. Arya Wiraja, Kec. Batuputih",Batuputih,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5742
+1000110465,DUNGKEK,"Jl. Raya Dungkek, Kec. Dungkek",Dungkek,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5743
+1000110403,GAPURA,"Jl. Raya Gapura-Dungkek No.111, Kec. Gapura",Gapura,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5744
+1000110386,GAYAM,"Jl. Raya Pancor No.2, Kec. Gayam",Gayam,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5745
+1000110594,NONGGUNONG,"Jl. Raya Pelabuhan Sokarammi Passer No.1, Kec. Nonggunong",Nonggunong,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5746
+1000110506,RAAS,"Jl. Raya Raas, Kec. Raas",Raas,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5747
+1000110324,MASALEMBU,"Jl. Kafilah No. 03 , Ds./Kel. Sukajeruk, Kec. Masalembu",Masalembu,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5748
+1000110556,ARJASA,"Jl. Raya Arjasa, Kec. Arjasa",Arjasa,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5749
+1000110441,SAPEKEN,"Jl. Raya Sapeken, Kec. Sapeken",Sapeken,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5750
+1010595821,PAGERUNGAN BESAR,Jl. Pendidikan No. 11,Sapeken,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5751
+1000110336,BATUAN,"Jl. Raya Lenteng Ds. Batuan, Kec. Batuan",Batuan,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Perdesaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5752
+1000110568,KANGAYAN,"Jl.Raya Pelabuhan, Kec. Kangayan",Kangayan,Sumenep,Jawa Timur,35,35.29,,rawat_inap,Sangat Terpencil,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5753
+1000125070,MRICAN,Jl. Gunung Agung no. 225 Kel. Dermo Kec. Mojoroto,Mojoroto,Kota Kediri,Jawa Timur,35,35.71,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5754
+1000125109,SUKORAME,"Jl. Veteran no. 50A , Kec. Mojoroto",Mojoroto,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5755
+1000125135,CAMPUREJO,"Jl. Dr. Saharjo No.35, Campurejo, Kec. Mojoroto",Mojoroto,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5756
+1000125094,BALOWERTI,"Jl. Balowerti Gg V no 68, Kec. Kota",Kota,Kota Kediri,Jawa Timur,35,35.71,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5757
+1000125111,KOTA WIL SELATAN,"Jl. Kapten Tendean No.156, Kec. Kota",Kota,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5758
+1000125147,KOTA WIL UTARA,"Jl. Sam Ratulangi No.12, Kec. Kota",Kota,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5759
+1000125068,PESANTREN II,"Jl. Cendana No.30, Kel. Singonegaran, Kec. Pesantren",Pesantren,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5760
+1000125082,NGLETIH,"Jl. Raya Bawang no. 34 Ngletih, Kec. Pesantren",Pesantren,Kota Kediri,Jawa Timur,35,35.71,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5761
+1000125123,PESANTREN I,"Jl. Brigjen Pol. Imam Bachri No.94, Kec. Pesantren",Pesantren,Kota Kediri,Jawa Timur,35,35.71,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5762
+1000103888,KEPANJENKIDUL,"Jl. Ciliwung No. 178, Kec. Kepanjen Kidul",Kepanjenkidul,Kota Blitar,Jawa Timur,35,35.72,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5763
+1000103905,SUKOREJO,Jl. Cemara 163 Kec. Sukorejo,Sukorejo,Kota Blitar,Jawa Timur,35,35.72,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5764
+1000103890,SANANWETAN,"Jl. Jawa No. 7, Kec. Sananwetan",Sananwetan,Kota Blitar,Jawa Timur,35,35.72,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,241,5765
+1000082278,POLOWIJEN,"Jl. Panji Suroso No 9, Kel. Polowijen, Kec. Blimbing",Blimbing,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5766
+1000082280,KENDALKEREP,"Jl. Sulfat No.100, Kel. Bunulrejo, Kec. Blimbing",Blimbing,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5767
+1000082321,CISADEA,Jl. Indragiri IV No. 43 Kota Malang,Blimbing,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5768
+1000082395,PANDANWANGI,"Jl. LA. Sucipto No.315, Kec. Blimbing",Blimbing,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5769
+1000082319,ARJUNO,"Jl. Simpang Arjuno No.17, Kel. Kauman, Kec. Klojen",Klojen,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5770
+1000082383,BARENG,"Jl. Bareng Tenes IV A No.639, Kel. Bareng, Kec. Klojen",Klojen,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5771
+1000082400,RAMPAL CELAKET,"Jl. Simpang Kasembon No.5, Kel. Rampal Celaket, Kec. Klojen",Klojen,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5772
+1000082266,KEDUNGKANDANG,"Jl. Ki Ageng Gribig No. 142/242, Kec. Kedungkandang",Kedungkandang,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5773
+1000082345,GRIBIG,"Jl. Ki Ageng Gribig No.97, Malang, Kec. Kedungkandang",Kedungkandang,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5774
+1000082371,ARJOWINANGUN,"Jl. Raya Arjowinangun No.2, Kec. Kedungkandang",Kedungkandang,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5775
+1000082292,MULYOREJO,"Jl. Budi Utomo No.11-A, Kec. Sukun",Sukun,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5776
+1000082333,CIPTOMULYO,"Jl. Kol. Sugiyono VIII No.54,Kel. Ciptomulyo, Kec. Sukun",Sukun,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5777
+1000082357,JANTI,"Jl. Janti Barat No.88, Kel. Bandungrejosari, Kec. Sukun",Sukun,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5778
+1000082254,DINOYO,"Jl. MT Haryono IX No. 13, Kel. Dinoyo, Kec. Lowokwaru",Lowokwaru,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5779
+1000082307,KENDALSARI,"Jl. Cengger Ayam I No.8, Kec. Lowokwaru",Lowokwaru,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5780
+1000082369,MOJOLANGU,"Jl. Sudimoro No.17A, Kec. Lowokwaru",Lowokwaru,Kota Malang,Jawa Timur,35,35.73,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5781
+1000060385,KETAPANG,"Jl. Raya Bromo No.1b, Kel.Ketapang, Kec. Kademangan",Kademangan,Kota Probolinggo,Jawa Timur,35,35.74,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5782
+1000060373,WONOASIH,"Jl. Anggur No.70, Kel. Wonoasih, Kec. Wonoasih",Wonoasih,Kota Probolinggo,Jawa Timur,35,35.74,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5783
+1000060397,JATI,"Jl. Hayam Wuruk No.2, Kel. Jati, Kec. Mayangan",Mayangan,Kota Probolinggo,Jawa Timur,35,35.74,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5784
+1000060426,SUKABUMI,"Jl. Wijaya Kusuma No.1, Kel. Sukabumi, Kec. Mayangan",Mayangan,Kota Probolinggo,Jawa Timur,35,35.74,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5785
+1000060414,KANIGARAN,"Jl. Cokroaminoto No.29a, Kel. Kanigaran, Kec. Kanigaran",Kanigaran,Kota Probolinggo,Jawa Timur,35,35.74,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5786
+1000060402,KEDOPOK,"Jl. Mastrip No.18, Kel. Kedopok, Kec. Kedopok",Kedopok,Kota Probolinggo,Jawa Timur,35,35.74,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5787
+1000142755,GADINGREJO,Jl. Irian Jaya No.5,Gadingrejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5788
+1000142779,KARANGKETUG,Jl. Gatot Subroto No.383,Gadingrejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5789
+1000142729,SEKARGADUNG,Jl. Terusan Sekarsono No. 1,Purworejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5790
+1000142743,KEBONAGUNG,Komplek Pasar Kebonagung,Purworejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5791
+1000142767,BUGUL KIDUL,Jl. Trunojoyo No.293,Bugul Kidul,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5792
+1000142705,KEBONSARI,Jl. Gajahmada 18,Panggungrejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5793
+1000142717,TRAJENG,Jl. Maluku No.1,Panggungrejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,242,5794
+1000142731,KANDANGSAPI,Jl. WR Supratman No. 7,Panggungrejo,Kota Pasuruan,Jawa Timur,35,35.75,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5795
+1000119605,BLOOTO,"Jl. Raya Cinde No. 3, Kec. Prajurit Kulon",Prajuritkulon,Kota Mojokerto,Jawa Timur,35,35.76,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5796
+1000119643,MENTIKAN,"Jl. Prapanca 55, Kec. Prajurit Kulon",Prajuritkulon,Kota Mojokerto,Jawa Timur,35,35.76,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5797
+1000119617,KEDUNDUNG,"Jl. By Pass,",Magersari,Kota Mojokerto,Jawa Timur,35,35.76,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5798
+1000119629,GEDONGAN,Jl. SAWUNGGALING,Magersari,Kota Mojokerto,Jawa Timur,35,35.76,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5799
+1000119631,WATES,"Jl. Lawu Raya No. 1, Kec. Magersari",Magersari,Kota Mojokerto,Jawa Timur,35,35.76,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5800
+1000119655,KRANGGAN,"Jl. Raya Meri, Kel. Meri, Kec. Kranggan",Kranggan,Kota Mojokerto,Jawa Timur,35,35.76,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5801
+1000097936,TAWANGREJO,Jalan Tawang Sari No. 39,Kartoharjo,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5802
+1000097974,SUKOSARI,"Jl. Basuki Rahmat No.4, Sukosari, Kec. Kartoharjo",Kartoharjo,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5803
+1000097948,NGEGONG,"Jl. Keningar, Ngegong, Kec. Manguharjo",Manguharjo,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5804
+1000097962,MANGUHARJO,Jalan Gajah Mada No.124,Manguharjo,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5805
+1000097924,DEMANGAN,Jalan Soekarno Hatta No. 47,Taman,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5806
+1000097950,BANJAREJO,"Jl. Bhayangkara No.1, Kec. Taman",Taman,Kota Madiun,Jawa Timur,35,35.77,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5807
+1000076073,KEDURUS,Jl. Raya Mastrip Nomor 46,Karang Pilang,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5808
+1000075914,SIWALANKERTO,Jl. Siwalankerto Nomor 134,Wonocolo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5809
+1000076205,SIDOSERMO,Jl. Sidosermo Gg. Damri no. 51,Wonocolo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5810
+1000076401,JEMURSARI,Jl. Jemursari Selatan IV/5,Wonocolo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5811
+1000076035,MEDOKAN AYU,Jl. Medokan Asri Utara IV Nomor 31,Rungkut,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5812
+1000076279,KALIRUNGKUT,Jl. Rungkut Puskesmas No. 1,Rungkut,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5813
+1000075938,JAGIR,Jl. Bendul Merisi I,Wonokromo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5814
+1000076413,WONOKROMO,Jl. Karang Rejo VI/4,Wonokromo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5815
+1000076437,NGAGELREJO,Jl. Ngagel Dadi III no. 17,Wonokromo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5816
+1000076152,DR. SOETOMO,Jalan Grudo 5 No. 2,Tegalsari,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5817
+1000076334,KEDUNGDORO,Jalan Kaliasin Pompa No.79-81,Tegalsari,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5818
+1000075976,PAKIS,Jl. Kembang Kuning Nomor 2,Sawahan,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5819
+1000076011,BANYU URIP,Jl. Banyu Urip Kidul VI Nomor 8,Sawahan,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5820
+1000076229,SAWAHAN,Jl. Raya Arjuna Nomor 119,Sawahan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5821
+1000076360,PUTAT JAYA,Jl. Kupang Gunung V Raya No. 16,Sawahan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5822
+1000076308,KETABANG,Jl. Jaksa Agung Suprapto Nomor 10,Genteng,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,243,5823
+1000076475,PENELEH,Jl. Makam Peneleh 35,Genteng,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5824
+1000076164,MOJO,Jl. Mojo Klanggru Wetan II/11,Gubeng,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5825
+1000076358,PUCANG SEWU,Jl. Pucang Anom Timur 72,Gubeng,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5826
+1000076126,KEPUTIH,Jl. Keputih Tegal No 19,Sukolilo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5827
+1000076190,MENUR,Jl. Manyar Rejo I/ no. 35,Sukolilo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5828
+1000076281,KLAMPIS NGASEM,Jl. Arief Rachman Hakim 99 B,Sukolilo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5829
+1000076138,RANGKAH,Jl. Rangkah VII/94,Tambaksari,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5830
+1000076346,GADING,Jl. Kapas Lor I/1,Tambaksari,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5831
+1000076396,PACARKELING,Jl. Jolotundo Baru III/16,Tambaksari,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5832
+1000076176,TAMBAKREJO,Jl. Ngaglik 87-A,Simokerto,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5833
+1000076487,SIMOLAWANG,Jl. Simolawang II Barat 45-A,Simokerto,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5834
+1000076140,GUNDIH,Jl. Margodadi 36-38,Bubutan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5835
+1000076425,TEMBOK DUKUH,Jl. Kalibutuh No. 26,Bubutan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5836
+1000075926,BALONGSARI,Jl. Balongsari Tama Nomor 2,Tandes,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5837
+1000076047,MANUKAN KULON,Jl. Manukan Dalam no. 12,Tandes,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5838
+1000076059,KREMBANGAN SELATAN,Jl. Pesapen Selatan 70,Krembangan,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5839
+1000076102,DUPAK,Jl. Dupak Bangunrejo Gg. Poliklinik No.6,Krembangan,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5840
+1000076231,MOROKREMBANGAN,JL Kalianak 151,Krembangan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5841
+1000076372,PERAK TIMUR,JL. PERAK BARAT NO. 29,Krembangan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5842
+1000076243,SAWAH PULO,Jl. Sawah Pulo Lapangan No. 2,Semampir,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5843
+1000076255,PEGIRIAN,Jl. Wonosari no 4-8,Semampir,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5844
+1000076267,WONOKUSUMO,Jl. Wonokusumo Tengah Nomor 55,Semampir,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5845
+1000076530,SIDOTOPO,Jl. Pegirian Nomor 236,Semampir,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5846
+1000076009,TANAH KALIKEDINDING,Jl. H.M Noer No.226,Kenjeran,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5847
+1000076097,SIDOTOPO WETAN,Jalan Randu No. 38,Kenjeran,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5848
+1000076310,TAMBAK WEDI,Jl. Tambak Wedi Baru Nomor 96,Kenjeran,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5849
+1000076528,BULAK BANTENG,Jl. Dukuh Bulak Banteng Perintis Utama Gg Lebar No.35,Kenjeran,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5850
+1000076217,LIDAH KULON,Jalan Menganti No. 1111 A,Lakarsantri,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5851
+1000076451,BANGKINGAN,"Jl. Raya Bangkingan, Pesarean No. 3-4",Lakarsantri,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,244,5852
+1000076499,JERUK,Jalan Raya Menganti Jeruk 277 A,Lakarsantri,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5853
+1000076114,SEMEMI,Jalan Raya Kendung Nomor 37,Benowo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5854
+1000075940,WIYUNG,Jl. Menganti Wiyung Pasar No 1,Wiyung,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5855
+1000076322,BALAS KLUMPRIK,Jl. Raya Balasklumprik,Wiyung,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5856
+1000076061,DUKUH KUPANG,Jl. Dukuh Kupang XXV /48,Dukuh Pakis,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5857
+1000076516,GAYUNGAN,Jl. Gayungsari Barat no. 124,Gayungan,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5858
+1000075990,KEBONSARI,Jl. Kebonsari Manunggal Nomor 30 - 32,Jambangan,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5859
+1000075964,TENGGILIS,Jl. Rungkut Mejoyo Selatan IV/P-48,Tenggilis Mejoyo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5860
+1000076023,GUNUNG ANYAR,Jl. Gunung Anyar Timur 70,Gunung Anyar,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5861
+1000076085,MULYOREJO,Jl. Mulyorejo Utara Blk 201,Mulyorejo,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5862
+1000076504,KALIJUDAN,Jl. Kalijudan Nomor 123,Mulyorejo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5863
+1000075952,TANJUNGSARI,Jl. Tandes Nomor 54,Sukomanunggal,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5864
+1000075988,SIMOMULYO,Jl. Gumuk Bogo No.1,Sukomanunggal,Kota Surabaya,Jawa Timur,35,35.78,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5865
+1000076188,ASEMROWO,Jl. Asem Raya 8,Asem Rowo,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5866
+1000076293,KENJERAN,Jl. Tambak Deres Nomor 2,Bulak,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5867
+1000076384,BENOWO,Jl. Raya Benowo Nomor 48,Pakal,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5868
+1000076449,LONTAR,Jl. Lontar Lidah Kulon No.26,Sambikerep,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5869
+1000076463,MADE,Jl. Made Nomor 116,Sambikerep,Kota Surabaya,Jawa Timur,35,35.78,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5870
+1000054673,BATU,"Jl. Samadi No. 71, Kec. Batu",Batu,Kota Batu,Jawa Timur,35,35.79,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5871
+1000054702,SISIR,"Jl. Sultan Hasan Halim , Kec. Batu",Batu,Kota Batu,Jawa Timur,35,35.79,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5872
+1000054661,BUMIAJI,"Jl. Raya Pandanrejo No.43, Kec. Bumiaji",Bumiaji,Kota Batu,Jawa Timur,35,35.79,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5873
+1000054685,BEJI,"Jl. Raya Beji No. 30, Kec. Junrejo",Junrejo,Kota Batu,Jawa Timur,35,35.79,,rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5874
+1000054697,JUNREJO,"Jl. Raya Diponegoro No. 35, Kec. Junrejo",Junrejo,Kota Batu,Jawa Timur,35,35.79,,non_rawat_inap,Perkotaan,KMK HK.01.07/MENKES/1206/2026 - Semester I 2026,245,5875

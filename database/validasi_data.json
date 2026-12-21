@@ -1,0 +1,26 @@
+{
+  "jumlah": 976,
+  "kode_unik": 976,
+  "kabupaten_kota": 38,
+  "kombinasi_kabupaten_kecamatan_nama": 665,
+  "rawat_inap": 655,
+  "non_rawat_inap": 321,
+  "karakteristik": {
+    "Perdesaan": 678,
+    "Perkotaan": 285,
+    "Terpencil": 7,
+    "Sangat Terpencil": 6
+  },
+  "rekap_kabupaten_kota_cocok": 38,
+  "range_nomor_sumber": [
+    4900,
+    5875
+  ],
+  "halaman_pdf": [
+    212,
+    245
+  ],
+  "koreksi_overflow_alamat": 8,
+  "kode_kecamatan_terisi": 0,
+  "sha256_pdf": "f00870a079839bec04cf7630198ae8ddaa3ed52bcc0f166ed112732cc363c5a3"
+}
