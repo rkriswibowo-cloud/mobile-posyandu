@@ -40,6 +40,9 @@ export type Child = {
   kode_desa?: string | null;
   puskesmas_id?: number | null;
   posyandu_id?: number | null;
+  nama_desa?: string | null;
+  nama_posyandu?: string | null;
+  nama_puskesmas?: string | null;
 };
 export type Examination = {
   id: number;

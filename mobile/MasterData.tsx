@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FlatList, Modal, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { FlatList, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { request } from './api';
 import { Button, Card, Choices, EmptyState, Field, FormActions, Icon, palette, PanelTitle, styles, Tag, today, type ScreenActions } from './ui';
 
@@ -232,18 +232,14 @@ export function MasterData({ token, busy, run }: ScreenActions) {
   async function loadTabData(next: MasterTab) {
     setTab(next);
     setFeedback('');
-    if (next === 'binaan') {
-      await run(async () => {
+    try {
+      if (next === 'binaan') {
         const res = await request<{ data: BinaanItem[] }>('master/wilayah-binaan', token);
         setBinaanList(res.data ?? []);
-      });
-    } else if (next === 'posyandu') {
-      await run(async () => {
+      } else if (next === 'posyandu') {
         const res = await request<{ data: PosyanduItem[] }>('master/posyandu', token);
         setPosyanduList(res.data ?? []);
-      });
-    } else if (next === 'penugasan') {
-      await run(async () => {
+      } else if (next === 'penugasan') {
         const [pgRes, pyRes, uRes] = await Promise.all([
           request<{ data: PenugasanItem[] }>('master/penugasan', token),
           request<{ data: PosyanduItem[] }>('master/posyandu', token),
@@ -252,12 +248,12 @@ export function MasterData({ token, busy, run }: ScreenActions) {
         setPenugasanList(pgRes.data ?? []);
         setPosyanduList(pyRes.data ?? []);
         setPetugasList((uRes.data ?? []).filter((u) => u.role === 'kader' || u.role === 'bidan'));
-      });
-    } else if (next === 'audit') {
-      await run(async () => {
+      } else if (next === 'audit') {
         const res = await request<{ data: AuditItem[] }>('master/audit-log?limit=50', token);
         setAuditList(res.data ?? []);
-      });
+      }
+    } catch (err) {
+      setFeedback(err instanceof Error ? err.message : 'Gagal memuat data.');
     }
   }
 
@@ -434,7 +430,11 @@ export function MasterData({ token, busy, run }: ScreenActions) {
 
   return (
     <View style={{ gap: 12 }}>
-      <View style={local.tabsWrap}>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={local.tabsWrap}
+      >
         {tabOptions.map((item) => {
           const active = tab === item.key;
           return (
@@ -448,7 +448,7 @@ export function MasterData({ token, busy, run }: ScreenActions) {
             </Pressable>
           );
         })}
-      </View>
+      </ScrollView>
 
       {!!feedback && <Text style={local.feedback}>{feedback}</Text>}
 
@@ -459,31 +459,31 @@ export function MasterData({ token, busy, run }: ScreenActions) {
             <SearchPicker
               label="Provinsi"
               placeholder="Pilih Provinsi"
-              valueLabel={provLabel ? `${selectedProv} — ${provLabel}` : undefined}
-              items={provList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))}
+              valueLabel={provLabel}
+              items={provList.map((w) => ({ key: w.kode, title: w.nama }))}
               onSelect={(k) => void selectProv(k)}
             />
             <SearchPicker
               label="Kabupaten / Kota"
               placeholder="Pilih Kabupaten / Kota"
-              valueLabel={kabLabel ? `${selectedKab} — ${kabLabel}` : undefined}
-              items={kabList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))}
+              valueLabel={kabLabel}
+              items={kabList.map((w) => ({ key: w.kode, title: w.nama }))}
               onSelect={(k) => void selectKab(k)}
             />
             <SearchPicker
               label="Kecamatan"
               placeholder={selectedKab ? 'Pilih Kecamatan' : 'Pilih Kab/Kota dulu'}
-              valueLabel={kecLabel ? `${selectedKec} — ${kecLabel}` : undefined}
+              valueLabel={kecLabel}
               disabled={!selectedKab}
-              items={kecList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))}
+              items={kecList.map((w) => ({ key: w.kode, title: w.nama }))}
               onSelect={(k) => void selectKec(k)}
             />
             <SearchPicker
               label="Desa / Kelurahan"
               placeholder={selectedKec ? 'Pilih Desa / Kelurahan' : 'Pilih Kecamatan dulu'}
-              valueLabel={desaLabel ? `${selectedDesa} — ${desaLabel}` : undefined}
+              valueLabel={desaLabel}
               disabled={!selectedKec}
-              items={desaList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))}
+              items={desaList.map((w) => ({ key: w.kode, title: w.nama }))}
               onSelect={(k) => setSelectedDesa(k)}
             />
           </Card>
@@ -524,8 +524,8 @@ export function MasterData({ token, busy, run }: ScreenActions) {
         <>
           <Card>
             <PanelTitle icon="add-circle-outline" title="Tambah Puskesmas" />
-            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKab(k)} />
-            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKec(k)} />
+            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKab(k)} />
+            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKec(k)} />
             <Field label="Kode Registrasi" value={pkmKodeReg} onChangeText={setPkmKodeReg} />
             <Field label="Nama Puskesmas" value={pkmNama} onChangeText={setPkmNama} />
             <Choices
@@ -567,9 +567,9 @@ export function MasterData({ token, busy, run }: ScreenActions) {
         <>
           <Card>
             <PanelTitle icon="git-network-outline" title="Petakan Desa Binaan" description="Pilih wilayah dan Puskesmas secara eksplisit (tidak otomatis berdasarkan kecamatan)." />
-            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKab(k)} />
-            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKec(k)} />
-            <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => setSelectedDesa(k)} />
+            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKab(k)} />
+            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKec(k)} />
+            <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => setSelectedDesa(k)} />
             <SearchPicker label="Puskesmas" placeholder="Pilih Puskesmas" valueLabel={pkmLabel} disabled={!selectedKab} items={puskesmasList.map((p) => ({ key: String(p.id), title: p.nama, subtitle: `${p.kode_registrasi} · Kec. ${p.nama_kecamatan ?? ''}` }))} onSelect={(k) => setFormPkmId(k)} />
             <FormActions>
               <Button label="Simpan Pemetaan" icon="checkmark-circle-outline" disabled={busy} onPress={() => void addBinaan()} />
@@ -601,9 +601,9 @@ export function MasterData({ token, busy, run }: ScreenActions) {
             <PanelTitle icon="home-outline" title="Tambah Master Posyandu" />
             <Field label="Nama Posyandu" value={formNamaPosyandu} onChangeText={setFormNamaPosyandu} />
             <Field label="Kode Posyandu (opsional)" value={formKodePosyandu} onChangeText={setFormKodePosyandu} />
-            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKab(k)} />
-            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKec(k)} />
-            <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => setSelectedDesa(k)} />
+            <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKab(k)} />
+            <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => void selectKec(k)} />
+            <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => setSelectedDesa(k)} />
             <SearchPicker label="Puskesmas Pembina" placeholder="Pilih Puskesmas" valueLabel={pkmLabel} disabled={!selectedKab} items={puskesmasList.map((p) => ({ key: String(p.id), title: p.nama, subtitle: p.kode_registrasi }))} onSelect={(k) => setFormPkmId(k)} />
             <Field label="Alamat" value={formAlamat} onChangeText={setFormAlamat} />
             <View style={{ flexDirection: 'row', gap: 10 }}>
@@ -662,12 +662,13 @@ export function MasterData({ token, busy, run }: ScreenActions) {
               <>
                 <SearchPicker label="Kabupaten / Kota" placeholder="Pilih Kab/Kota" valueLabel={kabLabel} items={kabList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKab(k)} />
                 <SearchPicker label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecLabel} disabled={!selectedKab} items={kecList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => void selectKec(k)} />
-                <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama, subtitle: w.kode }))} onSelect={(k) => setSelectedDesa(k)} />
+                <SearchPicker label="Desa / Kelurahan" placeholder="Pilih Desa" valueLabel={desaLabel} disabled={!selectedKec} items={desaList.map((w) => ({ key: w.kode, title: w.nama }))} onSelect={(k) => setSelectedDesa(k)} />
               </>
             )}
             <Field label="Tanggal Mulai (YYYY-MM-DD)" value={formMulai} onChangeText={setFormMulai} />
             <FormActions>
               <Button label="Simpan Penugasan" icon="checkmark-circle-outline" disabled={busy} onPress={() => void addPenugasan()} />
+              <Button label="Muat Ulang" icon="refresh-outline" secondary disabled={busy} onPress={() => void loadTabData('penugasan')} />
             </FormActions>
           </Card>
           <Card>
@@ -717,11 +718,11 @@ export function MasterData({ token, busy, run }: ScreenActions) {
 }
 
 const local = StyleSheet.create({
-  tabsWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
-  tabChip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, backgroundColor: palette.white, borderWidth: 1, borderColor: palette.border },
+  tabsWrap: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 2 },
+  tabChip: { paddingHorizontal: 14, paddingVertical: 9, borderRadius: 20, backgroundColor: palette.white, borderWidth: 1, borderColor: palette.border },
   tabChipActive: { backgroundColor: palette.green, borderColor: palette.green },
-  tabText: { color: palette.green, fontSize: 12, fontWeight: '600' },
-  tabTextActive: { color: palette.white, fontSize: 12, fontWeight: '700' },
+  tabText: { color: palette.green, fontSize: 13, fontWeight: '600' },
+  tabTextActive: { color: palette.white, fontSize: 13, fontWeight: '700' },
   pickerBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: palette.white, borderWidth: 1, borderColor: palette.border, borderRadius: 12, paddingHorizontal: 12, minHeight: 46 },
   pickerValue: { color: palette.ink, fontSize: 14, flex: 1, paddingRight: 8 },
   itemCard: { borderWidth: 1, borderColor: palette.border, borderRadius: 12, padding: 12, gap: 4, backgroundColor: '#fafcfb' },

@@ -147,7 +147,12 @@ try {
     handleAccounts($db, $route, $method, $user);
     handleResources($db, $route, $method, $user);
     if ($method === 'GET' && $route === 'balita') {
-        $columns = 'SELECT b.id, b.nama, b.tanggal_lahir, b.kode_desa, b.puskesmas_id, b.posyandu_id FROM balita b';
+        $columns = 'SELECT b.id, b.nama, b.tanggal_lahir, b.kode_desa, b.puskesmas_id, b.posyandu_id,
+            w.nama AS nama_desa, py.nama AS nama_posyandu, p.nama AS nama_puskesmas
+            FROM balita b
+            LEFT JOIN master_wilayah w ON w.kode = b.kode_desa
+            LEFT JOIN master_posyandu py ON py.id = b.posyandu_id
+            LEFT JOIN master_puskesmas p ON p.id = b.puskesmas_id';
         if (isSuperadmin($user)) {
             $children = query($db, "$columns ORDER BY b.nama")->fetchAll();
         } elseif (isKader($user)) {

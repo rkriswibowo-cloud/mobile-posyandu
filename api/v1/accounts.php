@@ -36,8 +36,13 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
             WHERE u.id = ?', [$user['id']])->fetch();
         if (!$profile) fail(401, 'Silakan masuk kembali.');
         $profile = hydrateUserContext($db, $profile);
-        $links = query($db, 'SELECT b.id, b.nama, b.kode_desa, b.posyandu_id, ub.hubungan
-            FROM user_balita ub JOIN balita b ON b.id = ub.balita_id
+        $links = query($db, 'SELECT b.id, b.nama, b.kode_desa, b.posyandu_id, ub.hubungan,
+            w.nama AS nama_desa, py.nama AS nama_posyandu, p.nama AS nama_puskesmas
+            FROM user_balita ub
+            JOIN balita b ON b.id = ub.balita_id
+            LEFT JOIN master_wilayah w ON w.kode = b.kode_desa
+            LEFT JOIN master_posyandu py ON py.id = b.posyandu_id
+            LEFT JOIN master_puskesmas p ON p.id = b.puskesmas_id
             WHERE ub.user_id = ? ORDER BY b.nama, b.id', [$user['id']])->fetchAll();
         $pregnancies = query($db, 'SELECT ih.id, ih.nama, ih.hpht, ih.hpl, ih.usia_kehamilan, uih.status_verifikasi
             FROM user_ibu_hamil uih JOIN ibu_hamil ih ON ih.id = uih.ibu_hamil_id

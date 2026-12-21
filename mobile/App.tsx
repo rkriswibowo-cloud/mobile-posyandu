@@ -331,7 +331,7 @@ function AppContent() {
             onPassword={setPassword} onSubmit={() => void run(login)} feedback={feedback} />
         ) : !child && page === 'home' ? (
           <Dashboard token={session.token} busy={busy} run={run} user={session.user} roleLabel={roles[session.user.role]}
-            shortcuts={shortcuts} onSchedule={() => navigate('jadwal')} />
+            shortcuts={shortcuts} onSchedule={() => navigate('jadwal')} childrenList={children} />
         ) : !child && page === 'master' ? (
           <>
             <SectionHeader compact icon="map-outline" title="Master Wilayah & Data" subtitle="Kelola wilayah, Puskesmas, desa binaan, Posyandu, dan penugasan petugas." />

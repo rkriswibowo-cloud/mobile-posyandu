@@ -18,10 +18,11 @@ const tones = {
   orange: { bg: '#ffead7', fg: '#a4461c' },
 };
 
-export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSchedule }: ScreenActions & {
+export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSchedule, childrenList }: ScreenActions & {
   user: User; roleLabel: string;
   shortcuts: Shortcut[];
   onSchedule: () => void;
+  childrenList?: Child[];
 }) {
   const { width, fontScale } = useWindowDimensions();
   const compact = width < 340 || fontScale > 1.25;
@@ -55,17 +56,42 @@ export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSche
           <Text style={overview.role}>Halo, {user.role_label ?? roleLabel}</Text>
           <Text accessibilityRole="header" style={overview.name}>{user.nama}</Text>
           {user.role === 'kader' && (
-            <Text style={overview.role}>
-              {user.penugasan && user.penugasan.length > 0
-                ? user.penugasan
-                    .map((p) =>
-                      p.jenis_cakupan === 'posyandu'
-                        ? `Posyandu ${p.nama_posyandu ?? '-'} · Desa ${p.nama_desa ?? '-'}`
-                        : `Desa ${p.nama_desa ?? '-'}`,
-                    )
-                    .join(' • ')
-                : 'Belum ada penugasan wilayah aktif'}
-            </Text>
+            <View style={overview.territoryBadge}>
+              <Icon name="location-outline" size={14} color="#e1f3ea" />
+              <Text style={overview.territoryText} numberOfLines={2}>
+                {user.penugasan && user.penugasan.length > 0
+                  ? user.penugasan
+                      .map((p) =>
+                        p.jenis_cakupan === 'posyandu'
+                          ? `Posyandu ${p.nama_posyandu ?? '-'} · Desa ${p.nama_desa ?? '-'}`
+                          : `Desa ${p.nama_desa ?? '-'}${p.nama_puskesmas ? ` · PKM ${p.nama_puskesmas}` : ''}`,
+                      )
+                      .join(' • ')
+                  : 'Wilayah & Posyandu belum ditetapkan'}
+              </Text>
+            </View>
+          )}
+          {user.role === 'user' && (
+            <View style={overview.territoryBadge}>
+              <Icon name="location-outline" size={14} color="#e1f3ea" />
+              <Text style={overview.territoryText} numberOfLines={2}>
+                {(() => {
+                  const labels = Array.from(
+                    new Set(
+                      (childrenList ?? [])
+                        .map((c) => {
+                          if (c.nama_posyandu && c.nama_desa) return `Posyandu ${c.nama_posyandu} · Desa ${c.nama_desa}`;
+                          if (c.nama_posyandu) return `Posyandu ${c.nama_posyandu}`;
+                          if (c.nama_desa) return `Desa ${c.nama_desa}`;
+                          return null;
+                        })
+                        .filter((v): v is string => !!v),
+                    ),
+                  );
+                  return labels.length ? labels.join(' • ') : 'Wilayah & Posyandu belum ditetapkan';
+                })()}
+              </Text>
+            </View>
           )}
         </View>
       </View>
@@ -132,6 +158,18 @@ const overview = StyleSheet.create({
   heroArt: { width: '100%', height: '100%' },
   heroArtFrame: { position: 'absolute', right: 0, top: 0, width: '61%', aspectRatio: 1.5 },
   role: { color: '#e6fff5', fontSize: 13, fontWeight: '700' },
+  territoryBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    alignSelf: 'flex-start',
+    marginTop: 4,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+    backgroundColor: 'rgba(255,255,255,0.16)',
+  },
+  territoryText: { color: '#f2fbf7', fontSize: 12, fontWeight: '600', flexShrink: 1 },
   name: { fontSize: 21, fontWeight: '800', color: palette.white, letterSpacing: -0.45 },
   heroReload: { backgroundColor: '#e1f3ea' },
   heroReloadLabel: { color: '#0b5c50' },
