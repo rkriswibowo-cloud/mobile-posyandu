@@ -6,6 +6,7 @@ import { launchImageLibraryAsync, type ImagePickerAsset } from 'expo-image-picke
 import { logoUrl, profilePhotoUrl, request, type Branding, type Child, type User } from './api';
 import { BrandImage, Button, Card, EmptyState, Field, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, type IconName, type ScreenActions } from './ui';
 import { getFallbackUrl, isFallbackCloudEnabled, prepareFallback, saveFallbackUrl } from './fallbackStorage';
+import { TerritorySelector } from './TerritorySelector';
 
 export type Shortcut = { label: string; icon: IconName; tone: keyof typeof tones; onPress: () => void };
 const tones = {
@@ -51,8 +52,21 @@ export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSche
       </View>
       <View style={[overview.heroHeader, compact && overview.heroCompact]}>
         <View style={[overview.heroGreeting, compact && overview.heroGreetingCompact]}>
-          <Text style={overview.role}>Halo, {roleLabel}</Text>
+          <Text style={overview.role}>Halo, {user.role_label ?? roleLabel}</Text>
           <Text accessibilityRole="header" style={overview.name}>{user.nama}</Text>
+          {user.role === 'kader' && (
+            <Text style={overview.role}>
+              {user.penugasan && user.penugasan.length > 0
+                ? user.penugasan
+                    .map((p) =>
+                      p.jenis_cakupan === 'posyandu'
+                        ? `Posyandu ${p.nama_posyandu ?? '-'} · Desa ${p.nama_desa ?? '-'}`
+                        : `Desa ${p.nama_desa ?? '-'}`,
+                    )
+                    .join(' • ')
+                : 'Belum ada penugasan wilayah aktif'}
+            </Text>
+          )}
         </View>
       </View>
       {metrics.length > 0 && <View style={[overview.metrics, compact && overview.compactMetrics]}>
@@ -203,7 +217,12 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
   pendingExams?: number;
   onSyncExams?: () => Promise<void>;
 }) {
-  const [data, setData] = useState<{ profil: User & { username: string; photo_version: string | null }; balita: { id: number; nama: string; hubungan: string }[] } | null>(null);
+  const [data, setData] = useState<{
+    profil: User & { username: string; photo_version: string | null };
+    balita: { id: number; nama: string; hubungan: string }[];
+    ibu_hamil?: { id: number; nama: string; usia_kehamilan?: number; status_verifikasi: string }[];
+    penugasan?: { id: number; jenis_cakupan: string; nama_desa?: string | null; nama_posyandu?: string | null }[];
+  } | null>(null);
   const [photoEditor, setPhotoEditor] = useState(false);
   const [photoDraft, setPhotoDraft] = useState<ImagePickerAsset | null>(null);
   const [removePhoto, setRemovePhoto] = useState(false);
@@ -279,7 +298,33 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
           <Text style={[styles.muted, overview.heroTitle]}>{item.nama}</Text><Tag text={item.hubungan} tone="neutral" />
         </View>)}
       </View>}
+      {!!data.ibu_hamil?.length && <View style={overview.profileLinks}>
+        <Text style={styles.subheading}>Profil kehamilan terhubung</Text>
+        {data.ibu_hamil.map((item) => <View key={item.id} style={overview.profileChild}>
+          <Text style={[styles.muted, overview.heroTitle]}>{item.nama} ({item.usia_kehamilan ?? 0} mg)</Text>
+          <Tag text={item.status_verifikasi} tone={item.status_verifikasi === 'terverifikasi' ? 'green' : 'gold'} />
+        </View>)}
+      </View>}
+      {data.profil.role === 'kader' && <View style={overview.profileLinks}>
+        <Text style={styles.subheading}>Wilayah penugasan aktif</Text>
+        {!data.penugasan?.length ? (
+          <Text style={styles.muted}>Belum ada penugasan aktif. Hubungi Superadmin.</Text>
+        ) : data.penugasan.map((p) => <View key={p.id} style={overview.profileChild}>
+          <Text style={[styles.muted, overview.heroTitle]}>
+            {p.jenis_cakupan === 'posyandu'
+              ? `Posyandu ${p.nama_posyandu ?? '-'} · Desa ${p.nama_desa ?? '-'}`
+              : `Desa ${p.nama_desa ?? '-'}`}
+          </Text>
+          <Tag text={p.jenis_cakupan} tone="green" />
+        </View>)}
+      </View>}
     </Card> : <Button label="Muat profil" icon="refresh-outline" secondary disabled={busy} onPress={() => void run(load)} />}
+    {data?.profil.role === 'user' && (
+      <Card>
+        <PanelTitle icon="location-outline" title="Cek Wilayah Pelayanan" />
+        <TerritorySelector token={token} />
+      </Card>
+    )}
     <Text accessibilityRole="header" style={styles.subheading}>Pengaturan</Text>
     <View style={account.settings}>
       {manageBranding && <BrandingSetting token={token} busy={busy} run={run} branding={branding} onSave={onBrandingChange} />}

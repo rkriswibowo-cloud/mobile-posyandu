@@ -28,12 +28,38 @@ function guardianLinks(mixed $input): array {
 
 function handleAccounts(PDO $db, string $route, string $method, array $user): void {
     if ($route === 'profil' && $method === 'GET') {
-        $profile = query($db, 'SELECT u.id, u.nama, u.username, u.role, p.revision AS photo_version
-            FROM users u LEFT JOIN mobile_profile_photos p ON p.user_id = u.id WHERE u.id = ?', [$user['id']])->fetch();
+        $profile = query($db, 'SELECT u.id, u.nama, u.username, u.role, p.revision AS photo_version,
+            pp.jenis_petugas, pp.nomor_str, pp.nomor_sip, pp.izin_tindakan_klinis
+            FROM users u
+            LEFT JOIN mobile_profile_photos p ON p.user_id = u.id
+            LEFT JOIN profil_petugas pp ON pp.user_id = u.id
+            WHERE u.id = ?', [$user['id']])->fetch();
         if (!$profile) fail(401, 'Silakan masuk kembali.');
-        $links = query($db, 'SELECT b.id, b.nama, ub.hubungan FROM user_balita ub JOIN balita b ON b.id = ub.balita_id
+        $profile = hydrateUserContext($db, $profile);
+        $links = query($db, 'SELECT b.id, b.nama, b.kode_desa, b.posyandu_id, ub.hubungan
+            FROM user_balita ub JOIN balita b ON b.id = ub.balita_id
             WHERE ub.user_id = ? ORDER BY b.nama, b.id', [$user['id']])->fetchAll();
-        respond(200, ['profil' => $profile, 'balita' => $links]);
+        $pregnancies = query($db, 'SELECT ih.id, ih.nama, ih.hpht, ih.hpl, ih.usia_kehamilan, uih.status_verifikasi
+            FROM user_ibu_hamil uih JOIN ibu_hamil ih ON ih.id = uih.ibu_hamil_id
+            WHERE uih.user_id = ? ORDER BY ih.id DESC', [$user['id']])->fetchAll();
+        respond(200, [
+            'profil' => $profile,
+            'balita' => $links,
+            'ibu_hamil' => $pregnancies,
+            'penugasan' => $profile['penugasan'] ?? [],
+        ]);
+    }
+    if ($route === 'ibu-hamil-saya' && $method === 'GET') {
+        if ($user['role'] !== 'user' && !isSuperadmin($user)) {
+            fail(403, 'Hanya akun masyarakat atau Superadmin yang dapat melihat profil kehamilan pribadi.');
+        }
+        $rows = isSuperadmin($user)
+            ? query($db, 'SELECT id, nama, hpht, hpl, usia_kehamilan, tekanan_darah, berat_badan, catatan, kode_desa, posyandu_id FROM ibu_hamil ORDER BY id DESC')->fetchAll()
+            : query($db, 'SELECT ih.id, ih.nama, ih.hpht, ih.hpl, ih.usia_kehamilan, ih.tekanan_darah, ih.berat_badan, ih.catatan, ih.kode_desa, ih.posyandu_id, uih.status_verifikasi
+                FROM user_ibu_hamil uih JOIN ibu_hamil ih ON ih.id = uih.ibu_hamil_id
+                WHERE uih.user_id = ? AND uih.status_verifikasi = "terverifikasi"
+                ORDER BY ih.id DESC', [$user['id']])->fetchAll();
+        respond(200, ['data' => $rows]);
     }
     if ($route === 'profil/foto') {
         handleProfilePhoto($db, $method, (int)$user['id']);
@@ -71,6 +97,7 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
         $account = query($db, "$columns WHERE u.id = ?", [$id])->fetch();
         if (!$account) fail(404, 'Pengguna tidak ditemukan.');
         $account['relasi_balita'] = query($db, 'SELECT balita_id, hubungan FROM user_balita WHERE user_id = ? ORDER BY balita_id', [$id])->fetchAll();
+        $account['relasi_ibu_hamil'] = query($db, 'SELECT ibu_hamil_id, status_verifikasi FROM user_ibu_hamil WHERE user_id = ? ORDER BY ibu_hamil_id', [$id])->fetchAll();
         respond(200, ['data' => $account]);
     }
 
@@ -83,8 +110,10 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
     $petugasProfile = null;
     if (!$deleting) {
         $data = body();
-        $role = $data['role'] ?? null;
-        if (!in_array($role, ['admin', 'kader', 'bidan', 'user'], true)) fail(422, 'Peran tidak valid.');
+        $rawRole = $data['role'] ?? null;
+        if (!in_array($rawRole, ['admin', 'kader', 'bidan', 'user'], true)) fail(422, 'Peran tidak valid.');
+        // Konsolidasi Fase 3: role 'bidan' disimpan sebagai 'kader' dengan atribut profesi 'bidan'
+        $role = $rawRole === 'bidan' ? 'kader' : $rawRole;
         $values = [
             'nama' => textField($data, 'nama', 'Nama', 100, true),
             'username' => textField($data, 'username', 'Nama pengguna', 50, true),
@@ -92,8 +121,8 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
         ];
         if ($id === null || array_key_exists('password', $data)) $values['password'] = newPassword($data['password'] ?? null);
         if ($role === 'user') $links = guardianLinks($data['relasi_balita'] ?? null);
-        if (in_array($role, ['kader', 'bidan'], true)) {
-            $defaultJenis = $role === 'bidan' ? 'bidan' : 'kader';
+        if ($role === 'kader') {
+            $defaultJenis = $rawRole === 'bidan' ? 'bidan' : 'kader';
             $jenis = isset($data['jenis_petugas']) && $data['jenis_petugas'] !== '' ? (string)$data['jenis_petugas'] : $defaultJenis;
             if (!in_array($jenis, ['kader', 'bidan', 'nakes_desa'], true)) {
                 fail(422, 'Jenis petugas harus kader, bidan, atau nakes_desa.');
@@ -132,6 +161,24 @@ function handleAccounts(PDO $db, string $route, string $method, array $user): vo
         query($db, 'DELETE FROM user_balita WHERE user_id = ?', [$accountId]);
         foreach ($links as $childId => $relationship) {
             query($db, 'INSERT INTO user_balita (user_id, balita_id, hubungan) VALUES (?, ?, ?)', [$accountId, $childId, $relationship]);
+        }
+        if ($role === 'user' && isset($data['relasi_ibu_hamil']) && is_array($data['relasi_ibu_hamil'])) {
+            query($db, 'DELETE FROM user_ibu_hamil WHERE user_id = ?', [$accountId]);
+            foreach ($data['relasi_ibu_hamil'] as $ihLink) {
+                if (!is_array($ihLink) || empty($ihLink['ibu_hamil_id'])) continue;
+                $ihId = integerField($ihLink['ibu_hamil_id'], 'ID ibu hamil', 1, 2147483647);
+                $ihStatus = in_array($ihLink['status_verifikasi'] ?? 'terverifikasi', ['menunggu', 'terverifikasi', 'ditolak'], true)
+                    ? ($ihLink['status_verifikasi'] ?? 'terverifikasi')
+                    : 'terverifikasi';
+                if (query($db, 'SELECT 1 FROM ibu_hamil WHERE id = ?', [$ihId])->fetchColumn()) {
+                    query(
+                        $db,
+                        'INSERT INTO user_ibu_hamil (user_id, ibu_hamil_id, status_verifikasi, verified_by, verified_at)
+                         VALUES (?, ?, ?, ?, UTC_TIMESTAMP())',
+                        [$accountId, $ihId, $ihStatus, (int)$user['id']]
+                    );
+                }
+            }
         }
         if ($petugasProfile !== null) {
             query(

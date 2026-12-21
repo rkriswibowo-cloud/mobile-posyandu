@@ -455,7 +455,7 @@ export function MasterData({ token, busy, run }: ScreenActions) {
       {tab === 'wilayah' && (
         <>
           <Card>
-            <PanelTitle icon="map-outline" title="Telusuri Wilayah" description="Kepmendagri 300.2.2-2138/2025 (Provinsi → Kab/Kota → Kecamatan → Desa/Kelurahan)" />
+            <PanelTitle icon="map-outline" title="Telusuri Wilayah" />
             <SearchPicker
               label="Provinsi"
               placeholder="Pilih Provinsi"
@@ -489,7 +489,7 @@ export function MasterData({ token, busy, run }: ScreenActions) {
           </Card>
 
           <Card>
-            <PanelTitle icon="add-circle-outline" title="Tambah Wilayah Baru" description="Gunakan kode resmi Kemendagri (misal 35.80 untuk Kab/Kota)." />
+            <PanelTitle icon="add-circle-outline" title="Tambah Wilayah Baru" />
             <Choices
               label="Tingkat Wilayah"
               value={wilayahLevel}
@@ -540,7 +540,7 @@ export function MasterData({ token, busy, run }: ScreenActions) {
             </FormActions>
           </Card>
           <Card>
-            <PanelTitle icon="medkit-outline" title="Daftar Puskesmas" description="976 data resmi KMK HK.01.07/MENKES/1206/2026" />
+            <PanelTitle icon="medkit-outline" title="Daftar Puskesmas" />
             <Field label="Cari nama / kode Puskesmas" icon="search-outline" value={puskesmasQuery} onChangeText={setPuskesmasQuery} />
             <FormActions>
               <Button label="Cari Puskesmas" icon="search-outline" disabled={busy} onPress={() => void searchPuskesmas()} />

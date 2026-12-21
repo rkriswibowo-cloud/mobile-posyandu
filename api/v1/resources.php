@@ -95,7 +95,7 @@ function resourceValues(string $table, array $data): array {
 }
 
 function handleResources(PDO $db, string $route, string $method, array $user): void {
-    $staff = ['admin', 'kader', 'bidan'];
+    $staff = ['admin', 'kader'];
     $operators = ['admin', 'kader'];
     if ($method === 'GET' && $route === 'laporan/bulanan') {
         requireAccess($user, $operators);
@@ -105,28 +105,70 @@ function handleResources(PDO $db, string $route, string $method, array $user): v
         }
         $start = new DateTimeImmutable($period . '-01');
         $range = [$start->format('Y-m-d'), $start->modify('+1 month')->format('Y-m-d')];
-        $summary = query($db, "SELECT p.pemeriksaan, p.balita_diperiksa, p.pemeriksaan_mobile,
-                i.imunisasi_diberikan, j.jadwal
-            FROM (SELECT COUNT(*) AS pemeriksaan, COUNT(DISTINCT balita_id) AS balita_diperiksa,
-                      COUNT(mobile_request_key) AS pemeriksaan_mobile
-                  FROM pemeriksaan_balita WHERE tanggal_periksa >= ? AND tanggal_periksa < ?) p
-            CROSS JOIN (SELECT COUNT(*) AS imunisasi_diberikan FROM riwayat_imunisasi
-                  WHERE tanggal_imunisasi >= ? AND tanggal_imunisasi < ? AND status = 'sudah') i
-            CROSS JOIN (SELECT COUNT(*) AS jadwal FROM jadwal_posyandu WHERE tanggal >= ? AND tanggal < ?) j",
-            [...$range, ...$range, ...$range])->fetch();
+        if (isSuperadmin($user)) {
+            $summary = query($db, "SELECT p.pemeriksaan, p.balita_diperiksa, p.pemeriksaan_mobile,
+                    i.imunisasi_diberikan, j.jadwal
+                FROM (SELECT COUNT(*) AS pemeriksaan, COUNT(DISTINCT balita_id) AS balita_diperiksa,
+                          COUNT(mobile_request_key) AS pemeriksaan_mobile
+                      FROM pemeriksaan_balita WHERE tanggal_periksa >= ? AND tanggal_periksa < ?) p
+                CROSS JOIN (SELECT COUNT(*) AS imunisasi_diberikan FROM riwayat_imunisasi
+                      WHERE tanggal_imunisasi >= ? AND tanggal_imunisasi < ? AND status = 'sudah') i
+                CROSS JOIN (SELECT COUNT(*) AS jadwal FROM jadwal_posyandu WHERE tanggal >= ? AND tanggal < ?) j",
+                [...$range, ...$range, ...$range])->fetch();
+        } else {
+            $bParams = [];
+            $bScope = buildTerritoryScopeSql($user, 'b', $bParams);
+            $iParams = [];
+            $iScope = buildTerritoryScopeSql($user, 'bi', $iParams);
+            $jParams = [];
+            $jScope = buildTerritoryScopeSql($user, 'jp', $jParams);
+            $summary = query($db, "SELECT p.pemeriksaan, p.balita_diperiksa, p.pemeriksaan_mobile,
+                    i.imunisasi_diberikan, j.jadwal
+                FROM (SELECT COUNT(*) AS pemeriksaan, COUNT(DISTINCT pm.balita_id) AS balita_diperiksa,
+                          COUNT(pm.mobile_request_key) AS pemeriksaan_mobile
+                      FROM pemeriksaan_balita pm JOIN balita b ON b.id = pm.balita_id
+                      WHERE pm.tanggal_periksa >= ? AND pm.tanggal_periksa < ? AND $bScope) p
+                CROSS JOIN (SELECT COUNT(*) AS imunisasi_diberikan FROM riwayat_imunisasi ri
+                      JOIN balita bi ON bi.id = ri.balita_id
+                      WHERE ri.tanggal_imunisasi >= ? AND ri.tanggal_imunisasi < ? AND ri.status = 'sudah' AND $iScope) i
+                CROSS JOIN (SELECT COUNT(*) AS jadwal FROM jadwal_posyandu jp
+                      WHERE jp.tanggal >= ? AND jp.tanggal < ? AND $jScope) j",
+                [...$range, ...$bParams, ...$range, ...$iParams, ...$range, ...$jParams])->fetch();
+        }
         respond(200, ['periode' => $period, 'dibuat_pada' => date(DATE_ATOM), 'ringkasan' => array_map('intval', $summary)]);
     }
     if ($method === 'GET' && $route === 'dashboard') {
-        $upcoming = query($db, 'SELECT id, tanggal, jam, kegiatan, lokasi, keterangan FROM jadwal_posyandu
-            WHERE tanggal >= ? ORDER BY tanggal, jam, id LIMIT 5', [date('Y-m-d')])->fetchAll();
         if ($user['role'] === 'user') {
+            $upcoming = query($db, 'SELECT id, tanggal, jam, kegiatan, lokasi, keterangan FROM jadwal_posyandu
+                WHERE tanggal >= ? ORDER BY tanggal, jam, id LIMIT 5', [date('Y-m-d')])->fetchAll();
             $data = query($db, 'SELECT COUNT(*) FROM user_balita WHERE user_id = ?', [$user['id']])->fetchColumn();
             respond(200, ['jumlah_balita' => (int)$data, 'jadwal_berikutnya' => $upcoming]);
         }
         requireAccess($user, $staff);
-        $data = query($db, 'SELECT (SELECT COUNT(*) FROM balita) AS jumlah_balita,
-            (SELECT COUNT(*) FROM ibu_hamil) AS jumlah_ibu_hamil,
-            (SELECT COUNT(*) FROM pemeriksaan_balita) AS jumlah_pemeriksaan')->fetch();
+        if (isSuperadmin($user)) {
+            $upcoming = query($db, 'SELECT id, tanggal, jam, kegiatan, lokasi, keterangan FROM jadwal_posyandu
+                WHERE tanggal >= ? ORDER BY tanggal, jam, id LIMIT 5', [date('Y-m-d')])->fetchAll();
+            $data = query($db, 'SELECT (SELECT COUNT(*) FROM balita) AS jumlah_balita,
+                (SELECT COUNT(*) FROM ibu_hamil) AS jumlah_ibu_hamil,
+                (SELECT COUNT(*) FROM pemeriksaan_balita) AS jumlah_pemeriksaan')->fetch();
+        } else {
+            $jpParams = [];
+            $jpScope = buildTerritoryScopeSql($user, 'jp', $jpParams);
+            $upcoming = query($db, "SELECT jp.id, jp.tanggal, jp.jam, jp.kegiatan, jp.lokasi, jp.keterangan
+                FROM jadwal_posyandu jp WHERE jp.tanggal >= ? AND $jpScope
+                ORDER BY jp.tanggal, jp.jam, jp.id LIMIT 5", [date('Y-m-d'), ...$jpParams])->fetchAll();
+            $bParams = [];
+            $bScope = buildTerritoryScopeSql($user, 'b', $bParams);
+            $ihParams = [];
+            $ihScope = buildTerritoryScopeSql($user, 'ih', $ihParams);
+            $pmParams = [];
+            $pmScope = buildTerritoryScopeSql($user, 'bp', $pmParams);
+            $data = query($db, "SELECT
+                (SELECT COUNT(*) FROM balita b WHERE $bScope) AS jumlah_balita,
+                (SELECT COUNT(*) FROM ibu_hamil ih WHERE $ihScope) AS jumlah_ibu_hamil,
+                (SELECT COUNT(*) FROM pemeriksaan_balita pm JOIN balita bp ON bp.id = pm.balita_id WHERE $pmScope) AS jumlah_pemeriksaan",
+                [...$bParams, ...$ihParams, ...$pmParams])->fetch();
+        }
         respond(200, $data + ['jadwal_berikutnya' => $upcoming]);
     }
 
@@ -158,12 +200,16 @@ function handleResources(PDO $db, string $route, string $method, array $user): v
         'jenis-imunisasi' => ['jenis_imunisasi', ['admin'], ['admin'], 'usia_bulan, id'],
     };
     requireAccess($user, $method === 'GET' ? $readRoles : $writeRoles);
+    $territorialResource = in_array($resource, ['balita', 'ibu-hamil', 'jadwal'], true);
     if ($method === 'GET') {
         $filters = [];
         $params = [];
         if ($resource === 'jadwal' && $user['role'] === 'user') {
             $filters[] = 'tanggal >= ?';
             $params[] = date('Y-m-d');
+        }
+        if ($territorialResource && isKader($user)) {
+            $filters[] = buildTerritoryScopeSql($user, $table, $params);
         }
         if ($id !== null) {
             $filters[] = 'id = ?';
@@ -177,12 +223,40 @@ function handleResources(PDO $db, string $route, string $method, array $user): v
         respond(200, ['data' => $row]);
     }
     if ($method === 'DELETE' && $id !== null) {
+        if ($territorialResource && isKader($user)) {
+            $existing = query($db, "SELECT kode_desa, posyandu_id FROM $table WHERE id = ?", [$id])->fetch();
+            if (!$existing) fail(404, 'Data tidak ditemukan.');
+            assertTerritoryAccess($user, $existing['kode_desa'], $existing['posyandu_id'] !== null ? (int)$existing['posyandu_id'] : null, $resource);
+        }
         if (!query($db, "DELETE FROM $table WHERE id = ?", [$id])->rowCount()) fail(404, 'Data tidak ditemukan.');
         respond(200, ['ok' => true]);
     }
     if (($method === 'POST' && $id === null) || ($method === 'PUT' && $id !== null)) {
-        $values = resourceValues($table, body());
-        if ($id !== null && !query($db, "SELECT 1 FROM $table WHERE id = ?", [$id])->fetchColumn()) fail(404, 'Data tidak ditemukan.');
+        $payload = body();
+        $values = resourceValues($table, $payload);
+        if ($territorialResource) {
+            $kodeDesa = isset($payload['kode_desa']) && trim((string)$payload['kode_desa']) !== '' ? substr(trim((string)$payload['kode_desa']), 0, 16) : null;
+            $puskesmasId = isset($payload['puskesmas_id']) && $payload['puskesmas_id'] !== '' && $payload['puskesmas_id'] !== null ? integerField($payload['puskesmas_id'], 'ID Puskesmas', 1, 2147483647) : null;
+            $posyanduId = isset($payload['posyandu_id']) && $payload['posyandu_id'] !== '' && $payload['posyandu_id'] !== null ? integerField($payload['posyandu_id'], 'ID Posyandu', 1, 2147483647) : null;
+            if ($id !== null) {
+                $existing = query($db, "SELECT kode_desa, puskesmas_id, posyandu_id FROM $table WHERE id = ?", [$id])->fetch();
+                if (!$existing) fail(404, 'Data tidak ditemukan.');
+                if (isKader($user)) {
+                    assertTerritoryAccess($user, $existing['kode_desa'], $existing['posyandu_id'] !== null ? (int)$existing['posyandu_id'] : null, $resource);
+                }
+                if ($kodeDesa === null && !array_key_exists('kode_desa', $payload)) $kodeDesa = $existing['kode_desa'];
+                if ($puskesmasId === null && !array_key_exists('puskesmas_id', $payload)) $puskesmasId = $existing['puskesmas_id'] !== null ? (int)$existing['puskesmas_id'] : null;
+                if ($posyanduId === null && !array_key_exists('posyandu_id', $payload)) $posyanduId = $existing['posyandu_id'] !== null ? (int)$existing['posyandu_id'] : null;
+            }
+            if (isKader($user)) {
+                assertTerritoryAccess($user, $kodeDesa, $posyanduId, $resource);
+            }
+            $values['kode_desa'] = $kodeDesa;
+            $values['puskesmas_id'] = $puskesmasId;
+            $values['posyandu_id'] = $posyanduId;
+        } elseif ($id !== null && !query($db, "SELECT 1 FROM $table WHERE id = ?", [$id])->fetchColumn()) {
+            fail(404, 'Data tidak ditemukan.');
+        }
         respond($id === null ? 201 : 200, ['id' => saveRow($db, $table, $values, $id)]);
     }
     fail(405, 'Metode tidak didukung.');
@@ -190,10 +264,13 @@ function handleResources(PDO $db, string $route, string $method, array $user): v
 
 function accessibleChild(PDO $db, int $id, array $user): array {
     $child = $user['role'] === 'user'
-        ? query($db, 'SELECT b.id, b.nama, b.jenis_kelamin, b.tanggal_lahir FROM balita b
+        ? query($db, 'SELECT b.id, b.nama, b.jenis_kelamin, b.tanggal_lahir, b.kode_desa, b.puskesmas_id, b.posyandu_id FROM balita b
             JOIN user_balita ub ON ub.balita_id = b.id WHERE b.id = ? AND ub.user_id = ?', [$id, $user['id']])->fetch()
-        : query($db, 'SELECT id, nama, jenis_kelamin, tanggal_lahir FROM balita WHERE id = ?', [$id])->fetch();
+        : query($db, 'SELECT id, nama, jenis_kelamin, tanggal_lahir, kode_desa, puskesmas_id, posyandu_id FROM balita WHERE id = ?', [$id])->fetch();
     if (!$child) fail(404, 'Balita tidak ditemukan.');
+    if (isKader($user)) {
+        assertTerritoryAccess($user, $child['kode_desa'], $child['posyandu_id'] !== null ? (int)$child['posyandu_id'] : null, 'data balita');
+    }
     return $child;
 }
 
@@ -210,6 +287,7 @@ function handleImmunizations(PDO $db, int $childId, ?int $id, string $method, ar
         respond(200, $result);
     }
     requireAccess($user, ['admin', 'kader']);
+    $child = accessibleChild($db, $childId, $user);
     if ($method === 'DELETE' && $id !== null) {
         if (!query($db, 'DELETE FROM riwayat_imunisasi WHERE id = ? AND balita_id = ?', [$id, $childId])->rowCount()) {
             fail(404, 'Riwayat imunisasi tidak ditemukan.');
@@ -219,7 +297,6 @@ function handleImmunizations(PDO $db, int $childId, ?int $id, string $method, ar
     if (!(($method === 'POST' && $id === null) || ($method === 'PUT' && $id !== null))) {
         fail(405, 'Metode tidak didukung.');
     }
-    $child = accessibleChild($db, $childId, $user);
     $data = body();
     $status = $data['status'] ?? null;
     if (!in_array($status, ['sudah', 'belum', 'terlambat'], true)) fail(422, 'Status imunisasi tidak valid.');
@@ -231,6 +308,9 @@ function handleImmunizations(PDO $db, int $childId, ?int $id, string $method, ar
     if ($id === null) {
         $created = saveRow($db, 'riwayat_imunisasi', [
             'balita_id' => $childId, 'jenis_imunisasi_id' => $typeId,
+            'posyandu_id' => $child['posyandu_id'] ?? null,
+            'puskesmas_id' => $child['puskesmas_id'] ?? null,
+            'petugas_user_id' => (int)$user['id'],
             'tanggal_imunisasi' => $date, 'status' => $status, 'catatan' => $notes,
         ], null);
         respond(201, ['id' => $created]);

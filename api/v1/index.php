@@ -5,6 +5,7 @@ require_once __DIR__ . '/growth.php';
 require_once __DIR__ . '/resources.php';
 require_once __DIR__ . '/accounts.php';
 require_once __DIR__ . '/branding.php';
+require_once __DIR__ . '/authz.php';
 require_once __DIR__ . '/master.php';
 
 date_default_timezone_set('Asia/Jakarta');
@@ -93,6 +94,7 @@ try {
         ]);
         if (!$created->rowCount()) fail(401, 'Silakan masuk kembali.');
         unset($user['password']);
+        $user = hydrateUserContext($db, $user);
         respond(200, ['token' => $token, 'user' => $user]);
     }
 
@@ -109,10 +111,11 @@ try {
     }
     $sessionSeconds = (int)$user['session_seconds'];
     unset($user['session_seconds']);
+    $user = hydrateUserContext($db, $user);
     if ($route === 'branding') {
         writeBranding($db, $method, $user);
     }
-    $staff = in_array($user['role'], ['admin', 'kader', 'bidan'], true);
+    $staff = isStaffRole($user);
 
     if ($method === 'POST' && $route === 'fallback/credential') {
         if (!$staff) fail(403, 'Hanya petugas yang dapat menyimpan pemeriksaan sementara.');
@@ -144,14 +147,21 @@ try {
     handleAccounts($db, $route, $method, $user);
     handleResources($db, $route, $method, $user);
     if ($method === 'GET' && $route === 'balita') {
-        $columns = 'SELECT b.id, b.nama, b.tanggal_lahir FROM balita b';
-        $children = $staff
-            ? query($db, "$columns ORDER BY b.nama")->fetchAll()
-            : query($db, "$columns JOIN user_balita ub ON ub.balita_id = b.id WHERE ub.user_id = ? ORDER BY b.nama", [$user['id']])->fetchAll();
+        $columns = 'SELECT b.id, b.nama, b.tanggal_lahir, b.kode_desa, b.puskesmas_id, b.posyandu_id FROM balita b';
+        if (isSuperadmin($user)) {
+            $children = query($db, "$columns ORDER BY b.nama")->fetchAll();
+        } elseif (isKader($user)) {
+            $scopeParams = [];
+            $scopeSql = buildTerritoryScopeSql($user, 'b', $scopeParams);
+            $children = query($db, "$columns WHERE $scopeSql ORDER BY b.nama", $scopeParams)->fetchAll();
+        } else {
+            $children = query($db, "$columns JOIN user_balita ub ON ub.balita_id = b.id WHERE ub.user_id = ? ORDER BY b.nama", [$user['id']])->fetchAll();
+        }
         respond(200, ['balita' => $children]);
     }
     if (preg_match('~^balita/([1-9][0-9]{0,9})/pemeriksaan(?:/([1-9][0-9]{0,9}))?$~', $route, $matches)) {
         $id = (int)$matches[1];
+        $child = accessibleChild($db, $id, $user);
         if (isset($matches[2])) {
             if ($method !== 'DELETE') fail(405, 'Metode tidak didukung.');
             requireAccess($user, ['admin', 'kader']);
@@ -160,7 +170,6 @@ try {
             }
             respond(200, ['ok' => true]);
         }
-        $child = accessibleChild($db, $id, $user);
         if ($method === 'GET') {
             $history = query($db, 'SELECT id, tanggal_periksa, berat_badan, tinggi_badan, lingkar_kepala, status_gizi, catatan
                 FROM pemeriksaan_balita WHERE balita_id = ? ORDER BY tanggal_periksa DESC, id DESC', [$id])->fetchAll();
@@ -192,9 +201,9 @@ try {
                 $user['id'], $id, $requestId, $date, $weight, $height, $head, trim($notes),
             ], JSON_THROW_ON_ERROR));
             query($db, 'INSERT INTO pemeriksaan_balita
-                (balita_id, tanggal_periksa, berat_badan, tinggi_badan, lingkar_kepala, status_gizi, catatan, mobile_request_key)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON DUPLICATE KEY UPDATE id = LAST_INSERT_ID(id)',
-                [$id, $date, $weight, $height, $head, $status, trim($notes), $requestKey]);
+                (balita_id, posyandu_id, puskesmas_id, petugas_user_id, tanggal_periksa, berat_badan, tinggi_badan, lingkar_kepala, status_gizi, catatan, mobile_request_key)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON DUPLICATE KEY UPDATE id = LAST_INSERT_ID(id)',
+                [$id, $child['posyandu_id'] ?? null, $child['puskesmas_id'] ?? null, (int)$user['id'], $date, $weight, $height, $head, $status, trim($notes), $requestKey]);
             respond(201, ['id' => (int)$db->lastInsertId(), 'status_gizi' => $status]);
         }
     }

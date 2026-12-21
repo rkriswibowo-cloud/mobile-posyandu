@@ -10,8 +10,37 @@ export function profilePhotoUrl(version: string | null) {
   return version ? `${baseUrl}/profil/foto?v=${encodeURIComponent(version)}` : undefined;
 }
 
-export type User = { id: number; nama: string; role: 'admin' | 'kader' | 'bidan' | 'user'; photo_version?: string | null };
-export type Child = { id: number; nama: string; tanggal_lahir: string };
+export type Assignment = {
+  id: number;
+  jenis_cakupan: 'desa' | 'posyandu';
+  kode_desa: string | null;
+  nama_desa: string | null;
+  posyandu_id: number | null;
+  nama_posyandu: string | null;
+  puskesmas_id: number | null;
+  nama_puskesmas: string | null;
+  tanggal_mulai: string;
+  tanggal_selesai: string | null;
+};
+export type User = {
+  id: number;
+  nama: string;
+  role: 'admin' | 'kader' | 'bidan' | 'user';
+  photo_version?: string | null;
+  jenis_petugas?: 'kader' | 'bidan' | 'nakes_desa' | null;
+  izin_tindakan_klinis?: number;
+  canonical_role?: 'superadmin' | 'kader' | 'masyarakat';
+  role_label?: string;
+  penugasan?: Assignment[];
+};
+export type Child = {
+  id: number;
+  nama: string;
+  tanggal_lahir: string;
+  kode_desa?: string | null;
+  puskesmas_id?: number | null;
+  posyandu_id?: number | null;
+};
 export type Examination = {
   id: number;
   tanggal_periksa: string;
