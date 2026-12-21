@@ -2,8 +2,10 @@ import { useCallback, useEffect, useRef, useState, type ComponentRef } from 'rea
 import { ActivityIndicator, Alert, BackHandler, Image, KeyboardAvoidingView, LayoutAnimation, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import * as SecureStore from 'expo-secure-store';
+import * as SplashScreen from 'expo-splash-screen';
 import { randomUUID } from 'expo-crypto';
 import { StatusBar } from 'expo-status-bar';
+import { AnimatedSplashScreen } from './AnimatedSplashScreen';
 import { ApiError, ApiUnavailable, defaultBranding, logoUrl, profilePhotoUrl, request, type Branding, type Child, type Examination, type User } from './api';
 import { BrandImage, Button, Card, Choices, DatePickerField, EmptyState, Field, FieldGrid, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, today, type IconName } from './ui';
 import { Records, resourceIcons, resources, type Resource } from './Records';
@@ -15,6 +17,9 @@ import { MasterData } from './MasterData';
 import { initFallbackConfig, pendingExaminationCount, prepareFallback, savePendingExamination, syncPendingExaminations } from './fallbackStorage';
 
 const sessionKey = 'posyandu.session';
+
+// Tahan native splash screen sampai splash animasi React Native siap dirender.
+void SplashScreen.preventAutoHideAsync().catch(() => {});
 const roles = { admin: 'Admin', kader: 'Kader', bidan: 'Bidan', user: 'Orang tua / wali' };
 const navigation: { page: Page; label: string; icon: IconName }[] = [
   { page: 'home', label: 'Beranda', icon: 'home-outline' },
@@ -37,6 +42,7 @@ type ScheduleNotification = {
 function AppContent() {
   const [session, setSession] = useState<{ token: string; user: User } | null>(null);
   const [ready, setReady] = useState(false);
+  const [splashVisible, setSplashVisible] = useState(true);
   const [branding, setBranding] = useState(defaultBranding);
   const [busy, setBusy] = useState(false);
   const requestInProgress = useRef(false);
@@ -263,8 +269,6 @@ function AppContent() {
     if (child && synced && !firstError) await loadHistory(child, session.token);
   }
 
-  if (!ready) return <ActivityIndicator style={styles.loading} color={palette.green} />;
-
   const shortcuts: Shortcut[] = [
     { label: session?.user.role === 'user' ? 'Anak terhubung' : 'Data balita', icon: 'folder-open-outline', tone: 'teal', onPress: () => navigate('balita') },
   ];
@@ -291,6 +295,7 @@ function AppContent() {
       <Text accessibilityLiveRegion="polite" style={[styles.error, layout.message]}>{error}</Text></View>}
   </>;
   return (
+    <View style={layout.root} onLayout={() => { void SplashScreen.hideAsync().catch(() => {}); }}>
     <SafeAreaView style={[styles.page, !session && layout.loginPage]}>
       <StatusBar style="dark" />
       <KeyboardAvoidingView style={layout.screen} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
@@ -518,6 +523,8 @@ function AppContent() {
         </View>
       </Modal>
     </SafeAreaView>
+    {splashVisible && <AnimatedSplashScreen done={ready} onFadeOutEnd={() => setSplashVisible(false)} />}
+    </View>
   );
 }
 
@@ -526,6 +533,7 @@ export default function App() {
 }
 
 const layout = StyleSheet.create({
+  root: { flex: 1 },
   screen: { flex: 1 },
   narrow: { paddingHorizontal: 12 },
   header: { backgroundColor: palette.white, borderBottomWidth: 1, borderBottomColor: palette.border },

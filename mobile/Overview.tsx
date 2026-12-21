@@ -1,6 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Image, LayoutAnimation, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
 import { File } from 'expo-file-system';
 import { launchImageLibraryAsync, type ImagePickerAsset } from 'expo-image-picker';
 import { logoUrl, profilePhotoUrl, request, type Branding, type Child, type User } from './api';
@@ -42,14 +41,8 @@ export function Dashboard({ token, busy, run, user, roleLabel, shortcuts, onSche
   ] as const).filter(({ value }) => value !== undefined) : [];
   return <>
     <View style={overview.hero}>
-      <LinearGradient colors={['#006a60', '#078b79', '#006d63']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
-        style={StyleSheet.absoluteFill} pointerEvents="none" />
       <View pointerEvents="none" style={overview.heroArtFrame}>
-        <Image accessible={false} source={require('./assets/login-posyandu.png')} style={overview.heroArt} resizeMode="contain" />
-        <LinearGradient colors={['#077e70', 'rgba(7,126,112,0.42)', 'rgba(7,126,112,0)']}
-          locations={[0, 0.12, 0.29]} start={{ x: 0, y: 0.5 }} end={{ x: 1, y: 0.5 }} style={StyleSheet.absoluteFill} />
-        <LinearGradient colors={['rgba(0,109,99,0)', 'rgba(0,109,99,0)', '#006d63']}
-          locations={[0, 0.63, 1]} style={StyleSheet.absoluteFill} />
+        <Image accessible={false} source={require('./assets/dashboard-hero.png')} style={overview.heroArt} resizeMode="cover" />
       </View>
       <View style={[overview.heroHeader, compact && overview.heroCompact]}>
         <View style={[overview.heroGreeting, compact && overview.heroGreetingCompact]}>
@@ -149,14 +142,14 @@ function SectionTitle({ icon, children }: { icon: IconName; children: ReactNode 
 }
 
 const overview = StyleSheet.create({
-  hero: { backgroundColor: '#00776d', padding: 12, borderRadius: 23, gap: 9, overflow: 'hidden' },
+  hero: { backgroundColor: '#01595D', padding: 12, borderRadius: 23, gap: 9, overflow: 'hidden' },
   heroHeader: { alignItems: 'flex-start', justifyContent: 'center', minHeight: 120, paddingHorizontal: 4, paddingVertical: 10 },
   heroCompact: { minHeight: 104 },
   heroGreeting: { width: '46%', gap: 5 },
   heroGreetingCompact: { width: '48%' },
   heroTitle: { flex: 1, minWidth: 0, gap: 4 },
-  heroArt: { width: '100%', height: '100%' },
-  heroArtFrame: { position: 'absolute', right: 0, top: 0, width: '61%', aspectRatio: 1.5 },
+  heroArt: { position: 'absolute', right: 0, top: 0, height: '100%', width: '167%' },
+  heroArtFrame: { position: 'absolute', right: 0, top: 0, width: '61%', aspectRatio: 1.5, overflow: 'hidden' },
   role: { color: '#e6fff5', fontSize: 13, fontWeight: '700' },
   territoryBadge: {
     flexDirection: 'row',
@@ -397,13 +390,12 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
         <Button label="Batal" secondary disabled={busy} onPress={togglePassword} />
       </FormActions>
       </View>}
-      <Pressable accessibilityRole="button" disabled={busy} onPress={() => setLogoutOpen(true)}
-        style={({ pressed }) => [account.setting, account.signOut, pressed && account.signOutPressed]}>
-        <View style={[account.settingIcon, account.signOutIcon]}><Icon name="log-out-outline" size={19} color={palette.white} /></View>
-        <Text style={[account.settingTitle, account.signOutText]}>Keluar dari akun</Text>
-        <Icon name="chevron-forward" size={18} color={palette.white} />
-      </Pressable>
     </View>
+    <Pressable accessibilityRole="button" disabled={busy} onPress={() => setLogoutOpen(true)}
+      style={({ pressed }) => [account.signOutPill, pressed && account.signOutPressed]}>
+      <Icon name="log-out-outline" size={19} color={palette.white} />
+      <Text style={account.signOutText}>Keluar dari akun</Text>
+    </Pressable>
     <Modal transparent visible={logoutOpen} animationType="fade" onRequestClose={() => setLogoutOpen(false)}>
       <View style={account.modalBackdrop}>
         <View accessibilityViewIsModal style={account.modal}>
@@ -619,9 +611,10 @@ const account = StyleSheet.create({
   divider: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: palette.border },
   passwordForm: { backgroundColor: '#f5faf8', padding: 12, gap: 10 },
   signOut: { backgroundColor: palette.danger },
+  signOutPill: { alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 4,
+    paddingHorizontal: 26, paddingVertical: 12, borderRadius: 999, backgroundColor: palette.danger },
   signOutPressed: { backgroundColor: '#7f2727' },
-  signOutIcon: { backgroundColor: '#ffffff24' },
-  signOutText: { color: palette.white },
+  signOutText: { color: palette.white, fontWeight: '700', fontSize: 14 },
   modalBackdrop: { flex: 1, backgroundColor: '#11282288', padding: 20, alignItems: 'center', justifyContent: 'center' },
   modal: { width: '100%', maxWidth: 390, padding: 20, borderRadius: 23, gap: 12, backgroundColor: palette.white },
   warningIcon: { alignSelf: 'flex-start', backgroundColor: '#fcecea', padding: 11, borderRadius: 14 },
