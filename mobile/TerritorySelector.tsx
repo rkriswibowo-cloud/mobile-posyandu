@@ -192,10 +192,10 @@ export function TerritorySelector({
 
   return (
     <View style={{ gap: 6 }}>
-      <Dropdown label="Provinsi" placeholder="Pilih Provinsi" valueLabel={provList.find((x) => x.kode === prov)?.nama} items={provList.map((x) => ({ key: x.kode, title: x.nama, subtitle: x.kode }))} onSelect={(k) => void pickProv(k)} />
-      <Dropdown label="Kabupaten / Kota" placeholder="Pilih Kabupaten / Kota" valueLabel={kabList.find((x) => x.kode === kab)?.nama} disabled={!prov} items={kabList.map((x) => ({ key: x.kode, title: x.nama, subtitle: x.kode }))} onSelect={(k) => void pickKab(k)} />
-      <Dropdown label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecList.find((x) => x.kode === kec)?.nama} disabled={!kab} items={kecList.map((x) => ({ key: x.kode, title: x.nama, subtitle: x.kode }))} onSelect={(k) => void pickKec(k)} />
-      <Dropdown label="Desa / Kelurahan" placeholder="Pilih Desa / Kelurahan" valueLabel={desaList.find((x) => x.kode === desa)?.nama} disabled={!kec} items={desaList.map((x) => ({ key: x.kode, title: x.nama, subtitle: x.kode }))} onSelect={(k) => void pickDesa(k)} />
+      <Dropdown label="Provinsi" placeholder="Pilih Provinsi" valueLabel={provList.find((x) => x.kode === prov)?.nama} items={provList.map((x) => ({ key: x.kode, title: x.nama }))} onSelect={(k) => void pickProv(k)} />
+      <Dropdown label="Kabupaten / Kota" placeholder="Pilih Kabupaten / Kota" valueLabel={kabList.find((x) => x.kode === kab)?.nama} disabled={!prov} items={kabList.map((x) => ({ key: x.kode, title: x.nama }))} onSelect={(k) => void pickKab(k)} />
+      <Dropdown label="Kecamatan" placeholder="Pilih Kecamatan" valueLabel={kecList.find((x) => x.kode === kec)?.nama} disabled={!kab} items={kecList.map((x) => ({ key: x.kode, title: x.nama }))} onSelect={(k) => void pickKec(k)} />
+      <Dropdown label="Desa / Kelurahan" placeholder="Pilih Desa / Kelurahan" valueLabel={desaList.find((x) => x.kode === desa)?.nama} disabled={!kec} items={desaList.map((x) => ({ key: x.kode, title: x.nama }))} onSelect={(k) => void pickDesa(k)} />
 
       {binaanStatus === 'menunggu_verifikasi' && (
         <View style={local.warnBox}>

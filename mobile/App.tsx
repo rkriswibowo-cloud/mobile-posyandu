@@ -367,7 +367,7 @@ function AppContent() {
                 await clearSession();
               })} />
               : <Records key={page} name={page} role={session.user.role} token={session.token} busy={busy} run={run}
-                children={children} onViewChange={scrollToTop} onChildrenChanged={setChildren} onChild={(item) => {
+                children={children} assignments={session.user.penugasan} onViewChange={scrollToTop} onChildrenChanged={setChildren} onChild={(item) => {
                   setTab('pemeriksaan');
                   void run(async () => {
                     try {

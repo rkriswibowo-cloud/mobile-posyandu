@@ -205,18 +205,35 @@ function handleResources(PDO $db, string $route, string $method, array $user): v
         $filters = [];
         $params = [];
         if ($resource === 'jadwal' && $user['role'] === 'user') {
-            $filters[] = 'tanggal >= ?';
+            $filters[] = "$table.tanggal >= ?";
             $params[] = date('Y-m-d');
         }
         if ($territorialResource && isKader($user)) {
             $filters[] = buildTerritoryScopeSql($user, $table, $params);
         }
         if ($id !== null) {
-            $filters[] = 'id = ?';
+            $filters[] = "$table.id = ?";
             $params[] = $id;
         }
         $where = $filters ? ' WHERE ' . implode(' AND ', $filters) : '';
-        $result = query($db, "SELECT * FROM $table$where ORDER BY $order", $params);
+        if ($territorialResource) {
+            $orderSql = implode(', ', array_map(
+                static fn(string $part): string => "$table." . trim($part),
+                explode(',', $order)
+            ));
+            $result = query(
+                $db,
+                "SELECT $table.*, w.nama AS nama_desa, py.nama AS nama_posyandu, p.nama AS nama_puskesmas
+                 FROM $table
+                 LEFT JOIN master_wilayah w ON w.kode = $table.kode_desa
+                 LEFT JOIN master_posyandu py ON py.id = $table.posyandu_id
+                 LEFT JOIN master_puskesmas p ON p.id = $table.puskesmas_id$where
+                 ORDER BY $orderSql",
+                $params
+            );
+        } else {
+            $result = query($db, "SELECT * FROM $table$where ORDER BY $order", $params);
+        }
         if ($id === null) respond(200, ['data' => $result->fetchAll()]);
         $row = $result->fetch();
         if (!$row) fail(404, 'Data tidak ditemukan.');

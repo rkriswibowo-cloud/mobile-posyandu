@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { LayoutAnimation, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
-import { ApiUnavailable, request, type Child, type User } from './api';
+import { ApiUnavailable, request, type Assignment, type Child, type User } from './api';
+import { TerritorySelector } from './TerritorySelector';
 import {
   Button,
   Card,
@@ -28,7 +29,14 @@ type FieldSpec = {
 };
 type Link = { balita_id: number; hubungan: string };
 type Row = { id: number; relasi_balita?: Link[] } & Record<string, unknown>;
-type Draft = { id?: number; values: Record<string, string>; links: Link[] };
+type TerritoryDraft = { kode_desa?: string | null; puskesmas_id?: number | null; posyandu_id?: number | null; label?: string };
+type Draft = { id?: number; values: Record<string, string>; links: Link[]; territory?: TerritoryDraft };
+const formatTerritoryLabel = (row: Record<string, unknown>) => {
+  const py = typeof row.nama_posyandu === 'string' && row.nama_posyandu ? `Posyandu ${row.nama_posyandu}` : '';
+  const ds = typeof row.nama_desa === 'string' && row.nama_desa ? `Desa ${row.nama_desa}` : '';
+  const pkm = typeof row.nama_puskesmas === 'string' && row.nama_puskesmas ? `PKM ${row.nama_puskesmas}` : '';
+  return [py, ds, pkm].filter(Boolean).join(' · ');
+};
 const choices = (values: string[]) => values.map((value) => ({ value, label: value }));
 const accountRoles: Record<string, string> = {
   admin: 'Admin', kader: 'Kader', bidan: 'Bidan', user: 'Orang tua / wali',
@@ -104,10 +112,11 @@ export function canEdit(role: User['role'], resource: Resource) {
   return role === 'admin' || role === 'kader';
 }
 
-export function Records({ token, busy, run, name, role, children, onChild, onChildrenChanged, onViewChange }: ScreenActions & {
-  name: Resource; role: User['role']; children: Child[]; onChild: (child: Child) => void;
+export function Records({ token, busy, run, name, role, children, assignments, onChild, onChildrenChanged, onViewChange }: ScreenActions & {
+  name: Resource; role: User['role']; children: Child[]; assignments?: Assignment[]; onChild: (child: Child) => void;
   onChildrenChanged: (rows: Child[]) => void; onViewChange: () => void;
 }) {
+  const isTerritorial = name === 'balita' || name === 'ibu-hamil' || name === 'jadwal';
   const spec = resources[name];
   const editable = canEdit(role, name);
   const [rows, setRows] = useState<Row[] | null>(null);
@@ -143,13 +152,35 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
   function start(row?: Row) {
     setFeedback('');
     if (!row) {
-      setDraft({ values: { ...spec.defaults, ...(name === 'jadwal' ? { tanggal: today() } : {}) }, links: [] });
+      const firstAssign = isTerritorial && role === 'kader' ? assignments?.[0] : undefined;
+      const defaultTerritory: TerritoryDraft | undefined = firstAssign
+        ? {
+            kode_desa: firstAssign.kode_desa,
+            puskesmas_id: firstAssign.puskesmas_id,
+            posyandu_id: firstAssign.posyandu_id,
+            label: formatTerritoryLabel(firstAssign as unknown as Record<string, unknown>),
+          }
+        : isTerritorial
+          ? {}
+          : undefined;
+      setDraft({ values: { ...spec.defaults, ...(name === 'jadwal' ? { tanggal: today() } : {}) }, links: [], territory: defaultTerritory });
       return;
     }
     void run(async () => {
       const { data } = await request<{ data: Row }>(`${name}/${row.id}`, token);
-      setDraft({ id: row.id, values: Object.fromEntries(spec.fields.map(({ key }) => [key, String(data[key] ?? '')])),
-        links: data.relasi_balita ?? [] });
+      setDraft({
+        id: row.id,
+        values: Object.fromEntries(spec.fields.map(({ key }) => [key, String(data[key] ?? '')])),
+        links: data.relasi_balita ?? [],
+        territory: isTerritorial
+          ? {
+              kode_desa: typeof data.kode_desa === 'string' ? data.kode_desa : null,
+              puskesmas_id: typeof data.puskesmas_id === 'number' ? data.puskesmas_id : null,
+              posyandu_id: typeof data.posyandu_id === 'number' ? data.posyandu_id : null,
+              label: formatTerritoryLabel(data),
+            }
+          : undefined,
+      });
     });
   }
 
@@ -168,6 +199,13 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
     if (name === 'pengguna') {
       if (selected.id && !payload.password) delete payload.password;
       if (payload.role === 'user') Object.assign(payload, { relasi_balita: selected.links });
+    }
+    if (isTerritorial && selected.territory) {
+      Object.assign(payload, {
+        kode_desa: selected.territory.kode_desa ?? null,
+        puskesmas_id: selected.territory.puskesmas_id ?? null,
+        posyandu_id: selected.territory.posyandu_id ?? null,
+      });
     }
     const isUpdate = Boolean(selected.id);
     await request(selected.id ? `${name}/${selected.id}` : name, token, payload, isUpdate ? 'PUT' : 'POST');
@@ -226,6 +264,63 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
           ...(value ? [{ balita_id: child.id, hubungan: value }] : []),
         ] })} />)}
     </>}
+    {isTerritorial && (
+      <View style={{ gap: 8, marginTop: 4 }}>
+        <PanelTitle icon="location-outline" title="Ploting Wilayah & Posyandu" />
+        {!!draft.territory?.label && <Tag text={draft.territory.label} tone="green" />}
+        {!draft.territory?.label && <Tag text="Belum diplot wilayah" tone="gold" />}
+        {role === 'kader' ? (
+          (assignments ?? []).length > 0 ? (
+            <Choices
+              label="Pilih Wilayah Penugasan"
+              disabled={busy}
+              value={String(draft.territory?.posyandu_id ?? draft.territory?.kode_desa ?? '')}
+              onChange={(val) => {
+                const found = (assignments ?? []).find(
+                  (a) => String(a.posyandu_id ?? a.kode_desa ?? '') === val,
+                );
+                if (found) {
+                  setDraft({
+                    ...draft,
+                    territory: {
+                      kode_desa: found.kode_desa,
+                      puskesmas_id: found.puskesmas_id,
+                      posyandu_id: found.posyandu_id,
+                      label: formatTerritoryLabel(found as unknown as Record<string, unknown>),
+                    },
+                  });
+                }
+              }}
+              options={(assignments ?? []).map((a) => ({
+                value: String(a.posyandu_id ?? a.kode_desa ?? ''),
+                label: a.nama_posyandu ? a.nama_posyandu : a.nama_desa ?? 'Wilayah',
+              }))}
+            />
+          ) : (
+            <Text style={styles.muted}>Akun petugas belum memiliki penugasan wilayah aktif.</Text>
+          )
+        ) : (
+          <TerritorySelector
+            token={token}
+            onChange={(sel) =>
+              setDraft((prev) =>
+                prev
+                  ? {
+                      ...prev,
+                      territory: {
+                        kode_desa: sel.kode_desa ?? prev.territory?.kode_desa ?? null,
+                        puskesmas_id: sel.puskesmas_id ?? null,
+                        posyandu_id: sel.posyandu_id ?? null,
+                        label: prev.territory?.label,
+                      },
+                    }
+                  : prev,
+              )
+            }
+          />
+        )}
+      </View>
+    )}
     <FormActions>
       <Button label={busy ? 'Menyimpan…' : 'Simpan data'} icon="checkmark-outline" disabled={busy} onPress={() => void run(() => save(draft))} />
       <Button label="Batal" secondary disabled={busy} onPress={() => setDraft(null)} />
@@ -234,6 +329,12 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
 
   if (detail) return <Card>
     <PanelTitle icon={resourceIcons[name]} title={String(detail[spec.primary])} />
+    {isTerritorial && (
+      <View style={calendarStyles.detailRow}>
+        <Text style={styles.label}>Wilayah & Posyandu</Text>
+        <Text style={styles.muted}>{formatTerritoryLabel(detail) || 'Belum diplot wilayah'}</Text>
+      </View>
+    )}
     {spec.fields.filter(({ key }) => key !== spec.primary && detail[key] != null && detail[key] !== '').map((field: FieldSpec) => (
       <View key={field.key} style={calendarStyles.detailRow}>
         <Text style={styles.label}>{field.label.replace(/ \(.*\)$/, '')}</Text>
@@ -307,6 +408,12 @@ export function Records({ token, busy, run, name, role, children, onChild, onChi
             <Icon name={expanded ? 'chevron-up' : 'chevron-down'} size={18} color={palette.muted} />
           </Pressable>
           {expanded && <View style={childList.panel}>
+            {isTerritorial && (
+              <Tag
+                text={formatTerritoryLabel(row) || 'Belum diplot wilayah'}
+                tone={formatTerritoryLabel(row) ? 'green' : 'gold'}
+              />
+            )}
             {childListMode && <Text style={childList.birth}>Lahir {born}</Text>}
             {vaccineListMode && <>
               {row.usia_bulan != null && <Tag text={`Usia pemberian · ${row.usia_bulan} bulan`} />}
