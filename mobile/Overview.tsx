@@ -5,7 +5,6 @@ import { launchImageLibraryAsync, type ImagePickerAsset } from 'expo-image-picke
 import { logoUrl, profilePhotoUrl, request, type Branding, type Child, type User } from './api';
 import { BrandImage, Button, Card, EmptyState, Field, FormActions, Icon, palette, PanelTitle, SectionHeader, styles, Tag, type IconName, type ScreenActions } from './ui';
 import { getFallbackUrl, isFallbackCloudEnabled, prepareFallback, saveFallbackUrl } from './fallbackStorage';
-import { TerritorySelector } from './TerritorySelector';
 import * as Updates from 'expo-updates';
 
 export type Shortcut = { label: string; icon: IconName; tone: keyof typeof tones; onPress: () => void };
@@ -351,12 +350,6 @@ export function Profile({ token, busy, run, signedOut, onLogout, manageBranding,
         </View>)}
       </View>}
     </Card> : <Button label="Muat profil" icon="refresh-outline" secondary disabled={busy} onPress={() => void run(load)} />}
-    {data?.profil.role === 'user' && (
-      <Card>
-        <PanelTitle icon="location-outline" title="Cek Wilayah Pelayanan" />
-        <TerritorySelector token={token} />
-      </Card>
-    )}
     <Text accessibilityRole="header" style={styles.subheading}>Pengaturan</Text>
     <View style={account.settings}>
       <UpdateSetting busy={busy} />
