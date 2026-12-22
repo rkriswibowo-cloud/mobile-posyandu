@@ -625,9 +625,22 @@ function UpdateSetting({ busy }: { busy: boolean }) {
     }
   }
 
+  async function apply() {
+    if (!enabled || busy || loading || !pending) return;
+    setWorking(true);
+    setMessage('');
+    try {
+      await Updates.reloadAsync();
+    } catch {
+      setMessage('Pembaruan belum berhasil diterapkan. Tutup sepenuhnya lalu buka kembali aplikasi.');
+    } finally {
+      setWorking(false);
+    }
+  }
+
   let status = 'Pembaruan diperiksa otomatis saat aplikasi dibuka.';
   if (!enabled) status = __DEV__ ? 'Pembaruan tersedia di APK rilis. Expo Go memakai server pengembangan.' : 'Pembaruan tidak aktif pada versi ini.';
-  else if (pending) status = 'Pembaruan siap. Tutup sepenuhnya lalu buka kembali aplikasi setelah pekerjaan selesai.';
+  else if (pending) status = 'Pembaruan siap diterapkan. Tekan Terapkan pembaruan atau tutup sepenuhnya lalu buka kembali aplikasi.';
   else if (state.isDownloading) status = 'Mengunduh pembaruan…';
   else if (loading) status = 'Memeriksa pembaruan…';
   else if (message) status = message;
@@ -645,8 +658,10 @@ function UpdateSetting({ busy }: { busy: boolean }) {
     </Pressable>
     {open && <View style={account.passwordForm}>
       <Text accessibilityLiveRegion="polite" style={styles.muted}>{status}</Text>
-      {enabled && !pending && <Button secondary label={available ? 'Unduh pembaruan' : 'Periksa pembaruan'}
-        disabled={busy || loading} onPress={() => void check()} />}
+      {enabled && (pending
+        ? <Button label="Terapkan pembaruan" icon="refresh-outline" disabled={busy || loading} onPress={() => void apply()} />
+        : <Button secondary label={available ? 'Unduh pembaruan' : 'Periksa pembaruan'}
+          disabled={busy || loading} onPress={() => void check()} />)}
     </View>}
   </View>;
 }
